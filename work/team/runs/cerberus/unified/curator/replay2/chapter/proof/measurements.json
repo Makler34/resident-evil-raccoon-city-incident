@@ -1,0 +1,2446 @@
+{
+  "exe": "b75f37a86124872aff7e31e71e2e74b110d3d4e98b4a642c4b1263512e6d38c3",
+  "reference": "29262ff6942203116d0f64c1609c0fdac74b73b890d5a6cc56adc9e717cab337",
+  "runs": {
+    "menu-empty": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 1",
+        "menu 3 items 1"
+      ]
+    },
+    "engine": {
+      "args": "--test",
+      "exit": 0
+    },
+    "window": {
+      "args": "--smoke",
+      "exit": 0
+    },
+    "opening": {
+      "args": "--new AB --intro",
+      "input": "4d7f672ea6178c09ea68b7bfa3021dfc6cbc9f38a554c9eb6e2271890a225b2c",
+      "exit": 0,
+      "trace": "c2e5039090ed6fbad654b709de2a11adfe88f54a69fe7e450db5fcd88701d53f",
+      "ticks": 800,
+      "images": {}
+    },
+    "book-probe": {
+      "args": "--new AB --intro",
+      "input": "c6e22770b23dfa73a03bb43557eeb08ae64eff33bfd9c2e44e1802a618fbc17b",
+      "exit": 0,
+      "trace": "d02c93b3444347e62a47ab00ca5762ea81ba763f45ed4d0ef1553ab66679b7c4",
+      "ticks": 13886,
+      "images": {}
+    },
+    "chapter-AB": {
+      "args": "--new AB --intro",
+      "input": "17843ef8e5d45e073398800d6983af67a0279eae0c8dfd28eb40f82c9ee2e47b",
+      "exit": 0,
+      "trace": "ea0cfc82d4e21965d780b98608b2913f40abc32001d8057eaf2cc91a754644d3",
+      "ticks": 15852,
+      "images": {}
+    },
+    "chapter-AB-load1": {
+      "args": "--load AB 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "chapter-AB-load2": {
+      "args": "--load AB 2",
+      "input": "a779627b217a4b8583878f805dcc12b55624f9153c32f3a13c2e50d09866600e",
+      "exit": 0,
+      "trace": "7d0e23d5f956aafcf3e48182a25364978c7f18bddf21283ab8fa86e5e7cd29c7",
+      "ticks": 507,
+      "images": {}
+    },
+    "chapter-BA": {
+      "args": "--new BA --intro",
+      "input": "17843ef8e5d45e073398800d6983af67a0279eae0c8dfd28eb40f82c9ee2e47b",
+      "exit": 0,
+      "trace": "ea0cfc82d4e21965d780b98608b2913f40abc32001d8057eaf2cc91a754644d3",
+      "ticks": 15852,
+      "images": {}
+    },
+    "chapter-BA-load1": {
+      "args": "--load BA 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "chapter-BA-load2": {
+      "args": "--load BA 2",
+      "input": "a779627b217a4b8583878f805dcc12b55624f9153c32f3a13c2e50d09866600e",
+      "exit": 0,
+      "trace": "7d0e23d5f956aafcf3e48182a25364978c7f18bddf21283ab8fa86e5e7cd29c7",
+      "ticks": 507,
+      "images": {}
+    },
+    "chapter-all": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 5",
+        "1 2 1 512 96 1",
+        "1 1 1 256 200 2",
+        "0 2 1 512 96 1",
+        "0 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "chapter-two": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 3",
+        "1 1 1 256 200 2",
+        "0 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "chapter-corrupt": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 3",
+        "0 1 0 256 200 2",
+        "1 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "chapter-bad": {
+      "args": "--load AB 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 1
+    },
+    "chapter-good": {
+      "args": "--load BA 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "detour-AB": {
+      "args": "--new AB --intro",
+      "input": "cfe03e85f0eb466fffd1242c6e8a1fd85f68988d42fcf5f49ac09b6cebafc0fa",
+      "exit": 0,
+      "trace": "a6f54882e166d1a3523b851cf1cb4445cc6404bbf809544ceb97b24e7f671e23",
+      "ticks": 15519,
+      "images": {}
+    },
+    "detour-AB-load1": {
+      "args": "--load AB 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "detour-AB-load2": {
+      "args": "--load AB 2",
+      "input": "a779627b217a4b8583878f805dcc12b55624f9153c32f3a13c2e50d09866600e",
+      "exit": 0,
+      "trace": "b02ec55f9ffb82254ea7f217fafc37876dd6a71f1e2eb6318a62169cba47d3ac",
+      "ticks": 507,
+      "images": {}
+    },
+    "detour-BA": {
+      "args": "--new BA --intro",
+      "input": "cfe03e85f0eb466fffd1242c6e8a1fd85f68988d42fcf5f49ac09b6cebafc0fa",
+      "exit": 0,
+      "trace": "a6f54882e166d1a3523b851cf1cb4445cc6404bbf809544ceb97b24e7f671e23",
+      "ticks": 15519,
+      "images": {}
+    },
+    "detour-BA-load1": {
+      "args": "--load BA 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "detour-BA-load2": {
+      "args": "--load BA 2",
+      "input": "a779627b217a4b8583878f805dcc12b55624f9153c32f3a13c2e50d09866600e",
+      "exit": 0,
+      "trace": "b02ec55f9ffb82254ea7f217fafc37876dd6a71f1e2eb6318a62169cba47d3ac",
+      "ticks": 507,
+      "images": {}
+    },
+    "detour-all": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 5",
+        "1 2 1 512 96 1",
+        "1 1 1 256 200 2",
+        "0 2 1 512 96 1",
+        "0 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "detour-two": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 3",
+        "1 1 1 256 200 2",
+        "0 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "detour-corrupt": {
+      "args": "--check",
+      "exit": 0,
+      "menu": [
+        "menu 0 items 4",
+        "menu 1 items 3",
+        "menu 2 items 3",
+        "0 1 0 256 200 2",
+        "1 1 1 256 200 2",
+        "menu 3 items 1"
+      ]
+    },
+    "detour-bad": {
+      "args": "--load AB 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 1
+    },
+    "detour-good": {
+      "args": "--load BA 1",
+      "input": "a139f70d94cc5c03566de676ebf93b2ec3d12edece0df100c34e1ef9bc8de782",
+      "exit": 0,
+      "trace": "5397f1a5f8394266ecceabefb9a3879b5fe06b7b6cd7ffe2db44ae9c08de57e2",
+      "ticks": 3,
+      "images": {}
+    },
+    "turn": {
+      "args": "--new AB --intro",
+      "input": "c9b631ba073d3a409453b81c0215b8cfee0db8a7b85f7f3a79606d9f24662bb9",
+      "exit": 0,
+      "trace": "3060fbb1649c46d4d70d3b7692b05db8ebea366b199ebf1aa1197554881551aa",
+      "ticks": 5065,
+      "images": {}
+    },
+    "read-131": {
+      "args": "--new BA",
+      "input": "867bc6535eb97aaf61870d8911fa8367a5f0847316ef0825b695cff398874783",
+      "exit": 0,
+      "trace": "e20dfbc076ab7aa4c6d1b56aea6402116d2a33d76ab34a3e33a4793e868d12ba",
+      "ticks": 40,
+      "images": {}
+    },
+    "read-132": {
+      "args": "--new BA",
+      "input": "f0e6955d45f4b259b5e56f52619a9ba14ec72a711fb63ec00870fda65f639127",
+      "exit": 0,
+      "trace": "b5a99f378220543164fdfbabdb41ae0963799a13f83eff02d8f2ee873bc351b9",
+      "ticks": 70,
+      "images": {}
+    },
+    "archive": {
+      "args": "--new BA",
+      "input": "1cde6ad6a801aa3155113b450481eb13b3f46b9911203311529afaa67f7146bf",
+      "exit": 0,
+      "trace": "ceb50a2e4b0a558f4a4c8475af645fa3ec423fb2ae0df21f969b71d66f6906e6",
+      "ticks": 76,
+      "images": {
+        "cover131.bmp": "cd5f28bb7a15206951d5e96df7117d7b07f45e7fe3d5651941cbd5503b7f4ac9",
+        "cover132.bmp": "17ba042c0f6258c8f751428ecb3d20a27fd4927227b5d66c604d6beb0e18e676",
+        "list.bmp": "64c53eb3a5b4b6c24e92197fa5e85b2a18eb6924e214c269008d2e821ec0ae69",
+        "page-again.bmp": "a18de7ef5af00eb325b5bb2244d2aada1b2a21106304fb762e71866885fc3948",
+        "page131.bmp": "ae3d62c40ec24defd699f6be60c1d1bc0d1774a8b1fca35f3b220a337c2d79a6",
+        "page132.bmp": "a18de7ef5af00eb325b5bb2244d2aada1b2a21106304fb762e71866885fc3948",
+        "reopen.bmp": "17ba042c0f6258c8f751428ecb3d20a27fd4927227b5d66c604d6beb0e18e676",
+        "world131.bmp": "001a3a9265be8d02746e78373a4bc885b24716f9f4271084398670f202ea22be",
+        "world132.bmp": "8884cc1643a92774f95fc7c40312e3ff822f02893b26996e7ef7d928942a40ec",
+        "world_again.bmp": "43c3299e8eb4f85ec4fc915862a0cbccb459ac52eca48b1f6a80b66b39be6c8d"
+      }
+    },
+    "base": {
+      "args": "--new AB",
+      "input": "6d4bd137f9c8c3c70e80fda753ed064f2f4d7f7a8adade639b78c2f022dc3f1c",
+      "exit": 0,
+      "trace": "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+      "ticks": 238,
+      "images": {
+        "alley.bmp": "001a3a9265be8d02746e78373a4bc885b24716f9f4271084398670f202ea22be",
+        "fence.bmp": "1740a2c71a634d8b362f9a15c990d03ca2a9221f6dbd31514def1be443c1f78d"
+      }
+    },
+    "hd": {
+      "args": "--new AB",
+      "input": "6d4bd137f9c8c3c70e80fda753ed064f2f4d7f7a8adade639b78c2f022dc3f1c",
+      "exit": 0,
+      "trace": "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+      "ticks": 238,
+      "images": {
+        "alley.bmp": "8ea25795b13e20eeda9f70e4817e429ebb10bd77b8e7d50ae4e8d7f5e9ba800a",
+        "fence.bmp": "1740a2c71a634d8b362f9a15c990d03ca2a9221f6dbd31514def1be443c1f78d"
+      }
+    },
+    "fallback": {
+      "args": "--new AB",
+      "input": "6d4bd137f9c8c3c70e80fda753ed064f2f4d7f7a8adade639b78c2f022dc3f1c",
+      "exit": 0,
+      "trace": "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+      "ticks": 238,
+      "images": {
+        "alley.bmp": "001a3a9265be8d02746e78373a4bc885b24716f9f4271084398670f202ea22be",
+        "fence.bmp": "1740a2c71a634d8b362f9a15c990d03ca2a9221f6dbd31514def1be443c1f78d"
+      }
+    }
+  },
+  "stages": {
+    "boot": {
+      "checks": {
+        "empty menu": true,
+        "smoke": true
+      }
+    },
+    "release": {
+      "checks": {},
+      "release": 565
+    },
+    "book": {
+      "checks": {
+        "door confirmed after recovery": true
+      },
+      "first_hit": 13763,
+      "timing": [
+        13721,
+        13809,
+        13831
+      ]
+    },
+    "chapter-AB": {
+      "checks": {
+        "separate start": true,
+        "initial state": true,
+        "dialogue order": true,
+        "story scenes": true,
+        "single film": true,
+        "same-room damage and release": true,
+        "initial enemy": true,
+        "prepared lighter": true,
+        "escape": true,
+        "control before door": true,
+        "one save per machine": true,
+        "one ribbon 1": true,
+        "one ribbon 2": true,
+        "hall entrance": true,
+        "walk back to entrance": true,
+        "two flights and floor": true,
+        "single barrel": true,
+        "one round and remembered barrel": true,
+        "PS1 blast 53892": true,
+        "PS1 blast 53894": true,
+        "PS1 blast 53896": true,
+        "PS1 blast 53898": true,
+        "PS1 blast 53900": true,
+        "PS1 blast 53902": true,
+        "PS1 blast 53904": true,
+        "stereo 44100": true,
+        "blast audio": true,
+        "non-silent XA": true,
+        "XA vs control offsets": true,
+        "restore 1": true,
+        "restore 2": true
+      },
+      "rooms": [
+        [
+          "10D",
+          1616
+        ],
+        [
+          "101",
+          2565
+        ],
+        [
+          "100",
+          627
+        ],
+        [
+          "101",
+          468
+        ],
+        [
+          "102",
+          306
+        ],
+        [
+          "103",
+          280
+        ],
+        [
+          "104",
+          509
+        ],
+        [
+          "103",
+          208
+        ],
+        [
+          "104",
+          1607
+        ],
+        [
+          "106",
+          620
+        ],
+        [
+          "105",
+          623
+        ],
+        [
+          "107",
+          2354
+        ],
+        [
+          "105",
+          938
+        ],
+        [
+          "108",
+          801
+        ],
+        [
+          "109",
+          491
+        ],
+        [
+          "10A",
+          512
+        ],
+        [
+          "110",
+          554
+        ],
+        [
+          "200",
+          774
+        ]
+      ],
+      "events": {
+        "grab": 624,
+        "break-free": 728,
+        "climb": 781,
+        "on-container": 836,
+        "descend": 867,
+        "take-115": 4249,
+        "take-129": 4377,
+        "save-1": 4414,
+        "take-97": 4509,
+        "unlock-134": 5097,
+        "take-4": 7421,
+        "take-65": 7516,
+        "take-66": 11432,
+        "barricade": 12809,
+        "rope-lit": 13220,
+        "rope-control": 13321,
+        "enter-109": 13522,
+        "dog-rush": 13609,
+        "door-174": 13846,
+        "enter-10A": 14013,
+        "scene-16-59328": 14799,
+        "enter-200": 15079,
+        "save-2": 15345
+      },
+      "rounds": [
+        8,
+        7
+      ],
+      "blast": [
+        [
+          53892,
+          13138,
+          {
+            "0": 89,
+            "1": 50,
+            "2": 93,
+            "3": 89,
+            "4": 85,
+            "5": 90,
+            "6": 80,
+            "7": 46
+          },
+          {
+            "0": 89,
+            "1": 50,
+            "2": 93,
+            "3": 89,
+            "4": 85,
+            "5": 90,
+            "6": 80,
+            "7": 46
+          }
+        ],
+        [
+          53894,
+          13139,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53896,
+          13140,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53898,
+          13141,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53900,
+          13142,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53902,
+          13143,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53904,
+          13144,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ]
+      ],
+      "dialogue": [
+        {
+          "line": 0,
+          "tick": 1641,
+          "old_exact": false,
+          "offsets": [
+            0.090429,
+            0.987632,
+            0.093232
+          ],
+          "peak": 15555
+        },
+        {
+          "line": 7,
+          "tick": 1749,
+          "old_exact": false,
+          "offsets": [
+            0.19575,
+            0.987385,
+            0.191126
+          ],
+          "peak": 19370
+        },
+        {
+          "line": 8,
+          "tick": 1875,
+          "old_exact": false,
+          "offsets": [
+            -0.036183,
+            0.968152,
+            -0.035909
+          ],
+          "peak": 19135
+        },
+        {
+          "line": 9,
+          "tick": 1971,
+          "old_exact": false,
+          "offsets": [
+            0.021566,
+            0.97966,
+            0.02787
+          ],
+          "peak": 17619
+        },
+        {
+          "line": 1,
+          "tick": 2349,
+          "old_exact": false,
+          "offsets": [
+            -0.010662,
+            0.860697,
+            -0.020301
+          ],
+          "peak": 16889
+        },
+        {
+          "line": 2,
+          "tick": 2469,
+          "old_exact": false,
+          "offsets": [
+            -0.055428,
+            0.94131,
+            -0.058942
+          ],
+          "peak": 17702
+        },
+        {
+          "line": 3,
+          "tick": 2571,
+          "old_exact": false,
+          "offsets": [
+            0.034191,
+            0.967913,
+            0.037836
+          ],
+          "peak": 20043
+        },
+        {
+          "line": 4,
+          "tick": 2757,
+          "old_exact": false,
+          "offsets": [
+            -0.04248,
+            0.995909,
+            -0.038644
+          ],
+          "peak": 21703
+        },
+        {
+          "line": 5,
+          "tick": 2979,
+          "old_exact": false,
+          "offsets": [
+            0.027756,
+            0.998238,
+            0.031399
+          ],
+          "peak": 13963
+        },
+        {
+          "line": 6,
+          "tick": 3099,
+          "old_exact": false,
+          "offsets": [
+            0.006137,
+            0.980939,
+            0.018193
+          ],
+          "peak": 19814
+        },
+        {
+          "line": 11,
+          "tick": 9478,
+          "old_exact": true,
+          "offsets": [
+            0.003306,
+            1.0,
+            0.003306
+          ],
+          "peak": 17459
+        },
+        {
+          "line": 12,
+          "tick": 9694,
+          "old_exact": false,
+          "offsets": [
+            0.163027,
+            0.969543,
+            0.162864
+          ],
+          "peak": 24791
+        },
+        {
+          "line": 13,
+          "tick": 10086,
+          "old_exact": false,
+          "offsets": [
+            0.22437,
+            0.996276,
+            0.226628
+          ],
+          "peak": 17709
+        },
+        {
+          "line": 20,
+          "tick": 10302,
+          "old_exact": false,
+          "offsets": [
+            -0.021596,
+            0.974625,
+            -0.031163
+          ],
+          "peak": 16066
+        },
+        {
+          "line": 21,
+          "tick": 10452,
+          "old_exact": false,
+          "offsets": [
+            -0.051391,
+            0.974671,
+            -0.057008
+          ],
+          "peak": 15060
+        },
+        {
+          "line": 22,
+          "tick": 10530,
+          "old_exact": false,
+          "offsets": [
+            -0.078321,
+            0.9742,
+            -0.140606
+          ],
+          "peak": 21094
+        },
+        {
+          "line": 16,
+          "tick": 10692,
+          "old_exact": false,
+          "offsets": [
+            0.127202,
+            0.948844,
+            0.121242
+          ],
+          "peak": 18741
+        },
+        {
+          "line": 17,
+          "tick": 10866,
+          "old_exact": false,
+          "offsets": [
+            -0.022127,
+            0.97831,
+            -0.039702
+          ],
+          "peak": 19656
+        },
+        {
+          "line": 18,
+          "tick": 10920,
+          "old_exact": false,
+          "offsets": [
+            0.030797,
+            0.982663,
+            0.029402
+          ],
+          "peak": 19336
+        },
+        {
+          "line": 19,
+          "tick": 11058,
+          "old_exact": false,
+          "offsets": [
+            0.018718,
+            0.958427,
+            0.017344
+          ],
+          "peak": 24994
+        }
+      ],
+      "load1": [
+        "51b83c3fc24559c051da929fad77d12b9ac737a21ba93111ff05887ca64b0343",
+        1
+      ],
+      "load2": [
+        "52788ab928cccde0e278fac3c47c66457cda127ce3a43bd68954b9ea715ebeca",
+        508
+      ]
+    },
+    "chapter-BA": {
+      "checks": {
+        "separate start": true,
+        "initial state": true,
+        "dialogue order": true,
+        "story scenes": true,
+        "single film": true,
+        "same-room damage and release": true,
+        "initial enemy": true,
+        "prepared lighter": true,
+        "escape": true,
+        "control before door": true,
+        "one save per machine": true,
+        "one ribbon 1": true,
+        "one ribbon 2": true,
+        "hall entrance": true,
+        "walk back to entrance": true,
+        "two flights and floor": true,
+        "single barrel": true,
+        "one round and remembered barrel": true,
+        "PS1 blast 53892": true,
+        "PS1 blast 53894": true,
+        "PS1 blast 53896": true,
+        "PS1 blast 53898": true,
+        "PS1 blast 53900": true,
+        "PS1 blast 53902": true,
+        "PS1 blast 53904": true,
+        "stereo 44100": true,
+        "blast audio": true,
+        "non-silent XA": true,
+        "XA vs control offsets": true,
+        "restore 1": true,
+        "restore 2": true
+      },
+      "rooms": [
+        [
+          "10D",
+          1616
+        ],
+        [
+          "101",
+          2565
+        ],
+        [
+          "100",
+          627
+        ],
+        [
+          "101",
+          468
+        ],
+        [
+          "102",
+          306
+        ],
+        [
+          "103",
+          280
+        ],
+        [
+          "104",
+          509
+        ],
+        [
+          "103",
+          208
+        ],
+        [
+          "104",
+          1607
+        ],
+        [
+          "106",
+          620
+        ],
+        [
+          "105",
+          623
+        ],
+        [
+          "107",
+          2354
+        ],
+        [
+          "105",
+          938
+        ],
+        [
+          "108",
+          801
+        ],
+        [
+          "109",
+          491
+        ],
+        [
+          "10A",
+          512
+        ],
+        [
+          "110",
+          554
+        ],
+        [
+          "200",
+          774
+        ]
+      ],
+      "events": {
+        "grab": 624,
+        "break-free": 728,
+        "climb": 781,
+        "on-container": 836,
+        "descend": 867,
+        "take-115": 4249,
+        "take-129": 4377,
+        "save-1": 4414,
+        "take-97": 4509,
+        "unlock-134": 5097,
+        "take-4": 7421,
+        "take-65": 7516,
+        "take-66": 11432,
+        "barricade": 12809,
+        "rope-lit": 13220,
+        "rope-control": 13321,
+        "enter-109": 13522,
+        "dog-rush": 13609,
+        "door-174": 13846,
+        "enter-10A": 14013,
+        "scene-16-59328": 14799,
+        "enter-200": 15079,
+        "save-2": 15345
+      },
+      "rounds": [
+        8,
+        7
+      ],
+      "blast": [
+        [
+          53892,
+          13138,
+          {
+            "0": 89,
+            "1": 50,
+            "2": 93,
+            "3": 89,
+            "4": 85,
+            "5": 90,
+            "6": 80,
+            "7": 46
+          },
+          {
+            "0": 89,
+            "1": 50,
+            "2": 93,
+            "3": 89,
+            "4": 85,
+            "5": 90,
+            "6": 80,
+            "7": 46
+          }
+        ],
+        [
+          53894,
+          13139,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53896,
+          13140,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53898,
+          13141,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53900,
+          13142,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53902,
+          13143,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 79,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ],
+        [
+          53904,
+          13144,
+          {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 89,
+            "4": 85,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        ]
+      ],
+      "dialogue": [
+        {
+          "line": 0,
+          "tick": 1641,
+          "old_exact": false,
+          "offsets": [
+            0.090429,
+            0.987632,
+            0.093232
+          ],
+          "peak": 15555
+        },
+        {
+          "line": 7,
+          "tick": 1749,
+          "old_exact": false,
+          "offsets": [
+            0.19575,
+            0.987385,
+            0.191126
+          ],
+          "peak": 19370
+        },
+        {
+          "line": 8,
+          "tick": 1875,
+          "old_exact": false,
+          "offsets": [
+            -0.036183,
+            0.968152,
+            -0.035909
+          ],
+          "peak": 19135
+        },
+        {
+          "line": 9,
+          "tick": 1971,
+          "old_exact": false,
+          "offsets": [
+            0.021566,
+            0.97966,
+            0.02787
+          ],
+          "peak": 17619
+        },
+        {
+          "line": 1,
+          "tick": 2349,
+          "old_exact": false,
+          "offsets": [
+            -0.010662,
+            0.860697,
+            -0.020301
+          ],
+          "peak": 16889
+        },
+        {
+          "line": 2,
+          "tick": 2469,
+          "old_exact": false,
+          "offsets": [
+            -0.055428,
+            0.94131,
+            -0.058942
+          ],
+          "peak": 17702
+        },
+        {
+          "line": 3,
+          "tick": 2571,
+          "old_exact": false,
+          "offsets": [
+            0.034191,
+            0.967913,
+            0.037836
+          ],
+          "peak": 20043
+        },
+        {
+          "line": 4,
+          "tick": 2757,
+          "old_exact": false,
+          "offsets": [
+            -0.04248,
+            0.995909,
+            -0.038644
+          ],
+          "peak": 21703
+        },
+        {
+          "line": 5,
+          "tick": 2979,
+          "old_exact": false,
+          "offsets": [
+            0.027756,
+            0.998238,
+            0.031399
+          ],
+          "peak": 13963
+        },
+        {
+          "line": 6,
+          "tick": 3099,
+          "old_exact": false,
+          "offsets": [
+            0.006137,
+            0.980939,
+            0.018193
+          ],
+          "peak": 19814
+        },
+        {
+          "line": 11,
+          "tick": 9478,
+          "old_exact": true,
+          "offsets": [
+            0.003306,
+            1.0,
+            0.003306
+          ],
+          "peak": 17459
+        },
+        {
+          "line": 12,
+          "tick": 9694,
+          "old_exact": false,
+          "offsets": [
+            0.163027,
+            0.969543,
+            0.162864
+          ],
+          "peak": 24791
+        },
+        {
+          "line": 13,
+          "tick": 10086,
+          "old_exact": false,
+          "offsets": [
+            0.22437,
+            0.996276,
+            0.226628
+          ],
+          "peak": 17709
+        },
+        {
+          "line": 20,
+          "tick": 10302,
+          "old_exact": false,
+          "offsets": [
+            -0.021596,
+            0.974625,
+            -0.031163
+          ],
+          "peak": 16066
+        },
+        {
+          "line": 21,
+          "tick": 10452,
+          "old_exact": false,
+          "offsets": [
+            -0.051391,
+            0.974671,
+            -0.057008
+          ],
+          "peak": 15060
+        },
+        {
+          "line": 22,
+          "tick": 10530,
+          "old_exact": false,
+          "offsets": [
+            -0.078321,
+            0.9742,
+            -0.140606
+          ],
+          "peak": 21094
+        },
+        {
+          "line": 16,
+          "tick": 10692,
+          "old_exact": false,
+          "offsets": [
+            0.127202,
+            0.948844,
+            0.121242
+          ],
+          "peak": 18741
+        },
+        {
+          "line": 17,
+          "tick": 10866,
+          "old_exact": false,
+          "offsets": [
+            -0.022127,
+            0.97831,
+            -0.039702
+          ],
+          "peak": 19656
+        },
+        {
+          "line": 18,
+          "tick": 10920,
+          "old_exact": false,
+          "offsets": [
+            0.030797,
+            0.982663,
+            0.029402
+          ],
+          "peak": 19336
+        },
+        {
+          "line": 19,
+          "tick": 11058,
+          "old_exact": false,
+          "offsets": [
+            0.018718,
+            0.958427,
+            0.017344
+          ],
+          "peak": 24994
+        }
+      ],
+      "load1": [
+        "065117477afb71b1e79a2abcbc0c12c1ff8d4abc9f06636998c8bd174e6d9b06",
+        1
+      ],
+      "load2": [
+        "bd50227dcc0f38fb48b319ce8d80d2a2243b7d7dca7e02769512ca1e687e64e9",
+        508
+      ]
+    },
+    "chapter-slots": {
+      "checks": {
+        "four slots": true,
+        "two slots": true,
+        "bad slot isolated": true,
+        "valid slot survived": true
+      }
+    },
+    "detour-AB": {
+      "checks": {
+        "separate start": true,
+        "initial state": true,
+        "dialogue order": true,
+        "story scenes": true,
+        "single film": true,
+        "same-room damage and release": true,
+        "initial enemy": true,
+        "prepared lighter": true,
+        "escape": true,
+        "control before door": true,
+        "one save per machine": true,
+        "one ribbon 1": true,
+        "one ribbon 2": true,
+        "hall entrance": true,
+        "walk back to entrance": true,
+        "two flights and floor": true,
+        "detour": true,
+        "stereo 44100": true,
+        "non-silent XA": true,
+        "XA vs control offsets": true,
+        "restore 1": true,
+        "restore 2": true
+      },
+      "rooms": [
+        [
+          "10D",
+          1616
+        ],
+        [
+          "101",
+          2565
+        ],
+        [
+          "100",
+          627
+        ],
+        [
+          "101",
+          468
+        ],
+        [
+          "102",
+          306
+        ],
+        [
+          "103",
+          280
+        ],
+        [
+          "104",
+          509
+        ],
+        [
+          "103",
+          208
+        ],
+        [
+          "104",
+          1607
+        ],
+        [
+          "106",
+          620
+        ],
+        [
+          "105",
+          623
+        ],
+        [
+          "107",
+          2354
+        ],
+        [
+          "105",
+          938
+        ],
+        [
+          "108",
+          468
+        ],
+        [
+          "109",
+          491
+        ],
+        [
+          "10A",
+          512
+        ],
+        [
+          "110",
+          554
+        ],
+        [
+          "200",
+          774
+        ]
+      ],
+      "events": {
+        "grab": 624,
+        "break-free": 728,
+        "climb": 781,
+        "on-container": 836,
+        "descend": 867,
+        "take-115": 4249,
+        "take-129": 4377,
+        "save-1": 4414,
+        "take-97": 4509,
+        "unlock-134": 5097,
+        "take-4": 7421,
+        "take-65": 7516,
+        "take-66": 11432,
+        "barricade": 12809,
+        "rope-lit": 12887,
+        "rope-control": 12988,
+        "enter-109": 13189,
+        "dog-rush": 13276,
+        "door-174": 13513,
+        "enter-10A": 13680,
+        "scene-16-59328": 14466,
+        "enter-200": 14746,
+        "save-2": 15012
+      },
+      "min_distance_squared": 1168865,
+      "dialogue": [
+        {
+          "line": 0,
+          "tick": 1641,
+          "old_exact": false,
+          "offsets": [
+            0.090429,
+            0.987632,
+            0.093232
+          ],
+          "peak": 15555
+        },
+        {
+          "line": 7,
+          "tick": 1749,
+          "old_exact": false,
+          "offsets": [
+            0.19575,
+            0.987385,
+            0.191126
+          ],
+          "peak": 19370
+        },
+        {
+          "line": 8,
+          "tick": 1875,
+          "old_exact": false,
+          "offsets": [
+            -0.036183,
+            0.968152,
+            -0.035909
+          ],
+          "peak": 19135
+        },
+        {
+          "line": 9,
+          "tick": 1971,
+          "old_exact": false,
+          "offsets": [
+            0.021566,
+            0.97966,
+            0.02787
+          ],
+          "peak": 17619
+        },
+        {
+          "line": 1,
+          "tick": 2349,
+          "old_exact": false,
+          "offsets": [
+            -0.010662,
+            0.860697,
+            -0.020301
+          ],
+          "peak": 16889
+        },
+        {
+          "line": 2,
+          "tick": 2469,
+          "old_exact": false,
+          "offsets": [
+            -0.055428,
+            0.94131,
+            -0.058942
+          ],
+          "peak": 17702
+        },
+        {
+          "line": 3,
+          "tick": 2571,
+          "old_exact": false,
+          "offsets": [
+            0.034191,
+            0.967913,
+            0.037836
+          ],
+          "peak": 20043
+        },
+        {
+          "line": 4,
+          "tick": 2757,
+          "old_exact": false,
+          "offsets": [
+            -0.04248,
+            0.995909,
+            -0.038644
+          ],
+          "peak": 21703
+        },
+        {
+          "line": 5,
+          "tick": 2979,
+          "old_exact": false,
+          "offsets": [
+            0.027756,
+            0.998238,
+            0.031399
+          ],
+          "peak": 13963
+        },
+        {
+          "line": 6,
+          "tick": 3099,
+          "old_exact": false,
+          "offsets": [
+            0.006137,
+            0.980939,
+            0.018193
+          ],
+          "peak": 19814
+        },
+        {
+          "line": 11,
+          "tick": 9478,
+          "old_exact": true,
+          "offsets": [
+            0.003306,
+            1.0,
+            0.003306
+          ],
+          "peak": 17459
+        },
+        {
+          "line": 12,
+          "tick": 9694,
+          "old_exact": false,
+          "offsets": [
+            0.163027,
+            0.969543,
+            0.162864
+          ],
+          "peak": 24791
+        },
+        {
+          "line": 13,
+          "tick": 10086,
+          "old_exact": false,
+          "offsets": [
+            0.22437,
+            0.996276,
+            0.226628
+          ],
+          "peak": 17709
+        },
+        {
+          "line": 20,
+          "tick": 10302,
+          "old_exact": false,
+          "offsets": [
+            -0.021596,
+            0.974625,
+            -0.031163
+          ],
+          "peak": 16066
+        },
+        {
+          "line": 21,
+          "tick": 10452,
+          "old_exact": false,
+          "offsets": [
+            -0.051391,
+            0.974671,
+            -0.057008
+          ],
+          "peak": 15060
+        },
+        {
+          "line": 22,
+          "tick": 10530,
+          "old_exact": false,
+          "offsets": [
+            -0.078321,
+            0.9742,
+            -0.140606
+          ],
+          "peak": 21094
+        },
+        {
+          "line": 16,
+          "tick": 10692,
+          "old_exact": false,
+          "offsets": [
+            0.127202,
+            0.948844,
+            0.121242
+          ],
+          "peak": 18741
+        },
+        {
+          "line": 17,
+          "tick": 10866,
+          "old_exact": false,
+          "offsets": [
+            -0.022127,
+            0.97831,
+            -0.039702
+          ],
+          "peak": 19656
+        },
+        {
+          "line": 18,
+          "tick": 10920,
+          "old_exact": false,
+          "offsets": [
+            0.030797,
+            0.982663,
+            0.029402
+          ],
+          "peak": 19336
+        },
+        {
+          "line": 19,
+          "tick": 11058,
+          "old_exact": false,
+          "offsets": [
+            0.018718,
+            0.958427,
+            0.017344
+          ],
+          "peak": 24994
+        }
+      ],
+      "load1": [
+        "51b83c3fc24559c051da929fad77d12b9ac737a21ba93111ff05887ca64b0343",
+        1
+      ],
+      "load2": [
+        "e020cd582ec232d861a1b9754e35d0c51b13f5cbb24479001e20146260a3471c",
+        508
+      ]
+    },
+    "detour-BA": {
+      "checks": {
+        "separate start": true,
+        "initial state": true,
+        "dialogue order": true,
+        "story scenes": true,
+        "single film": true,
+        "same-room damage and release": true,
+        "initial enemy": true,
+        "prepared lighter": true,
+        "escape": true,
+        "control before door": true,
+        "one save per machine": true,
+        "one ribbon 1": true,
+        "one ribbon 2": true,
+        "hall entrance": true,
+        "walk back to entrance": true,
+        "two flights and floor": true,
+        "detour": true,
+        "stereo 44100": true,
+        "non-silent XA": true,
+        "XA vs control offsets": true,
+        "restore 1": true,
+        "restore 2": true
+      },
+      "rooms": [
+        [
+          "10D",
+          1616
+        ],
+        [
+          "101",
+          2565
+        ],
+        [
+          "100",
+          627
+        ],
+        [
+          "101",
+          468
+        ],
+        [
+          "102",
+          306
+        ],
+        [
+          "103",
+          280
+        ],
+        [
+          "104",
+          509
+        ],
+        [
+          "103",
+          208
+        ],
+        [
+          "104",
+          1607
+        ],
+        [
+          "106",
+          620
+        ],
+        [
+          "105",
+          623
+        ],
+        [
+          "107",
+          2354
+        ],
+        [
+          "105",
+          938
+        ],
+        [
+          "108",
+          468
+        ],
+        [
+          "109",
+          491
+        ],
+        [
+          "10A",
+          512
+        ],
+        [
+          "110",
+          554
+        ],
+        [
+          "200",
+          774
+        ]
+      ],
+      "events": {
+        "grab": 624,
+        "break-free": 728,
+        "climb": 781,
+        "on-container": 836,
+        "descend": 867,
+        "take-115": 4249,
+        "take-129": 4377,
+        "save-1": 4414,
+        "take-97": 4509,
+        "unlock-134": 5097,
+        "take-4": 7421,
+        "take-65": 7516,
+        "take-66": 11432,
+        "barricade": 12809,
+        "rope-lit": 12887,
+        "rope-control": 12988,
+        "enter-109": 13189,
+        "dog-rush": 13276,
+        "door-174": 13513,
+        "enter-10A": 13680,
+        "scene-16-59328": 14466,
+        "enter-200": 14746,
+        "save-2": 15012
+      },
+      "min_distance_squared": 1168865,
+      "dialogue": [
+        {
+          "line": 0,
+          "tick": 1641,
+          "old_exact": false,
+          "offsets": [
+            0.090429,
+            0.987632,
+            0.093232
+          ],
+          "peak": 15555
+        },
+        {
+          "line": 7,
+          "tick": 1749,
+          "old_exact": false,
+          "offsets": [
+            0.19575,
+            0.987385,
+            0.191126
+          ],
+          "peak": 19370
+        },
+        {
+          "line": 8,
+          "tick": 1875,
+          "old_exact": false,
+          "offsets": [
+            -0.036183,
+            0.968152,
+            -0.035909
+          ],
+          "peak": 19135
+        },
+        {
+          "line": 9,
+          "tick": 1971,
+          "old_exact": false,
+          "offsets": [
+            0.021566,
+            0.97966,
+            0.02787
+          ],
+          "peak": 17619
+        },
+        {
+          "line": 1,
+          "tick": 2349,
+          "old_exact": false,
+          "offsets": [
+            -0.010662,
+            0.860697,
+            -0.020301
+          ],
+          "peak": 16889
+        },
+        {
+          "line": 2,
+          "tick": 2469,
+          "old_exact": false,
+          "offsets": [
+            -0.055428,
+            0.94131,
+            -0.058942
+          ],
+          "peak": 17702
+        },
+        {
+          "line": 3,
+          "tick": 2571,
+          "old_exact": false,
+          "offsets": [
+            0.034191,
+            0.967913,
+            0.037836
+          ],
+          "peak": 20043
+        },
+        {
+          "line": 4,
+          "tick": 2757,
+          "old_exact": false,
+          "offsets": [
+            -0.04248,
+            0.995909,
+            -0.038644
+          ],
+          "peak": 21703
+        },
+        {
+          "line": 5,
+          "tick": 2979,
+          "old_exact": false,
+          "offsets": [
+            0.027756,
+            0.998238,
+            0.031399
+          ],
+          "peak": 13963
+        },
+        {
+          "line": 6,
+          "tick": 3099,
+          "old_exact": false,
+          "offsets": [
+            0.006137,
+            0.980939,
+            0.018193
+          ],
+          "peak": 19814
+        },
+        {
+          "line": 11,
+          "tick": 9478,
+          "old_exact": true,
+          "offsets": [
+            0.003306,
+            1.0,
+            0.003306
+          ],
+          "peak": 17459
+        },
+        {
+          "line": 12,
+          "tick": 9694,
+          "old_exact": false,
+          "offsets": [
+            0.163027,
+            0.969543,
+            0.162864
+          ],
+          "peak": 24791
+        },
+        {
+          "line": 13,
+          "tick": 10086,
+          "old_exact": false,
+          "offsets": [
+            0.22437,
+            0.996276,
+            0.226628
+          ],
+          "peak": 17709
+        },
+        {
+          "line": 20,
+          "tick": 10302,
+          "old_exact": false,
+          "offsets": [
+            -0.021596,
+            0.974625,
+            -0.031163
+          ],
+          "peak": 16066
+        },
+        {
+          "line": 21,
+          "tick": 10452,
+          "old_exact": false,
+          "offsets": [
+            -0.051391,
+            0.974671,
+            -0.057008
+          ],
+          "peak": 15060
+        },
+        {
+          "line": 22,
+          "tick": 10530,
+          "old_exact": false,
+          "offsets": [
+            -0.078321,
+            0.9742,
+            -0.140606
+          ],
+          "peak": 21094
+        },
+        {
+          "line": 16,
+          "tick": 10692,
+          "old_exact": false,
+          "offsets": [
+            0.127202,
+            0.948844,
+            0.121242
+          ],
+          "peak": 18741
+        },
+        {
+          "line": 17,
+          "tick": 10866,
+          "old_exact": false,
+          "offsets": [
+            -0.022127,
+            0.97831,
+            -0.039702
+          ],
+          "peak": 19656
+        },
+        {
+          "line": 18,
+          "tick": 10920,
+          "old_exact": false,
+          "offsets": [
+            0.030797,
+            0.982663,
+            0.029402
+          ],
+          "peak": 19336
+        },
+        {
+          "line": 19,
+          "tick": 11058,
+          "old_exact": false,
+          "offsets": [
+            0.018718,
+            0.958427,
+            0.017344
+          ],
+          "peak": 24994
+        }
+      ],
+      "load1": [
+        "065117477afb71b1e79a2abcbc0c12c1ff8d4abc9f06636998c8bd174e6d9b06",
+        1
+      ],
+      "load2": [
+        "60a2b014fad23f5a6ce08c2a4f0eb711ebf0a8bd9e8f28acd5393d68b81fb20e",
+        508
+      ]
+    },
+    "detour-slots": {
+      "checks": {
+        "four slots": true,
+        "two slots": true,
+        "bad slot isolated": true,
+        "valid slot survived": true
+      }
+    },
+    "upper-return": {
+      "checks": {
+        "climbed back": true
+      },
+      "turn": [
+        [
+          "4953",
+          "-28078",
+          "-5344",
+          "-24213",
+          "1024"
+        ],
+        [
+          "4980",
+          "-28079",
+          "-5695",
+          "-23845",
+          "3072"
+        ],
+        [
+          "5065",
+          "-28044",
+          "-7200",
+          "-20000",
+          "3072"
+        ]
+      ]
+    },
+    "archive": {
+      "checks": {
+        "both manuals and pages": true,
+        "archive index with second manual reopened": true,
+        "pages 131": true,
+        "pages 132": true,
+        "reopened pages": true,
+        "при чтении документов просвечивает край сцены": true
+      },
+      "entries": [
+        [
+          "0",
+          "enter-10D",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "",
+          "1",
+          "0"
+        ],
+        [
+          "4",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "6",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "8",
+          "check-131",
+          "1",
+          "2"
+        ],
+        [
+          "22",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "24",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "26",
+          "file-131",
+          "4",
+          "131"
+        ],
+        [
+          "28",
+          "page-1",
+          "4",
+          "131"
+        ],
+        [
+          "30",
+          "",
+          "0",
+          "131"
+        ],
+        [
+          "32",
+          "",
+          "1",
+          "0"
+        ],
+        [
+          "34",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "36",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "38",
+          "check-132",
+          "1",
+          "2"
+        ],
+        [
+          "52",
+          "",
+          "1",
+          "2"
+        ],
+        [
+          "54",
+          "file-132",
+          "4",
+          "132"
+        ],
+        [
+          "56",
+          "page-1",
+          "4",
+          "132"
+        ],
+        [
+          "58",
+          "file-131",
+          "4",
+          "131"
+        ],
+        [
+          "60",
+          "",
+          "0",
+          "131"
+        ],
+        [
+          "62",
+          "",
+          "1",
+          "0"
+        ],
+        [
+          "64",
+          "",
+          "4",
+          "131"
+        ],
+        [
+          "66",
+          "",
+          "4",
+          "132"
+        ],
+        [
+          "68",
+          "",
+          "4",
+          "132"
+        ],
+        [
+          "70",
+          "page-1",
+          "4",
+          "132"
+        ],
+        [
+          "72",
+          "",
+          "4",
+          "132"
+        ],
+        [
+          "74",
+          "",
+          "1",
+          "0"
+        ],
+        [
+          "76",
+          "",
+          "0",
+          "0"
+        ]
+      ],
+      "document_digests": {
+        "cover131": "74481fb509237189eba486bbb8f51a4e90cc3c3410f453622d4534383c6bf5b6",
+        "page131": "cbcde7b3280d7d92f6ac88923d0744a86d926f89b4723e09a6006aea955ce292",
+        "cover132": "b680c4046dd3308a76970034e785cd623dcf122df91813289745bf8a19a674b4",
+        "page132": "0c05920397b7fc86d50ca3c41d74e5d234e42063f69f8424b9e3bb91ec4fcc9c",
+        "reopen": "b680c4046dd3308a76970034e785cd623dcf122df91813289745bf8a19a674b4",
+        "page-again": "0c05920397b7fc86d50ca3c41d74e5d234e42063f69f8424b9e3bb91ec4fcc9c"
+      },
+      "full_frame": {
+        "cover": {
+          "pixels": 0,
+          "on_page": 0
+        },
+        "page2": {
+          "pixels": 0,
+          "on_page": 0
+        },
+        "page_rect_xywh": [
+          80,
+          30,
+          800,
+          600
+        ]
+      },
+      "outer_edge": {
+        "cover131": {
+          "top": {
+            "count": 959,
+            "solid": 959,
+            "half_world": 3
+          },
+          "left": {
+            "count": 719,
+            "solid": 719,
+            "half_world": 1
+          }
+        },
+        "cover132": {
+          "top": {
+            "count": 959,
+            "solid": 959,
+            "half_world": 3
+          },
+          "left": {
+            "count": 719,
+            "solid": 719,
+            "half_world": 1
+          }
+        },
+        "list": {
+          "top": {
+            "count": 959,
+            "solid": 959,
+            "half_world": 3
+          },
+          "left": {
+            "count": 719,
+            "solid": 719,
+            "half_world": 1
+          }
+        },
+        "reopen": {
+          "top": {
+            "count": 959,
+            "solid": 959,
+            "half_world": 3
+          },
+          "left": {
+            "count": 719,
+            "solid": 719,
+            "half_world": 1
+          }
+        }
+      }
+    },
+    "hd": {
+      "checks": {
+        "RE3 test replacement and mask": true,
+        "RE3 fallback": true
+      },
+      "samples": [
+        [
+          "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+          "b3c1af86d2a554d162b2ee38422a27e89429afc6a1210da1022066417410fefb",
+          "001a3a9265be8d02746e78373a4bc885b24716f9f4271084398670f202ea22be"
+        ],
+        [
+          "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+          "b3c1af86d2a554d162b2ee38422a27e89429afc6a1210da1022066417410fefb",
+          "8ea25795b13e20eeda9f70e4817e429ebb10bd77b8e7d50ae4e8d7f5e9ba800a"
+        ],
+        [
+          "2259e8e371209cf32c0b1f9dad4b032dfb78bd3805a7d42f15b6d454c9fd1c6c",
+          "b3c1af86d2a554d162b2ee38422a27e89429afc6a1210da1022066417410fefb",
+          "001a3a9265be8d02746e78373a4bc885b24716f9f4271084398670f202ea22be"
+        ]
+      ]
+    }
+  },
+  "old": {
+    "chapter": "aad1c13030c9a15a0631824e73a5a4c520ab6154975f8903e5981831e4599a5b",
+    "uptown": "f9523176febc6f43f4e956d7a7e004ce8363471aba9d2661b893c733c6ddf71b"
+  },
+  "blocked": [],
+  "failed": []
+}

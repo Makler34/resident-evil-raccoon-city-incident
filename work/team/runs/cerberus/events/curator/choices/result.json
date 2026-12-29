@@ -1,0 +1,163 @@
+{
+  "module": "4495c189326246c1fd0aaf391b1900eea76c48758b9b04c9dffb1385f11a1dcd",
+  "checks": [
+    {
+      "input": "AB-22-choice-0.txt",
+      "intro": true,
+      "sha256": "85c1995e6cae95c9be6da056aab62b63e32904bf70145d66aa7ebca0bfc79ef4",
+      "trace": "6719d2fa879adb0532d080847e975bec9769bc64757a606e0c4a3148cad0593c",
+      "ticks": 15668,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 15068,
+      "prompt": 15068,
+      "input_offset": 0,
+      "hp": 66,
+      "end_hp": 0,
+      "outcome": "timeout",
+      "at": 428,
+      "hits": [
+        460,
+        547
+      ]
+    },
+    {
+      "input": "AB-22-choice-209.txt",
+      "intro": true,
+      "sha256": "a4f6b43513a02d2ee4bab05ff179fc3011fc281f7ace21d89f16186633a24c6b",
+      "trace": "837c1e08181c32a58b69b5ae9c44b6a4bf7e121e41cc7d4489e779c5b5744209",
+      "ticks": 15428,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 15068,
+      "prompt": 15068,
+      "input_offset": 209,
+      "hp": 66,
+      "end_hp": 0,
+      "outcome": "fight",
+      "at": 209,
+      "hits": [
+        263,
+        350
+      ]
+    },
+    {
+      "input": "AB-22-choice-254.txt",
+      "intro": true,
+      "sha256": "1c7182b631880a588f195813f5109d1bb2c4d8f33384062aa95a5f48c8f4f8b2",
+      "trace": "aa740ad28abc8c8fc6abd36a34168c1b28de25acda5318531083d4231c06f3dc",
+      "ticks": 15720,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 15068,
+      "prompt": 15068,
+      "input_offset": 254,
+      "hp": 66,
+      "end_hp": 66,
+      "hall": 534
+    },
+    {
+      "input": "AB-22-choice-328.txt",
+      "intro": true,
+      "sha256": "09233f2f6c46313b34f940ab06ca9aef5b76e3a1af53fc67f2b0db1f6fefe7f9",
+      "trace": "300f0c3f95eb2dbaaa512db41efb6b4f26c8e44e98644817370a93e6b908a5db",
+      "ticks": 15794,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 15068,
+      "prompt": 15068,
+      "input_offset": 328,
+      "hp": 66,
+      "end_hp": 66,
+      "hall": 599
+    },
+    {
+      "input": "AB-25-choice-0.txt",
+      "intro": true,
+      "sha256": "bd907bfad34c318268269925d2fd822db4902d9e7bce47339a3e6b4ff33cb685",
+      "trace": "5f0e703f32a0457869ac4e102b96e2915c2472718e49823f5f3ddbef5fd6138d",
+      "ticks": 15713,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 14993,
+      "prompt": 14993,
+      "input_offset": 0,
+      "hp": 88,
+      "end_hp": 0,
+      "outcome": "timeout",
+      "at": 428,
+      "hits": [
+        460,
+        547,
+        634
+      ]
+    },
+    {
+      "input": "AB-25-choice-209.txt",
+      "intro": true,
+      "sha256": "ab6b04015dcddf87f825308a762d5b9a7a8c70e774e235c078af7bc9909687c1",
+      "trace": "aba344c1bdedf21765ee33d733e2d6e38897ffbc74224ebb0a86b11bce70b923",
+      "ticks": 15472,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 14993,
+      "prompt": 14993,
+      "input_offset": 209,
+      "hp": 88,
+      "end_hp": 0,
+      "outcome": "fight",
+      "at": 209,
+      "hits": [
+        263,
+        350,
+        437
+      ]
+    },
+    {
+      "input": "AB-25-choice-254.txt",
+      "intro": true,
+      "sha256": "0210fcaf5ede1bc97f6e186dbb4c8b83f85b9856fc661d53e702eed5ebc9e7cf",
+      "trace": "e18f9e1ff818e41a8b20c35e01c01cc39f7208ef4beed02ab61bc6c5d9df5391",
+      "ticks": 15645,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 14993,
+      "prompt": 14993,
+      "input_offset": 254,
+      "hp": 88,
+      "end_hp": 88,
+      "hall": 534
+    },
+    {
+      "input": "AB-25-choice-328.txt",
+      "intro": true,
+      "sha256": "17c9004f74807769746c105c97335bb18cb8e84412517614f4783dde8d6eefb1",
+      "trace": "dc04ec50ce0e4526e99a7c3d9a746d99eb6e33cfc60c41734bd1a9ea1a8a71c6",
+      "ticks": 15719,
+      "slots": [
+        "01.sav",
+        "02.sav"
+      ],
+      "anchor": 14993,
+      "prompt": 14993,
+      "input_offset": 328,
+      "hp": 88,
+      "end_hp": 88,
+      "hall": 599
+    }
+  ]
+}

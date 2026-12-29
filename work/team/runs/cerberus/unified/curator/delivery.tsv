@@ -1,0 +1,8 @@
+case	exit	detail
+menu	0	4 pages, no user profiles
+newAB	0	scene 0 f512bbb2d7a0c0d043fd62e20e40c6cb38a84bc637e0d6146653591b6eab5255
+newBA	0	scene 0 f512bbb2d7a0c0d043fd62e20e40c6cb38a84bc637e0d6146653591b6eab5255
+intro	0	scene 1 0a46b4d3f563e6eabe28cb892b6376a2fe510dde30c48cc4d4fe3fd79daa7919
+missing	1	Save damaged or missing
+smoke	0	OK
+test	0	PASS AC-06 survive and escape first grip

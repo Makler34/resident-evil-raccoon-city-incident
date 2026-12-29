@@ -1,0 +1,7 @@
+base	sha256	before	matched	changed_or_absent
+night/curator/night5/files.json	5b984acd7bf185c00661d1b37effcef5bd1329d685e81efe8761d21445ef2cfb	578	541	build-game.cmd,build.cmd,City.exe,Raccoon City.exe,README.md,README.txt,launcher/build.cmd,launcher/launch.rc,launcher/main.cpp,launcher/video.h,src/alley.h,src/animation.h,src/audio.h,src/combat.h,src/entry.h,src/events.h,src/game.h,src/grip.h,src/main.cpp,src/motion.h,src/practice_motion.h,src/view.h,src/world.h,tests/chapter.py,tests/uptown.py,tests/around/battle.py,tests/around/machines.py,tests/blast/machines.py,tests/v3/cropped_mask.py,tests/v3/save_music.py,tests/v3/windows.py,tests/v3/around/battle.py,tests/v3/around/machines.py,tests/v3/blast/machines.py,tools/effects.py,tools/opening.cmd,tools/opening.py
+street/source-4.json	a1de2a61140b8f88e8ecdfa9711f81ce370143acf3cff653facbf6e1da0a2fff	81	72	launcher/video.h,src/animation.h,src/combat.h,src/entry.h,src/game.h,src/grip.h,src/main.cpp,src/practice_motion.h,src/view.h
+zfix/source-3.json	6d887e298ae0cbade8dd07d4d4aff6109717f24a84cfefc669a98a4ccb40f0ce	81	78	launcher/video.h,src/main.cpp,src/view.h
+unified/package-2.json	b9008a4567d9bcae618a811acdabca177adf370a75667892d8c2573069eae426	583	581	Raccoon City.exe,src/view.h
+unified/package.json	767f12637dc8f5276a8b589bbdd3c886400aa060c2e035310fc3a2f990cd5a93	583	583	-
+unified/release.json	7557f6edd7c39f37a5e5507e9bf856623095c080952d4e98f3414ee3e619c00f	412	412	-

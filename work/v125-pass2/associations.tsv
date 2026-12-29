@@ -1,0 +1,240 @@
+atlas_id	area	floors	game	physical	mapping	geometry	cameras	doors	spawns	conditions	note	compatible_adjacent_pass1	observed_adjacent_pass1	pairs_pass1	portal_neighbors	matched_cameras_xz
+A01	A	a1	RE2	118	verified	partial	partial	partial	partial	partial	Порядок от магазина через 102 и 118 к 119 повторён в A. Среднее звено улицы остаётся 118 даже без опорных имён.	A02,A05	A02,A05		A02,A05	
+A02	A	a1	RE2	102	verified	partial	partial	partial	partial	partial	После 101 обе записи A входят в 102 до 118. Альтернатива 119 лежит за 118 у автобуса. Ветку 11D в этот порядок не включаем.	A01,A06	A01,A06		A01,A06	
+A03	A	a1	RE2	11A	verified	partial	partial	partial	partial	partial	Между аварией 119 и последней улицей 11B лежит 11A. Предмет 20 и две команды появления на первом диске поддерживают этот выбор. Сосед 101 стоит по другую сторону 118.	A04,A05	A04,A05		A04,A05	
+A04	A	a1	RE2	11B	verified	partial	partial	partial	partial	partial	Из 11A в 103 ведёт 11B. Альтернативный 11D имеет вход со стороны 101 и в обеих записях A не заменяет 11B.	A03,A07	A03,A07		A03,A07	
+A05	A	a1	RE2	119	verified	partial	partial	partial	partial	partial	В цепочке 102 → 118 → 119 → 11A место перед салоном занимает 119. Вариант 102 прилегает к магазину 101.	A01,A03	A01,A03		A01,A03	
+A06	A	a1	RE2	101	verified	partial	partial	partial	partial	partial	Магазин Кендо между стартом 100 и 102. Сопоставляется с двумя выкладками патронов в каталоге.	A02,A08	A02,A08		A02,A08	
+A07	A	a1,b1	RE2	103	verified	partial	partial	partial	partial	partial	Двор связывает конец улицы 11B с вестибюлем 200. Не переносить на него координаты RE3.	A04,B10	A04,B10		A04,B10	
+A07	A	a1,b1	RE3	R110,R125	verified	partial	partial	partial	partial	partial	Вход в R111 на этаже 3 и две парные высадки из R10A и R124. У R110 и R125 общие 14 границ XZ. С двором 103 общих ракурсов нет, перенос координат исключён.	B10,F05	B10,F05	R110=0,0 R125=0,0	B10,F05	
+A08	A	a1	RE2	100	verified	partial	partial	partial	partial	partial	Западная точка старта обоих A перед магазином 101. Для Клэр расчёт и измерение Z расходятся на 100.	A06	A06		A06	
+A09	A	a2	RE2	104	verified	partial	partial	partial	partial	partial	Восточный старт обоих B, первая дверь в 105 на пути к сторожке.	A11	A11		A11	
+A10	A	a2	RE2	106	verified	partial	partial	partial	partial	partial	Помещение Hut между 105 и 107, проверяется вход с ключом 88.	A11,A12	A11,A12		A11,A12	
+A11	A	a2	RE2	105	verified	partial	partial	partial	partial	partial	Задний двор между восточным стартом 104 и сторожкой 106.	A09,A10	A09,A10		A09,A10	
+A12	A	a2	RE2	107	verified	partial	partial	partial	partial	partial	От сторожки 106 к площадке 108 через восточный двор. Бонусный 11C исключён из этой привязки.	A10,B24	A10,B24		A10,B24	
+B01	B	b1	RE2	204	verified	partial	partial	partial	partial	partial	Г-образный участок 201–205 с ответвлением в 203.	B07,B14,B19	B07,B14,B19		B07,B14,B19	
+B02	B	b1	RE2	208	verified	partial	partial	partial	partial	partial	Фотолаборатория. Единственный внешний сосед 207, собственный переход не считать второй комнатой.	B18	B18		B18	
+B02	B	b1	RE3	R117	verified	partial	partial	partial	partial	partial	Ресурс 208 совпал с R117 по всем 15 границам и 11 индексам камер. Из R117 команда 34 возвращает к R114. У Джилл есть визит main/27.	B18	B18	R117=0,0	B18	1/208=R117/11/15,2/208=R117/11/15
+B03	B	b1	RE2	20A	verified	partial	partial	partial	partial	partial	Коридор связывает холл 200, офис 20B и 20C.	B04,B08,B10	B04,B08,B10		B04,B08,B10	
+B04	B	b1	RE2	20B	verified	partial	partial	partial	partial	partial	Восточный офис на стыке 20A, 20F и лестницы 116.	B03,B05,B15	B03,B05,B15		B03,B05,B15	
+B05	B	b1,b2	RE2	116	verified	partial	partial	partial	partial	partial	Восточная лестница связывает офис 20B с этажом 109.	B04,B21	B04,B21		B04,B21	
+B06	B	b1	RE2	209	verified	partial	partial	partial	partial	partial	Две двери между западным офисом 202 и лестничным коридором 207.	B17,B18	B17,B18		B17,B18	
+B06	B	b1	RE3	R113	verified	partial	partial	partial	partial	partial	Между R112 и R114. Обе стороны проверять отдельно для каждой из пар дверных команд.	B17,B18	B17,B18	R113=8,8	B17,B18	1/209=R113/8/14,2/209=R113/8/14
+B07	B	b1	RE2	203	verified	partial	partial	partial	partial	partial	Тупик из 204 с меткой Document room.	B01	B01		B01	
+B08	B	b1	RE2	20C	verified	partial	partial	partial	partial	partial	Из 20A к пресс-залу 20D и двум проёмам 20E.	B03,B09,B11,B13	B03,B09,B11,B13		B03,B09,B11,B13	
+B09	B	b1	RE2	20E	verified	partial	partial	partial	partial	partial	Вход 20C+7146 требует ключ 90, высадка Z −13000, ракурс 3. Обратная дверь 20E+5910. Предметы 60, 58 и 86, отдельная зона от B11 во всех четырёх расчётах.	B08	B08		B08	
+B10	B	b1	RE2	200	verified	partial	partial	partial	partial	partial	Холл с пятью направлениями, включая двор 103 и галерею 110.	A07,B03,B14,B17,B27	A07,B03,B14,B17,B27		A07,B03,B14,B17,B27	
+B10	B	b1	RE3	R111	verified	partial	partial	partial	partial	partial	Холл от двора R110 или R125 к R112. Общие камеры с верхним ярусом RE2 требуют разделения.	A07,B17	A07,B17	R111=15,15	A07,B17	1/200=R111/15/40,2/200=R111/15/40
+B11	B	b1	RE2	20E	verified	partial	partial	partial	partial	partial	Второй вход 20C+7178 без ключа, Z −25600, ракурс 0, выход 20E+5942. Для обоих входов во всех сценариях статический путь есть только к своей двери. Отдельный ресурс не требуется.	B08	B08		B08	
+B12	B	b1	RE2	206	verified	partial	partial	partial	partial	partial	Переговорная на ответвлении из 205, второй внешней двери в данных нет.	B19	B19		B19	
+B12	B	b1	RE3	R116	verified	partial	partial	partial	partial	partial	Пара 206 и R116 совпала по 20 границам и 13 индексам камер. Ветка police/2 и возврат R116+342 в R115. Дополнительный ракурс RE3 оставлен отдельно.	B19	B19	R116=0,0	B19	1/206=R116/13/20,2/206=R116/13/20
+B13	B	b1	RE2	20D	verified	partial	partial	partial	partial	partial	Пресс-зал, тупик из 20C. Две другие двери из 20C ведут в 20E.	B08	B08		B08	
+B14	B	b1	RE2	201	verified	partial	partial	partial	partial	partial	Приёмная между холлом 200 и коридором 204.	B01,B10	B01,B10		B01,B10	
+B15	B	b1	RE2	20F	verified	partial	partial	partial	partial	partial	Пересечение у офиса 20B с выходами в 210 и подвал 211.	B04,B16,B40	B04,B16,B40		B04,B16,B40	
+B16	B	b1	RE2	210	verified	partial	partial	partial	partial	partial	Комната дежурного с единственным соседом 20F.	B15	B15		B15	
+B17	B	b1	RE2	202	verified	partial	partial	partial	partial	partial	Западный офис ограничен холлом 200 и складом улик 209.	B06,B10	B06,B10		B06,B10	
+B17	B	b1	RE3	R112	verified	partial	partial	partial	partial	partial	Между R111 и R113. Выбор входа проверять по герою Джилл.	B06,B10	B06,B10	R112=12,12	B06,B10	1/202=R112/12/10,2/202=R112/12/10
+B18	B	b1	RE2	207	verified	partial	partial	partial	partial	partial	Первый этаж. Соседи 205, 208 и 209 отличают этот пролёт от 10C. Вход к 10C на нижней отметке.	B02,B06,B19,B34	B02,B06,B19,B34		B02,B06,B19,B34	
+B18	B	b1	RE3	R114	verified	partial	partial	partial	partial	partial	Узел у фотолаборатории с дверями в R113, R115, R117 и R118. Не смешивать с верхней лестницей.	B02,B06,B19,B34	B02,B06,B19,B34	R114=6,6	B02,B06,B19,B34	1/207=R114/6/8,2/207=R114/6/8
+B19	B	b1	RE2	205	verified	partial	partial	partial	partial	partial	Между 204 и лестницей 207 есть дверь в зал 206. Положение досок проверять по состоянию окна.	B01,B12,B18	B01,B12,B18		B01,B12,B18	
+B19	B	b1	RE3	R115	verified	partial	partial	partial	partial	partial	Путь от R114 к R116 в серии police. Сцену окна анализировать отдельно.	B12,B18	B12,B18	R115=11,11	B12,B18	1/205=R115/11/11,2/205=R115/11/11
+B20	B	b2	RE2	21B	verified	partial	partial	partial	partial	partial	Кабинет с выходами в 10A и 10D, скрытый маршрут в 308.	B23,B31,B47	B23,B31,B47		B23,B31,B47	
+B21	B	b2	RE2	109	verified	partial	partial	partial	partial	partial	Узел 108–10A с выходом к восточной лестнице 116.	B05,B23,B24	B05,B23,B24		B05,B23,B24	
+B23	B	b2	RE2	10A	verified	partial	partial	partial	partial	partial	Коридор у вертолёта. Ответвления к 10B, 10F и кабинету 21B.	B20,B21,B30,B33	B20,B21,B30,B33		B20,B21,B30,B33	
+B24	B	b2	RE2	108	verified	partial	partial	partial	partial	partial	Площадка на крыше между двориком 107 и 109, без подстановки бонусной крыши.	A12,B21	A12,B21		A12,B21	
+B25	B	b2,b3	RE2	112	verified	partial	partial	partial	partial	partial	Библиотека с переходами к 110, 117 и 113. Вертикальные зоны считать раздельно.	B26,B27,B37	B26,B27,B37		B26,B27,B37	
+B26	B	b2	RE2	113	verified	partial	partial	partial	partial	partial	Узел 113 между 112 и 114. Ключ 90 в таблице Леона и его применение в 20C уточняют место. Не все варианты этого перехода одинаковы на дисках.	B25,B28	B25,B28		B25,B28	
+B27	B	b2	RE2	110	verified	partial	partial	partial	partial	partial	Верхний холл между 200, библиотекой и комнатой сохранения 10F.	B10,B25,B33	B10,B25,B33		B10,B25,B33	
+B28	B	b2	RE2	114	verified	partial	partial	partial	partial	partial	Коридор у S.T.A.R.S. с дверями в 115 и верхнюю часть 10C. Не объединять с 113.	B26,B29,B34	B26,B29,B34		B26,B29,B34	
+B28	B	b2	RE3	R119	verified	partial	partial	partial	partial	partial	От верхней лестницы R118 к запертой двери R11A. Не смешивать с лестничной площадкой.	B29,B34	B29,B34	R119=6,6	B29,B34	1/114=R119/7/4,2/114=R119/7/4
+B29	B	b2	RE2	115	verified	partial	partial	partial	partial	partial	Кабинет S.T.A.R.S. с одним выходом в коридор 114.	B28	B28		B28	
+B29	B	b2	RE3	R11A	verified	partial	partial	partial	partial	partial	Кабинет в тупике за R119. Проверить использование ключа 117.	B28	B28	R11A=13,13	B28	1/115=R11A/13/30,2/115=R11A/13/30
+B30	B	b2	RE2	10B	verified	partial	partial	partial	partial	partial	Склад произведений, боковое помещение у 10A.	B23	B23		B23	
+B31	B	b2	RE2	10D	verified	partial	partial	partial	partial	partial	Коридор кабинета между 21B и выставочной комнатой 10E.	B20,B32	B20,B32		B20,B32	
+B32	B	b2	RE2	10E	verified	partial	partial	partial	partial	partial	Ответвление от 10D ведёт в 10E с командой предмета 67 на диске Леона. Ветку не определяем только по имени Reception room.	B31	B31		B31	
+B33	B	b2	RE2	10F	verified	partial	partial	partial	partial	partial	Верхняя комната сохранения между 10A и холлом 110.	B23,B27	B23,B27		B23,B27	
+B34	B	b2	RE2	10C	verified	partial	partial	partial	partial	partial	Верхний пролёт. Вход из 114 на Y −3600, из 207 на Y 0. Не отождествлять весь ресурс с плоской площадкой.	B18,B28	B18,B28		B18,B28	
+B34	B	b2	RE3	R118	verified	partial	partial	partial	partial	partial	Лестничный ресурс между R114 и R119. Отметки входов различаются, верхняя площадка связана с R119.	B18,B28	B18,B28	R118=10,10	B18,B28	1/10C=R118/10/8,2/10C=R118/10/8
+B35	B	b3	RE2	111	verified	partial	partial	partial	partial	partial	Часовой механизм с входом из 117 и спуском к 219.	B37,B41	B37,B41		B37,B41	
+B37	B	b3	RE2	117	verified	partial	partial	partial	partial	partial	Верхняя галерея соединяет библиотеку 112 с часами 111.	B25,B35	B25,B35		B25,B35	
+B38	B	b0	RE2	214	verified	partial	partial	partial	partial	partial	Два независимых признака — единственный внешний сосед 211 и перенос содержимого шкафа A → B.	B40	B40		B40	
+B39	B	b0	RE2	215	verified	partial	partial	partial	partial	partial	Морг за дверью из 211, на входе указан ключ 92.	B40	B40		B40	
+B40	B	b0	RE2	211	verified	partial	partial	partial	partial	partial	Узел с шестью соседями, в том числе 214, 215, 216 и 20F.	B15,B38,B39,B43,B45,B46	B15,B38,B39,B43,B45,B46		B15,B38,B39,B43,B45,B46	
+B41	B	b0	RE2	219	verified	partial	partial	partial	partial	partial	Тюремный коридор между 216, 21A и 301. Люк из 111 проверять отдельно.	B35,B42,B44,B46	B35,B42,B44,B46		B35,B42,B44,B46	
+B42	B	b0	RE2	301	verified	partial	partial	partial	partial	partial	Камеры заключённых, тупик за 219.	B41	B41		B41	
+B43	B	b0	RE2	213	verified	partial	partial	partial	partial	partial	Тупик 211 → 213 → 211. У соседних 214 и 215 другие предметы, отдельное хранилище и запертая дверь. ROOM.H обозначает 213 как Machine room.	B40	B40		B40	
+B44	B	b0	RE2	21A	verified	partial	partial	partial	partial	partial	Псарня ведёт от 219 к 302.	B41,C13	B41,C13		B41,C13	
+B45	B	b0	RE2	212	verified	partial	partial	partial	partial	partial	Внешний проход из 211 к стройплощадке 307.	B40,C05	B40,C05		B40,C05	
+B46	B	b0	RE2	216	verified	partial	partial	partial	partial	partial	Подземный гараж между 211 и 219.	B40,B41	B40,B41		B40,B41	
+B47	B	b0	RE2	308	verified	partial	partial	partial	partial	partial	Скрытый проход из кабинета 21B в 300.	B20,B48	B20,B48		B20,B48	
+B48	B	b0	RE2	300	verified	partial	partial	partial	partial	partial	Скрытая комната за проходом 308 с выходом к 309. Проверять по диску Клэр.	B47,C01	B47,C01		B47,C01	
+C01	C	c0	RE2	309	verified	partial	partial	partial	partial	partial	Ветка Клэр между скрытой комнатой 300 и выходом 30A.	B48,C10	B48,C10		B48,C10	
+C02	C	c0	RE2	306	verified	partial	partial	partial	partial	partial	Тупик с ключом 92 за 305. Сопоставление отстойника через предмет, без вывода о состоянии ящиков.	C04	C04		C04	
+C03	C	c0	RE2	30B	verified	partial	partial	partial	partial	partial	Восточная часть 30B у выхода в 305. В линии Леона B эпизод Ады со Шерри опознаётся по команде 30B+5562 (флаг 3.80) и ракурсу 8 в визите 45. На диске Клэр в 30B+3038 предмет 24 × 6, флаг 193. Шерри идёт к мосткам из 307. Отдельная комната для лаза не загружается.					
+C04	C	c0	RE2	305	verified	partial	partial	partial	partial	partial	В 305 входы из 30B и 307 расходятся по ракурсам 5 и 0. Оба идут к 306 через участок ракурса 2. Проход Ады проверен отдельно от Шерри.	C02,C05,C06,C08	C02,C05,C06,C08		C02,C05,C06,C08	
+C05	C	c0	RE2	307	verified	partial	partial	partial	partial	partial	307 со стороны 212 и 30D имеет входные ракурсы 0 и 1. Вариант Клэр продолжает ход к группе 4,5,9 и дальше к 305.	B45,C04,C11	B45,C04,C11		B45,C04,C11	
+C06	C	c0	RE2	307	verified	partial	partial	partial	partial	partial	Зона 307 у высадки из 305 имеет ракурс 5 и Z 7676. На диске Клэр обратный выход 4250, на первом диске предмет 21 около этой зоны. Отделена от подхода 212 по записи движения.	C04	C04		C04	
+C07	C	c0	RE2	304	verified	partial	partial	partial	partial	partial	Выход ветки Леона между боссом 303 и северным проходом 402.	C09,C16	C09,C16		C09,C16	
+C08	C	c0	RE2	30B	verified	partial	partial	partial	partial	partial	В 30B сходятся 302,303,30C и проход в 305. Опорная сторона с ракурсами 0–2 отделяется от конца лаза при движении Ады.	C04,C09,C12,C13	C04,C09,C12,C13		C04,C09,C12,C13	
+C09	C	c0	RE2	303	verified	partial	partial	partial	partial	partial	Ветка Леона из 30B к 304 через помещение встречи.	C07,C08	C07,C08		C07,C08	
+C10	C	c0	RE2	30A	verified	partial	partial	partial	partial	partial	Выход Клэр из 309 к 400.	C01,C17	C01,C17		C01,C17	
+C11	C	c0	RE2	30D	verified	partial	partial	partial	partial	partial	Восточная кладовая в тупике у 307. Проектный люк в C28 рассматривается отдельно.	C05	C05		C05	
+C12	C	c0	RE2	30C	verified	partial	partial	partial	partial	partial	Западная кладовая у 30B. У Леона B расход после бонусного оружия не считать обычным.	C08	C08		C08	
+C13	C	c0	RE2	302	verified	partial	partial	partial	partial	partial	Проход от псарни 21A к септику 30B.	B44,C08	B44,C08		B44,C08	
+C14	C	c1	RE2	401	verified	partial	partial	partial	partial	partial	Верх 401, Y −7200. Вход 400+5446 даёт ракурс 0, второй подход от 404 использует ракурс 2. Нижние входы учтены отдельно.	C17,C20	C17,C20		C17,C20,C31	
+C15	C	c1	RE2	403	verified	partial	partial	partial	partial	partial	Верх 403 с входами от 402 и 404 на этаже 4. Со склада подъём на Y −7200 даёт ракурс 2. У Леона есть спуск и возврат.	C16,C20	C16,C20		C16,C20,C32	
+C16	C	c1	RE2	402	verified	partial	partial	partial	partial	partial	Северная ветка 304–403.	C07,C15	C07,C15		C07,C15	
+C17	C	c1	RE2	400	verified	partial	partial	partial	partial	partial	Южная ветка 30A–401. Возврат из 40C связан со сменой управления.	C10,C14	C10,C14		C10,C14	
+C18	C	c1	RE2	409	verified	partial	partial	partial	partial	partial	Верхние мостки между 40B и 410. На диске Леона предметы 72 и 121.	C19,C22	C19,C22		C19,C22	
+C19	C	c1	RE2	40B	verified	partial	partial	partial	partial	partial	Вентиляция между 405 и 409. Похожие камеры у 40F не заменяют эту цепочку.	C18,C28	C18,C28		C18,C28	
+C20	C	c2	RE2	404	verified	partial	partial	partial	partial	partial	Т-образная развилка соединяет обе диспетчерские с 405.	C14,C15,C28	C14,C15,C28		C14,C15,C28	
+C21	C	c2,d0	RE2	500	verified	partial	partial	partial	partial	partial	Вагон канатной дороги между 40E и 501 с отсечкой возврата.	C27,D02	C27,D02		C27,D02	
+C22	C	c2	RE2	410	verified	partial	partial	partial	partial	partial	Зона сброса между 40A и 409. Отличается от эпизода 40C у Шерри.	C18,C26	C18,C26		C18,C26	
+C23	C	c2	RE2	40D	verified	partial	partial	partial	partial	partial	Переход между 407 и станцией 40E.	C27,C29	C27,C29		C27,C29	
+C24	C	c2	RE2	400	verified	partial	partial	partial	partial	partial	Нижняя часть 400. В Check_map_no при floor ≤ 3 включается вторая страница канализации. В Клэр A нижний выход 400+5478 ведёт в 401 на Y 0, ракурс 8. Верх 400+5446 ведёт в 401 на Y −7200, ракурс 0.				C31	
+C25	C	c2	RE2	40C	verified	partial	partial	partial	partial	partial	Эпизод Шерри из 40F с предметом 73 на диске Клэр. Возврат к 400 не считать пешеходной дверью.	C30	C30		C30	
+C26	C	c2	RE2	40A	verified	partial	partial	partial	partial	partial	Между 408 и 410, проверяется в опытах с аллигатором. Состояние врага отдельно от геометрии.	C22,C33	C22,C33		C22,C33	
+C27	C	c2	RE2	40E	verified	partial	partial	partial	partial	partial	Нижний узел от 40D к вагону 500. Есть отдельный адрес на 501.	C21,C23	C21,C23		C21,C23	
+C28	C	c2	RE2	405	verified	partial	partial	partial	partial	partial	Первый коллектор между 404 и 407, боковой ход в 40B.	C19,C20,C29	C19,C20,C29		C19,C20,C29	
+C29	C	c2	RE2	407	verified	partial	partial	partial	partial	partial	Второй коллектор с выходами на 405, 408 и в 40D.	C23,C28,C33	C23,C28,C33		C23,C28,C33	
+C30	C	c2	RE2	40F	verified	partial	partial	partial	partial	partial	Лаз из 401 в 40C на диске Клэр. Не переносить на обычного взрослого героя.	C25,C31	C25,C31		C25,C31	
+C31	C	c2	RE2	401	verified	partial	partial	partial	partial	partial	Низ 401, Y 0. Вход со стороны шлюза 400+5478 на ракурс 8, по внутреннему люку на ракурс 4, далее выход к 40F. Выкладки внизу и наверху разделены.	C30	C30		C14,C24,C30	
+C32	C	c2	RE2	403	verified	partial	partial	partial	partial	partial	Низ 403, Y 0. На первом диске 8666 и 8698 ведут к ракурсам 4 и 8 в одном месте, 8730 возвращает на ракурс 2. Реальный проход 8666 → 8730 есть у Леона.				C15	
+C33	C	c2	RE2	408	verified	partial	partial	partial	partial	partial	Нижняя площадка у воды между 407 и 40A. Без доказательства доступа из парка.	C26,C29	C26,C29		C26,C29	
+D02	D	d0	RE2	501	verified	partial	partial	partial	partial	partial	Платформа у кабины 500 и первого тоннеля 502.	C21,D03	C21,D03		C21,D03	
+D03	D	d0	RE2	502	verified	partial	partial	partial	partial	partial	Путь от платформы 501 к 508.	D02,D04	D02,D04		D02,D04	
+D04	D	d0	RE2	508	verified	partial	partial	partial	partial	partial	Второй тоннель между 502 и 503.	D03,D07	D03,D07		D03,D07	
+D05	D	d1	RE2	507	verified	partial	partial	partial	partial	partial	Ключ подъёма 94 и вход из 506 при отсутствии платформы.	D08	D08		D08	
+D06	D	d1,e1,e4	RE2	505	verified	partial	partial	partial	partial	partial	Кабина соединена с верхними и нижними вариантами площадки. Не сливать остановки.	D08,E14,E35	D08,E14,E35		D08,E14,E35	
+D07	D	d1	RE2	503	verified	partial	partial	partial	partial	partial	Комната пульта между 508 и двумя состояниями 504 и 506.	D04,D08	D04,D08		D04,D08	
+D08	D	d1,e1	RE2	504,506,509,600	verified	partial	partial	partial	partial	partial	Площадка у 503 представлена 504 и 506, в спуске 509. В B на стороне кабины 505 есть стык с 600. Для остановки A зал 606 относится к E14. У 505 страницу карты меняют сценарий и флаги 99 и 190.	D05,D06,D07,E02	D05,D06,D07,E02		D05,D06,D07	
+E01	E	e1,e4,e6	RE2	601	verified	partial	partial	partial	partial	partial	Лифт с выходами в 602, 606 и 700. Разделить назначения по фазе.	E02,E14,E30	E02,E14,E30		E02,E14,E30	
+E02	E	e1	RE2	602	verified	partial	partial	partial	partial	partial	Проход от технической остановки 600 к лифту 601 и насосной 603.	D08,E01,E04,E35	D08,E01,E04,E35		E01,E04,E35	
+E03	E	e1	RE2	604	verified	partial	partial	partial	partial	partial	Верхняя силовая комната от 603, с предметом 98 на первом диске.	E04	E04		E04	
+E04	E	e1,e2	RE2	603	verified	partial	partial	partial	partial	partial	Насосная связывает 602 с 604 и 605.	E02,E03,E08	E02,E03,E08		E02,E03,E08	
+E08	E	e3	RE2	605	verified	partial	partial	partial	partial	partial	Из 603 к 605 ведёт команда 10762 на первом диске. Верхний вариант 604 отделён ключом 95. Пара имён Power room upper и S не служит единственным признаком.	E04	E04		E04	
+E09	E	e4	RE2	610	verified	partial	partial	partial	partial	partial	Сторона 60C под ключ 97 с предметом 96 в 610 на двух дисках. Это отличает от морозильной камеры и ветки с регистрацией.	E12	E12		E12	
+E10	E	e4	RE2	60D	verified	partial	partial	partial	partial	partial	Холодильная комната из 60C.	E12	E12		E12	
+E11	E	e4	RE2	60F	verified	partial	partial	partial	partial	partial	У 60F дверь со сменой типа действия в 60C. В fingerprints.tsv заходы Леона B и Клэр B зафиксированы условно после регистрации. Обычный доступ без условий не доказан.	E12			E12	
+E12	E	e4	RE2	60C	verified	partial	partial	partial	partial	partial	Восточная развилка к 60D, 60F и 610 с двумя вариантами шахты.	E09,E10,E11,E16	E09,E10,E16		E09,E10,E11,E16	
+E14	E	e4	RE2	606	verified	partial	partial	partial	partial	partial	У 606 стыкуются 601,607 и шахты 608/611. У Леона и Клэр в B наблюдается высадка из 601 на ракурс 6. Платформа в кадре не расширяет границы узла D08.	D06,E01,E16,E17	D06,E01,E16,E17		D06,E01,E16,E17	
+E15	E	e4	RE2	60E	verified	partial	partial	partial	partial	partial	Верх лестницы от 60B к 616.	E21,E26	E21,E26		E21,E26	
+E16	E	e4	RE2	608,611	verified	partial	partial	partial	partial	partial	Ресурсы 608 и 611 имеют 7 одинаковых ракурсов и 27 совпадающих границ на диске Леона. Три выхода на обоих вариантах ведут в 606,60B,60C.	E12,E14,E21	E12,E14,E21		E12,E14,E21	
+E17	E	e4	RE2	607	verified	partial	partial	partial	partial	partial	Охрана при входе из 606. Есть обратная связь к 601, проверить этаж.	E14	E14		E14	
+E18	E	e4	RE2	60A	verified	partial	partial	partial	partial	partial	Из 60B+4470 вход без ключа в 60A. Здесь команда предмета 97 и выход 1554 к 609. Название Private room B в ROOM.H оставлено как внутреннее имя. Буква атласа определена по функции.	E19,E21	E19,E21		E19,E21	
+E19	E	e4	RE2	609	verified	partial	partial	partial	partial	partial	В 609 попадают через 60A+1554, ракурс 2. Изнутри 609+1036 ведёт в 60B с кодом 254, со стороны 60B+4438 код 255. Внутреннее имя Private room A не определяет букву атласа.	E18,E21	E18,E21		E18,E21	
+E21	E	e4	RE2	60B	verified	partial	partial	partial	partial	partial	Западная развилка к спальням 609 и 60A и лестнице 60E.	E15,E16,E18,E19	E15,E16,E18,E19		E15,E16,E18,E19	
+E22	E	e5	RE2	616	verified	partial	partial	partial	partial	partial	Развилка в 616 со стороны 612 и 617. Ракурсы входов 6 и 10, стык через 4 и 11. Проход от 60E локализован как E26 в том же ресурсе.	E25,E27	E25,E27		E25,E27	
+E23	E	e5	RE2	613	verified	partial	partial	partial	partial	partial	Компьютерная в тупике у 614.	E24	E24		E24	
+E24	E	e5	RE2	614	verified	partial	partial	partial	partial	partial	Развилка 612, 613 и 615 перед лабораторией.	E23,E27,E28	E23,E27,E28		E23,E27,E28	
+E25	E	e5	RE2	617	verified	partial	partial	partial	partial	partial	Хранилище из 616 с выходом к 700.	E22,E30	E22,E30		E22,E30	
+E26	E	e5	RE2	616	verified	partial	partial	partial	partial	partial	Подход внутри 616 от 60E+1006, входной ракурс 0. У обоих героев путь к 612 идёт через 0,1,2,3 до развилки. Граница по смене ракурса служит ориентиром.	E15	E15		E15	
+E27	E	e5	RE2	612	verified	partial	partial	partial	partial	partial	Комната управления между 616 и 614.	E22,E24	E22,E24		E22,E24	
+E28	E	e5	RE2	615	verified	partial	partial	partial	partial	partial	Лаборатория P-4 с входом из 614.	E24	E24		E24	
+E30	E	e6	RE2	700	verified	partial	partial	partial	partial	partial	Платформа с двумя сюжетными входами из 601 и 617 и развилкой к 701 и 703.	E01,E25,E31,E33	E01,E25,E31,E33		E01,E25,E31,E33	
+E31	E	e6	RE2	701	verified	partial	partial	partial	partial	partial	Путь от 700 к площадке 702.	E30,E32	E30,E32		E30,E32	
+E32	E	e6	RE2	702	verified	partial	partial	partial	partial	partial	Конечная ветка от 701, проверять сцену босса по B.	E31	E31		E31	
+E33	E	e6	RE2	703	verified	partial	partial	partial	partial	partial	Вход 700+5210 ведёт в 703, из него можно попасть в 704 за предметом 99. Сосед 701 сам требует 99 и связан с 702. Участок 703 включает часть платформы.	E30,E34	E30,E34		E30,E34	
+E34	E	e6	RE2	704	verified	partial	partial	partial	partial	partial	Конечный вагон за 703.	E33	E33		E33	
+E35	E	e1	RE2	600	verified	partial	partial	partial	partial	partial	В B после 505+2996 загружен 600 с выходом 5530 в 602. Похожий 509 после 505+2906 ведёт только обратно к кабине. Стадию 509 исключаем из E35.	D06,E02	D06,E02		D06,E02	
+F01	U	u1	RE3	R10D	verified	partial	partial	partial	partial	partial	Старт main/0 у Джилл в R10D, переход 130 на склад. Альтернатива R100 доступна изнутри склада и содержит ключ 115.	F19	F19		F19	
+F02	U	u1	RE3	R102,R11D	verified	partial	partial	partial	partial	partial	Из склада выходы под ключ 115 ведут к R102 либо R11D. Обе версии продолжаются к паре R103/R11E, совпадают пять камер.	F08,F19	F08,F19		F08,F19	
+F03	U	u1	RE3	R108,R122	verified	partial	partial	partial	partial	partial	Проход между двором и пожаром повторяется в R108/R122. Совпадают 5 камер, 20 границ XZ.	F10,F12	F10,F12		F10,F12	
+F04	U	u1	RE3	R107	verified	partial	partial	partial	partial	partial	В R107 зарегистрирован предмет 66 и он появляется в main/11. Выходы к двору и жилой улице раздельны.	F12,F13	F12		F12,F13	
+F05	U	u1	RE3	R10A,R124	verified	partial	partial	partial	partial	partial	У R10A/R124 общий подход ко двору R110/R125. Ломаный переулок доступен из R124. При постановке к R10A+132 и с ключом 114 загружается R10F вне обычной точки входа. Доступность подхода и выхода не установлена.	A07,F10,F21	A07,F10,F21		A07,F10,F21	
+F06	U	u1	RE3	R10F	verified	partial	partial	partial	partial	partial	С заданным ключом 128 обе версии улицы дали вход в R10F и возврат через +44 или +88. Проверено за Джилл и Карлоса. Десять внутренних команд R10F не образуют новых улиц.	F13			F13	
+F07	U	u1	RE3	R104,R11F	verified	partial	partial	partial	partial	partial	В R104 есть предметы 4 и 65, оба получены в main/8. С R11F совпадают 16 ракурсов и 54 границы.	F08,F13	F08,F13		F08,F13	
+F08	U	u1	RE3	R103,R11E	verified	partial	partial	partial	partial	partial	В обоих вариантах сходятся переулок склада, торговые задворки и частный двор. Совпадают 16 камер и 71 граница.	F02,F07,F12	F02,F07,F12		F02,F07,F12	
+F09	U	u1	RE3	R10E	verified	partial	partial	partial	partial	partial	От офисного двора через R10E к R123. Связь со старым R109 нельзя выводить только из общего названия F10.	F10,F15	F10,F15		F10,F15	
+F10	U	u1	RE3	R109,R123	verified	partial	partial	partial	partial	partial	Оба варианта имеют выход в R10C. Возврат Джилл в R109 и R123 проверен с контроллера, включая последующее движение. Совпали 11 ракурсов этих версий улицы.	F03,F05,F09,F18	F03,F05,F09		F03,F05,F09,F18	
+F11	U	u1	RE3	R200	verified	partial	partial	partial	partial	partial	Узел R200 связывает R218 и два разных входа в R201 с разницей по Y 16200. Нижний подтверждён в tunnel.	F17,F29,F46	F17,F29,F46		F17,F29,F46	
+F12	U	u1	RE3	R105,R120	verified	partial	partial	partial	partial	partial	Выходы к R107, к баррикаде, на жилую и торговую улицы. Версии R105 и R120 имеют 17 общих камер.	F03,F04,F08,F13	F03,F04,F08,F13		F03,F04,F08,F13	
+F13	U	u1	RE3	R106,R121	verified	partial	partial	partial	partial	partial	Обе версии связаны с R10F под ключ 128 и с двором, совпали 17 камер. Для бара действует отдельный замок.	F04,F06,F07,F12	F07,F12		F04,F06,F07,F12	
+F14	U	u1	RE3	R11B	verified	partial	partial	partial	partial	partial	Узел между двором R10B и подсобкой R11C. Джилл проходит через него в обе стороны вокруг main/99.	F15,F16	F15,F16		F15,F16	
+F15	U	u1	RE3	R10B	verified	partial	partial	partial	partial	partial	Двор между R10E и R11B отличает команда предмета 43. Подход к офису в main/97 и возвращение в main/101.	F09,F14	F09,F14		F09,F14	
+F16	U	u1	RE3	R11C	verified	partial	partial	partial	partial	partial	Тупик из R11B. Команда 54 и изменение инвентаря в main/99 перед получением 58 отличают его от офиса.	F14	F14		F14	
+F17	U	u1	RE3	R218	verified	partial	partial	partial	partial	partial	От R21A к R200 через R218. В main/92 получен предмет 63, убран 60. В комнате есть команда 63.	F11,F21	F11,F21		F11,F21	
+F18	U	u1	RE3	R10C	verified	partial	partial	partial	partial	partial	Кладовая с одним ракурсом. Три выхода на две версии одной улицы. С контроллера пройдены оба варианта, третий адрес команды проверен при заданных флагах.	F10			F10	
+F19	U	u1	RE3	R101	verified	partial	partial	partial	partial	partial	Из R10D на склад и в R100 за предметом 115. Этот же ключ указан у обоих выходов в F02, часть дверей меняется после события.	F01,F02,F20	F01,F02,F20		F01,F02,F20	
+F20	U	u1	RE3	R100	verified	partial	partial	partial	partial	partial	Кабинет с двумя ракурсами над складом. Ключ 115 в R100 получен в main/2, из кабинета проверена команда 60 к R101.	F19	F19		F19	
+F21	U	u1	RE3	R21A	verified	partial	partial	partial	partial	partial	R21A между R124 и R218, в обоих направлениях есть команды. У Джилл в main/34 запись от входа со стороны книжной улицы.	F05,F17	F05,F17		F05,F17	
+F22	F	f1	RE3	R20B	verified	partial	partial	partial	partial	partial	От R20A два подхода к депо. Две двери R20B+716 и +748 дают разные высадки в R20C. Движущийся вагон имеет другой набор выходов.	F23,F24,F33	F23,F24,F33		F23,F24,F33	
+F23	F	f1	RE3	R20C,R215	verified	partial	partial	partial	partial	partial	Передняя часть у X −22098, ракурс 0, выход R20C+312. Рядом предмет 60, получен в main/60. Перевод из задней половины подтверждён в main/59–60.	F22,F24,H01,H04	F22,F24,H01,H04		F22,F24,H01,H04	
+F24	F	f1	RE3	R20C,R215	verified	partial	partial	partial	partial	partial	Задняя часть с высадкой X 827 и ракурсом 5. Отсюда в main/59 расходуется 51. Отдельная внутренняя дверь на вторую половину, при отправлении меняется ресурс.	F22,F23	F22,F23		F22,F23	
+F25	F	f1	RE3	R207	verified	partial	partial	partial	partial	partial	У R207 выходы к торговому кварталу, развилке и редакции. Ключ 255 у R207+2126 отделяет дверь к боковому проезду от входа в вестибюль.	F37,F38,F41,F45	F37,F41,F45		F37,F38,F41,F45	
+F26	F	f1	RE3	R202	verified	partial	partial	partial	partial	partial	Между офисом гаража и ремонтной площадкой. Соседи R21B и R203 уникальны в графе, есть проход Джилл.	F30,F35	F30,F35		F30,F35	
+F27	F	f1	RE3	R209	verified	partial	partial	partial	partial	partial	Проход между тройной развилкой и двором. R209+1112 ведёт на верхний участок R20A, ракурс 0.	F34,F45	F34,F45		F34,F45	
+F28	F	f1	RE3	R216	verified	partial	partial	partial	partial	partial	Тупик R216 с ракурсом 0 и выходом 30 в R206. Предмет 95 совпал с изменением в main/48.	F41	F41		F41	
+F29	F	f1	RE3	R201	verified	partial	partial	partial	partial	partial	Уровень 9 в R201, высадка −16200 по Y. Отсюда выход к R21B. В main/37 Джилл получает предмет 51.	F11,F30	F11,F30		F11,F30	
+F30	F	f1	RE3	R21B	verified	partial	partial	partial	partial	partial	Два выхода из R21B к R201 и R202 подтверждены загрузками. Высота −16200 и две камеры отделяют его от гаража.	F26,F29	F26,F29		F26,F29	
+F31	F	f1	RE3	R20E,R217	verified	partial	partial	partial	partial	partial	Оба варианта между R208 и R20D. Совпали 8 камер и 59 границ, в обоих указан предмет 35.	F32,F45	F32,F45		F32,F45	
+F32	F	f1	RE3	R20D	verified	partial	partial	partial	partial	partial	Тупик при заправке с командой 57 и получением 57 в main/66. Две общие камеры с заправкой не основание их склеивать.	F31	F31		F31	
+F33	F	f1	RE3	R20A	verified	partial	partial	partial	partial	partial	Нижний участок R20A, этаж 0, вход от R20B+682 на ракурс 9. В main/117 есть переход с этажа 4 на 0 и выход 3864.	F22	F22		F22	
+F34	F	f1	RE3	R20A	verified	partial	partial	partial	partial	partial	Участок R20A у R209 на высоте −7200 с выходом 3832 в депо. В main/57 и /62 этот уровень проходится без спуска в тоннель.	F27	F27		F27	
+F35	F	f1	RE3	R203	verified	partial	partial	partial	partial	partial	Узел R203 между R202, R204 и R205. Предмет 49 и движение через развилку уточняют привязку.	F26,F43,F47	F26,F43,F47		F26,F43,F47	
+F36	F	f1	RE3	R20F	verified	partial	partial	partial	partial	partial	Верх R20F на этаже 8 связан с обеими версиями вестибюля. В main/52 получен 68. Отсек на этаже 0 имеет другую дверь.	F37,F38	F37		F37	
+F37	F	f1	RE3	R210,R219	verified	partial	partial	partial	partial	partial	Между R207 и R20F у обеих версий вестибюля общие девять ракурсов и 33 границы. Ветка press меняет версию при возвращении.	F25,F36	F25,F36		F25,F36	
+F38	F	f1	RE3	R20F	verified	partial	partial	partial	partial	partial	После прыжка Джилл в опыте R20Ffirst осталась в R20F, высота изменилась с −14400 до 0, ракурс с 10 на 6. Далее jump207 привёл в R207, ракурс 18. Дверь R20F+486 расположена на этаже 0. R207 — соседняя сцена.	F25,F36			F25	
+F39	F	f1	RE3	R211	verified	partial	partial	partial	partial	partial	Команда предмета 50 и расход в main/45. Кроме R205 и R212 обнаружены адреса к R206, обратные команды требуют вызова скрипта.	F40,F47	F40,F47		F40,F47	
+F40	F	f1	RE3	R212	verified	partial	partial	partial	partial	partial	Под рестораном в R212 есть 68. К ресторану четыре разных команды, к R206 только 496. В обратную сторону прямой двери не найдено.	F39,F41	F39,F41		F39,F41	
+F41	F	f1	RE3	R206	verified	partial	partial	partial	partial	partial	Узел R206 соединяет площадь, ворота и подсобку. Две команды к R211 ведут в ресторан. Подвал R212 имеет другой адрес.	F25,F28,F40,F47	F25,F28,F40,F47		F25,F28,F40,F47	
+F42	F	f1	RE3	R214	verified	partial	partial	partial	partial	partial	R214 содержит 52, он получен в main/84 между двумя визитами в R213. К воротам ведёт команда 584, к R204 команда 616 с кодом 254.	F43			F43	
+F43	F	f1	RE3	R204	verified	partial	partial	partial	partial	partial	У R204 два разных выхода от R203. Обычный ведёт к R213, прямой в R214 имеет код 255. Вход через ворота выделен отдельно.	F35,F42,F44	F35,F44		F35,F42,F44	
+F44	F	f1	RE3	R213	verified	partial	partial	partial	partial	partial	R213 между R204 и R214. Джилл проходит через ворота в main/83 и /85, у R213 три камеры, у R214 их 21.	F43	F43		F43	
+F45	F	f1	RE3	R208	verified	partial	partial	partial	partial	partial	Тройная развилка R208 между R207, R209 и R20E/R217. Присутствуют команды предметов 49 и 79.	F25,F27,F31	F25,F27,F31		F25,F27,F31	
+F46	F	f1	RE3	R201	verified	partial	partial	partial	partial	partial	Нижняя часть R201 через R200+570, ракурс 12. В tunnel Джилл падает с уровня 9 и выходит по R201+7562 в R200. Обратный вход из R200 также записан.	F11	F11		F11	
+F47	F	f1	RE3	R205	verified	partial	partial	partial	partial	partial	В R205 команды 79 и 80. Двери ведут на ремонтную площадку, в ресторан и в торговый квартал.	F35,F39,F41	F35,F39,F41		F35,F39,F41	
+H01	H	h1	RE3	R305,R311	verified	partial	partial	partial	partial	partial	Джилл попадает из R215+426 в R305. R311 ведёт к R312. Совпадают восемь камер, в первой версии есть 119 и 120.	F23,H06	F23,H06		F23,H06	
+H02	H	h1	RE3	R300,R310	verified	partial	partial	partial	partial	partial	R300 связан с залом R301, R310 с объединённой сценой R317. Семь общих ракурсов позволяют отличить часовню от спальни с теми же двумя ключами.	H08	H08		H08	
+H03	H	h1	RE3	R309,R315	verified	partial	partial	partial	partial	partial	Версии R309 и R315 с 14 общими ракурсами соединяют паучий коридор с разными версиями проезда. В первой есть 70 и 76.	H10,J09	H10,J09		H10,J09	
+H04	H	h1	RE3	R303,R30D	verified	partial	partial	partial	partial	partial	Ветка тормоза R215+458 ведёт в R303, а звон R30B+1920 в R30D. Совпали девять камер и 23 границы. Выходы этих вариантов разные.	F23,H07,H08,H11	F23,H07,H08,H11		F23,H07,H08,H11	
+H05	H	h1	RE3	R302,R30F,R317	verified	partial	partial	partial	partial	partial	Из R302 к R304 или R301. В объединённых R30F и R317 совпали ракурсы 0–3 столовой. Подход к главному холлу остаётся на этой стороне.	H07,H08	H07,H08		H07,H08	
+H06	H	h1	RE3	R306,R312	verified	partial	partial	partial	partial	partial	В R306 вход со стороны спальни и дверь 238 с кодом 120. У R312 совпадают четыре камеры и 21 граница. Проверены оба выхода R306.	H01,H09	H01,H09		H01,H09	
+H07	H	h1	RE3	R304,R30E,R316	verified	partial	partial	partial	partial	partial	Холл R304 с отдельным проходом на верх через R30A. R30E и R316 имеют по девять камер, совпадающих с первым состоянием.	H04,H05,H09,H12	H04,H05,H09,H12		H04,H05,H09,H12	
+H08	H	h1	RE3	R301,R30F,R317	verified	partial	partial	partial	partial	partial	R301 связан с часовней, столовой и двором. В R30F и R317 узнаются пять камер музыкального зала, включая индексы 4–8. Разделяем стороны общей сцены.	H02,H04,H05	H02,H04,H05		H02,H04,H05	
+H09	H	h1	RE3	R307,R313	verified	partial	partial	partial	partial	partial	R307 и R313 связывают гостиную, холл и паучий коридор. Восемь общих камер и предмет 143 в обеих версиях.	H06,H07,H10	H06,H07,H10		H06,H07,H10	
+H10	H	h1	RE3	R308,R314	verified	partial	partial	partial	partial	partial	Между библиотекой и залом часов сменяются пары R307/R313 и R309/R315. В самом коридоре семь общих камер и десять границ.	H03,H09	H03,H09		H03,H09	
+H11	H	h2	RE3	R30B	verified	partial	partial	partial	partial	partial	Из R30B к верхнему балкону через 1812, к механизму через 1954. Команда 1920 к R30D относится к сюжетному спуску.	H04,H12,H13	H04,H12,H13		H04,H12,H13	
+H12	H	h2	RE3	R30A	verified	partial	partial	partial	partial	partial	R30A между R304 и R30B. У прохода наружу две команды 330 и 366, к холлу одна 400.	H07,H11	H07,H11		H07,H11	
+H13	H	h3	RE3	R30C	verified	partial	partial	partial	partial	partial	Из R30B в R30C с семью камерами. Визиты main/148 и /160, команды предметов 77 и 94. Проверен возврат 5972.	H11	H11		H11	
+I01	I	i1	RE3	R404	verified	partial	partial	partial	partial	partial	В R404 команда 64 и получение у Карлоса в main/179. Три выхода к регистрации и двум этажам.	I02,I05,I08	I02,I05,I08		I02,I05,I08	
+I02	I	i1	RE3	R403	verified	partial	partial	partial	partial	partial	Из R403 проверены выходы 28 и 60 в R402 и R404. Два визита Карлоса main/178 и /193 подтверждают место регистратуры между ними.	I01,I03	I01,I03		I01,I03	
+I03	I	i1	RE3	R402	verified	partial	partial	partial	partial	partial	В R402 Карлос входит в main/177 и возвращается в main/194. Дверь к проезду R417 отделяет приёмный покой от регистрации.	I02,J09	I02,J09		I02,J09	
+I04	I	i4	RE3	R408	verified	partial	partial	partial	partial	partial	Конец коридора с предметом 116 в R408, полученным в main/181. Ключ используется у R405+280, что исключает обе палаты.	I05	I05		I05	
+I05	I	i4	RE3	R405	verified	partial	partial	partial	partial	partial	В R405 три боковые двери 280,312,344. Ключ 116 нужен только у 280, выходы 376 и 408 ведут на другие этажи.	I01,I04,I06,I07,I08	I01,I04,I06,I07,I08		I01,I04,I06,I07,I08	
+I06	I	i4	RE3	R407	verified	partial	partial	partial	partial	partial	R407 доступна из R405+312 без ключа. Три камеры и предмет 33. Карлос заходит сюда в main/183 перед соседней палатой.	I05	I05		I05	
+I07	I	i4	RE3	R406	verified	partial	partial	partial	partial	partial	R406 за ключом 116, предмет 82 получен в main/185. Возврат по 324 связан с R405. Ракурс после загрузки уточнён отдельно.	I05	I05		I05	
+I08	I	i0	RE3	R409	verified	partial	partial	partial	partial	partial	R409 между двумя направлениями лифта и R40A. У Карлоса это нижняя ветка к экспериментальной комнате.	I01,I05,I09	I01,I05,I09		I01,I05,I09	
+I09	I	i0	RE3	R40A	verified	partial	partial	partial	partial	partial	У R40A соседями служат R409 и R40B. Проход Карлоса main/188 и обратный main/190. Два адреса лаборатории не образуют двух помещений.	I08,I10	I08,I10		I08,I10	
+I10	I	i0	RE3	R40B	verified	partial	partial	partial	partial	partial	В R40B команды 81 и 88, у Карлоса в main/189 появляются 81,85,88. Оба выхода ведут обратно в R40A.	I09	I09		I09	
+J01	P	p1	RE3	R410	verified	partial	partial	partial	partial	partial	В R410 вход от фонтана R40D и два варианта продолжения на кладбище. У обоих состояний кладбища есть выход в R410.	J04,J05	J04,J05		J04,J05	
+J02	P	p1	RE3	R510	verified	partial	partial	partial	partial	partial	В bridge и leap после падения в R510 есть нижний участок до двери 1886 и загрузка R504. У двери этаж 2, ракурс подхода 9. Фактическая высадка в R504 отличается от нулевой точки команды.	J10,J22	J10,J22		J22	
+J03	P	p1	RE3	R40F	verified	partial	partial	partial	partial	partial	В R40F есть 124. Двери к R40E и R510 отделяют тропу от соседнего причала. Код 124 нужен у домика.	J10,J13	J10,J13		J10,J13	
+J04	P	p1	RE3	R40D	verified	partial	partial	partial	partial	partial	R40D между главной аллеей и R410. Указатель 306 ведёт к дренажу. Условие осушения не следует из адреса двери.	J01,J08	J01,J08		J01,J08	
+J05	P	p1	RE3	R411,R415	verified	partial	partial	partial	partial	partial	Через R411 и R415 проходят к одним и тем же R410 и R412. На двери домика в обеих версиях ключ 124. В main/218 и /224 зафиксированы разные состояния.	J01,J06	J01,J06		J01,J06	
+J06	P	p1	RE3	R412	verified	partial	partial	partial	partial	partial	В R412 сходятся два кладбища, кладовая и радиорубка. Предмет 61 появляется в main/219. После посещения R414 Джилл снова в домике.	J05,J07,J12	J05,J07,J12		J05,J07,J12	
+J07	P	p1	RE3	R413	verified	partial	partial	partial	partial	partial	Кладовая с одним ракурсом и предметом 32, вход R412+288, проверен выход R413+34. В main/222 это ответвление после радиорубки.	J06	J06		J06	
+J08	P	p1	RE3	R40C	verified	partial	partial	partial	partial	partial	Развилка R40C между проездом, причалом и фонтаном. У входа со стороны проезда нужен 123.	J04,J09,J13	J04,J09,J13		J04,J09,J13	
+J09	P	p1	RE3	R400,R417	verified	partial	partial	partial	partial	partial	У R400 и R417 общие 9 ракурсов и 61 граница. Переходы к башне ведут в разные версии. Адрес 402 встречается у обоих.	H03,I03,J08,J11	H03,I03,J08,J11		H03,I03,J08,J11	
+J10	P	p1	RE3	R510	verified	partial	partial	partial	partial	partial	Верх R510 соединён с R40F и R500. В main/230 выход происходит на высоте −21600, альтернативы bridge и leap уходят вниз к J02.	J02,J03,J28	J02,J03,J28		J03,J28	
+J11	P	p1	RE3	R401	verified	partial	partial	partial	partial	partial	В R401 предмет 123, тот же код у двери в R40C. Проверен выход 182 к R400. Наличие входа из R417 не меняет адрес выхода.	J09	J09		J09	
+J12	P	p1	RE3	R414	verified	partial	partial	partial	partial	partial	Две команды R412 ведут к R414, где есть 125. Получение в main/220 отличает радиорубку от кладовой с одной камерой.	J06	J06		J06	
+J13	P	p1	RE3	R40E	verified	partial	partial	partial	partial	partial	R40E между аллеей и лесной тропой. Команды 690 и 722 ведут к R40C и R40F, вторая ветка аллеи идёт к фонтану.	J03,J08	J03,J08		J03,J08	
+J14	J	j1	RE3	R50C	verified	partial	partial	partial	partial	partial	Из тоннеля в R50C, затем по 1204 в R50D. Команда 1172 возвращает к тоннелю. Обратная дверь из зала не зарегистрирована.	J16,J20	J16,J20		J16,J20	
+J15	J	j1,j2	RE3	R503	verified	partial	partial	partial	partial	partial	В R503 нижняя остановка на этаже 2 с ракурсами 6 и 7 и дверью 2016 к R507. Подъём обратно на этаж 10 по 1984.	J23	J23		J23,J26	
+J16	J	j1	RE3	R50B	verified	partial	partial	partial	partial	partial	R50B между башней и двором. Команды 268 и 304 обе ведут к R50A. Выход к R50C имеет отдельный адрес 228.	J14,J25	J14,J25		J14,J25	
+J17	J	j1	RE3	R50E	verified	partial	partial	partial	partial	partial	После R50F+106 последней загружается R50E. Шесть камер, две команды появления, исходящих дверей не найдено. Длительность управления не следует из загрузки.	J18	J18		J18	
+J18	J	j1	RE3	R50F	verified	partial	partial	partial	partial	partial	Между R50D и R50E существует R50F с одной камерой. Вызов 106 зафиксирован как скриптовый. Это отдельная финальная загрузка.	J17,J20	J17,J20		J17,J20	
+J19	J	j1	RE3	R505	verified	partial	partial	partial	partial	partial	Два испытанных выхода R505 к R504 и R506. Предмет 111 получен в main/240, визит main/242 подтверждает возврат.	J21,J22	J21,J22		J21,J22	
+J20	J	j1	RE3	R50D	verified	partial	partial	partial	partial	partial	После R50C загружается R50D с единственным переходом 1060 к R50F. Адрес подтверждён вызовом. Для пути пешком действуют условия боя.	J14,J18	J14,J18		J14,J18	
+J21	J	j1	RE3	R506	verified	partial	partial	partial	partial	partial	Тупик из R505 с командой 127. У Джилл в main/241 расходуется 111 и меняется состояние ключа.	J19	J19		J19	
+J22	J	j1	RE3	R504	verified	partial	partial	partial	partial	partial	В R504 выходы 4278 к R505 и 4310 к R507. После падения с моста есть дополнительный вход через 1886, без отдельной обратной двери.	J02,J19,J23	J02,J19,J23		J02,J19,J23	
+J23	J	j1	RE3	R507	verified	partial	partial	partial	partial	partial	R507 между R504 и нижней площадкой R503. Команды 1042 и 1074 ведут к разным соседям, лифт приходит на этаж 2.	J15,J22	J15,J22		J15,J22	
+J24	J	j1	RE3	R502	verified	partial	partial	partial	partial	partial	Внизу R502 на этаже 0 команды 24 и 10. У Джилл в main/256 добавлен 10. Возвращение по 1328 к верхней площадке.				J30	
+J25	J	j2	RE3	R50A	verified	partial	partial	partial	partial	partial	R50A между R500 и R50B. Выходы 278 и 310. В финальной части пути после башни Джилл оказывается в тоннеле.	J16,J28	J16,J28		J16,J28	
+J26	J	j2	RE3	R503	verified	partial	partial	partial	partial	partial	Верх R503 на этаже 10, двери 1888 и 1920 в R500 и R508, предмет 112 в main/236. Нижний участок с выходом к бассейну учтён как J15.	J28,J32	J28,J32		J15,J28,J32	
+J28	J	j2	RE3	R500	verified	partial	partial	partial	partial	partial	У R500 четыре выхода к мосту, башне, комнате отдыха и диспетчерской. На двери 356 код 126.	J10,J25,J26,J29	J10,J25,J26,J29		J10,J25,J26,J29	
+J29	J	j2	RE3	R501	verified	partial	partial	partial	partial	partial	Между R500 и R502 у R501 команда 126. Ключ нужен для входа в диспетчерскую из коридора.	J28,J30	J28,J30		J28,J30	
+J30	J	j2	RE3	R502	verified	partial	partial	partial	partial	partial	Верх R502 с входом из R501 на Y −5400. В main/233 Джилл остаётся наверху, в main/255–257 спускается за предметом 10 и возвращается.	J29	J29		J24,J29	
+J31	J	j2	RE3	R509	verified	partial	partial	partial	partial	partial	Единственный сосед R509 через R508. В main/250 появляется 96. Возврат по 13530 отделяет эту комнату от зала рельсотрона.	J32	J32		J32	
+J32	J	j2	RE3	R508	verified	partial	partial	partial	partial	partial	Между R503 и R509. Команды 732,772,810 ведут в одну камеру утилизации, две последние имеют код 113.	J26,J31	J26,J31		J26,J31	

@@ -1,0 +1,23 @@
+reference	slot	from	to	ticks	result
+ps1-stay	0	1	215	215	unobserved=[] mixed=[]
+ps1-run	0	1	215	212	unobserved=[43, 153, 166] mixed=[]
+ps1-all	0	0	215	213	unobserved=[43, 153, 166] mixed=[(52897, 153)]
+ps1-cast-stay	0	0	215	216	unobserved=[] mixed=[]
+ps1-cast-stay	4	110	200	91	unobserved=[] mixed=[]
+ps1-cast-stay	5	0	311	312	unobserved=[] mixed=[]
+ps1-cast-stay	6	0	311	312	unobserved=[] mixed=[]
+ps1-cast-follow	0	0	215	215	unobserved=[125] mixed=[(52853, 124)]
+ps1-cast-follow	4	110	200	90	unobserved=[125] mixed=[(52854, 125)]
+ps1-cast-follow	5	0	60	61	unobserved=[] mixed=[]
+ps1-cast-follow	6	0	60	61	unobserved=[] mixed=[]
+car-actors	0	1	195	192	unobserved=[43, 153, 166] mixed=[]
+AB	0	72	72	1	outside cut 7, XZ 7697/18045
+AB	0	73	73	1	outside cut 7, XZ 9149/16693
+AB	0	107	107	1	outside cut 6, XZ 15040/11565
+AB	0	108	108	1	outside cut 6, XZ 17138/11443
+AB	0	100	100	1	old 9 at 3200/19194, active at 13899/12544
+BA	0	72	72	1	outside cut 7, XZ 7697/18045
+BA	0	73	73	1	outside cut 7, XZ 9149/16693
+BA	0	107	107	1	outside cut 6, XZ 15040/11565
+BA	0	108	108	1	outside cut 6, XZ 17138/11443
+BA	0	100	100	1	old 9 at 3200/19194, active at 13899/12544

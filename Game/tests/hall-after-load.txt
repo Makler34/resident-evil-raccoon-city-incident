@@ -1,0 +1,22 @@
+0 - reload
+4 -
+11 A
+28 W+SHIFT
+18 D
+31 W+SHIFT eastdown
+26 W+SHIFT
+23 D
+73 W+SHIFT
+22 D
+36 W+SHIFT westup
+17 W+SHIFT
+2 - west
+1 F
+11 -
+29 W+SHIFT westdown
+27 W+SHIFT
+22 A
+39 W+SHIFT
+22 D
+42 W+SHIFT up
+23 W+SHIFT return

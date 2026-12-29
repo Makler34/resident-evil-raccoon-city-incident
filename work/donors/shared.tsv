@@ -1,0 +1,13 @@
+atlas_id	re2	re3	donor	confidence	sca2	sca3	common_xz	cameras2	cameras3	same_index_view	common_unique_views	zones2	zones3	common_zones	models_leon	models_claire	models3	items_leon	items_claire	spawns_leon	spawns_claire	spawns3	neighbors2	neighbors3	reference3	route2	route3
+A07	103	R110	RE3	низкая	61	17	0	16	8	0	0	49	14	0	0	0	0	2	2	13	13	2	A04,B10	B10,F05	spatial + story/R110	leon_a-evacuation/7,8	main/15,16,17,31,32,33 · fight/0
+A07	103	R125	RE3	низкая	61	17	0	16	3	0	0	49	15	0	0	0	0	2	2	13	13	1	A04,B10	B10,F05	spatial + story/R125	leon_a-evacuation/7,8	main/15,16,17,31,32,33 · fight/0
+B02	208	R117	RE2	высокая	15	15	15	11	11	11	8	22	—	—	4	4	—	9	9	0	0	—	B18	B18	engine-review/rooms.tsv	claire_a-alligator/145	main/26,27,28
+B06	209	R113	RE3	средняя	16	15	14	8	9	8	8	16	17	8	2	3	3	5	6	6	6	3	B17,B18	B17,B18	spatial + story/R113	leon_a-evacuation/73,74 · claire_a-alligator/70	main/18,19,20,28,29,30
+B10	200	R111	RE2	высокая	51	51	40	16	17	15	14	42	43	42	6	6	7	5	5	0	0	0	A07,B03,B14,B17,B27	A07,B17	spatial + story/R111	leon_a-evacuation/9,11,43,49	main/16,17,18,30,31,32
+B12	206	R116	RE2	высокая	20	20	20	13	14	13	11	39	—	—	8	8	—	6	6	0	0	—	B19	B19	engine-review/rooms.tsv	leon_a-evacuation/14,15	police/1,2,3
+B17	202	R112	RE2	высокая	22	39	10	12	12	12	12	29	29	29	5	4	3	8	7	13	13	18	B06,B10	B06,B10	spatial + story/R112	leon_a-evacuation/9,10,74,75 · claire_a-alligator/10,71	main/17,18,19,29,30,31
+B18	207	R114	RE3	высокая	13	16	8	6	7	6	6	14	19	13	2	2	2	2	2	14	14	6	B02,B06,B19,B34	B02,B06,B19,B34	spatial + story/R114	leon_a-evacuation/16,17,22,23,73	main/20,25,26,27,28 · police/0,1
+B19	205	R115	RE2	высокая	17	21	11	11	11	11	11	31	31	30	8	8	2	0	0	22	22	15	B01,B12,B18	B12,B18	spatial + story/R115	leon_a-evacuation/14,15,16,23,24	police/0,1,2,3,4
+B28	114	R119	RE2	высокая	9	10	4	7	7	7	6	17	17	17	0	0	2	0	0	18	18	4	B26,B29,B34	B29,B34	spatial + story/R119	leon_a-evacuation/18,19,20,21,35	main/21,22,23,24,25
+B29	115	R11A	RE2	средняя	31	31	30	14	14	13	13	26	26	26	8	10	5	9	10	2	2	0	B28	B28	spatial + story/R11A	leon_a-evacuation/19,20 · claire_a-alligator/24,66	main/22,23,24
+B34	10C	R118	RE2	высокая	18	18	8	10	10	10	10	26	26	25	3	3	0	2	2	1	1	14	B18,B28	B18,B28	spatial + story/R118	leon_a-evacuation/17,18,21,22	main/20,21,22,24,25,26

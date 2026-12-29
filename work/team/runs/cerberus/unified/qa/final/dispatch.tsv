@@ -1,0 +1,13 @@
+file	line	verified_text
+launcher/main.cpp	41	int runDirect(int argc,wchar_t**argv,const fs::path& folder);
+launcher/main.cpp	309	int WINAPI wWinMain(HINSTANCE inst,HINSTANCE,LPWSTR,int){
+launcher/main.cpp	321	"bool media=argc==2&&!wcscmp(argv[1],L""--check-video"");"
+launcher/main.cpp	322	if(argc==1||test||media)rc=runMenu(inst,test,media);
+launcher/main.cpp	323	else rc=runDirect(argc,argv,home);
+src/main.cpp	163	"else if(s==L""--intro"")intro=true;"
+src/main.cpp	166	bool batch=test||smoke||!tape.empty();
+src/main.cpp	171	"if(slot){if(!a.game.load(order,slot))throw runtime_error(""Save damaged or missing"");}"
+src/main.cpp	172	else a.game.init(order,!batch||intro,batch?4171:random_device{}());
+src/main.cpp	174	if(!tape.empty()){
+src/main.cpp	176	readTape(a.game,tape,outputDir,[&](Game&g){
+src/main.cpp	185	int runDirect(int argc,wchar_t**argv,const fs::path& folder){

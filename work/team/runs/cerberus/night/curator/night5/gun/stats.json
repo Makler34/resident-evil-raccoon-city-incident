@@ -1,0 +1,74 @@
+{
+  "exe": "7e6a14f2540cc31f8318224d183fcb30b78fb3bb93207049d58d996418b1560d",
+  "records": 657,
+  "origin": {
+    "observe": {
+      "start": 565,
+      "trace": "f022f45e5424ca6e2f86ddc94431f31348eb9c4de50c146a780def8cf6b5a93d",
+      "keys": "06e3948d7a641b1ec71eb106b09a090f541709fe575956c74fa5fe74a04a6927"
+    },
+    "one": {
+      "start": 565,
+      "trace": "8262b7008e3f2d8091e24d84f1f37e19ecf1bb67f12c5651dd5887420a0b7a60",
+      "keys": "c2fd32c36ea385beab987b5a3daa362648e3d93f8ad883c8fc9e71b161de9035"
+    },
+    "six": {
+      "start": 565,
+      "trace": "d96a2c85124f0523d56fab165c729805268cd65b6ca6434836c4b33123ec1545",
+      "keys": "6ee7b7ca3c6837f266b0b5c244564fbf07da22f216538704a4a329a333d3cd39"
+    },
+    "long": {
+      "start": 565,
+      "trace": "e90dc0c5bc63312326f587fd71c7a1861e3e1b38a9061cdda252f6453c1b0739",
+      "keys": "ae1690051d14990c83c2d91a4b4038c0515d1e965303001952595c8477ba7ec1"
+    }
+  },
+  "prefix": "e68b0b08c39cd55d9e43cc9dbc91dd8acc43bf2f930cda3a6387b2641f028e71",
+  "ammo": {
+    "observe": "15",
+    "one": "14",
+    "six": "9",
+    "long": "0"
+  },
+  "shotDifferences": {},
+  "differenceCounts": {
+    "six-pose": 1,
+    "six-angle": 177,
+    "six-pose0": 39,
+    "long-pose": 59,
+    "long-angle": 466,
+    "long-pose0": 328,
+    "long-pose1": 140
+  },
+  "firstPS1Windows": {
+    "six-pose": [
+      4760,
+      565
+    ],
+    "six-angle": [
+      4774,
+      572
+    ],
+    "six-pose0": [
+      5050,
+      710
+    ],
+    "long-pose": [
+      4760,
+      565
+    ],
+    "long-angle": [
+      4774,
+      572
+    ],
+    "long-pose0": [
+      5050,
+      710
+    ],
+    "long-pose1": [
+      5426,
+      898
+    ]
+  },
+  "result": "DIFFERENT"
+}

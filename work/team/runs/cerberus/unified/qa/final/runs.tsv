@@ -1,0 +1,16 @@
+id	command	code	rows	event	room	hp	scene	seed	end_hp	slot	trace_sha256	stage2_equal
+newAB	--new AB --input direct.txt	0	4	enter-10D	10D	200	0	4171	200	0	f512bbb2d7a0c0d043fd62e20e40c6cb38a84bc637e0d6146653591b6eab5255	-
+introAB	--new AB --intro --input direct.txt	0	4	scene-0-3634	10D	200	1	4171	200	0	0a46b4d3f563e6eabe28cb892b6376a2fe510dde30c48cc4d4fe3fd79daa7919	-
+newBA	--new BA --input direct.txt	0	4	enter-10D	10D	200	0	4171	200	0	f512bbb2d7a0c0d043fd62e20e40c6cb38a84bc637e0d6146653591b6eab5255	-
+introBA	--new BA --intro --input direct.txt	0	4	scene-0-3634	10D	200	1	4171	200	0	0a46b4d3f563e6eabe28cb892b6376a2fe510dde30c48cc4d4fe3fd79daa7919	-
+invalid	--load AB 0 --input direct.txt	1	0	Invalid slot	-	-	-	-	-	-	-	-
+empty	--load BA 1 --input direct.txt	1	0	Save damaged or missing	-	-	-	-	-	-	-	-
+loadAB	--load AB 1 --input loadAB.txt	0	63	load	100	200	0	2871821163	200	1	91a1add5121ce3f22f609eb13efeaee7c5f0852d523ee09ef7ca3ab6765904e1	1
+loadBA	--load BA 1 --input loadBA.txt	0	63	load	100	200	0	2871821163	200	1	91a1add5121ce3f22f609eb13efeaee7c5f0852d523ee09ef7ca3ab6765904e1	1
+pair	--new AB --input pair.txt	0	465	enter-10D	10D	200	0	4171	200	0	79e6c36638d11c25a9781bb1dfbf551e57fbffedb8bca9642af45b3f6846d4fc	1
+escape	--new AB --intro --input escape.txt	0	1108	scene-0-3634	10D	200	1	4171	140	0	ebf652cae9fe2443dfef8057350e86eb866d613f4569192f9755b4ca82f7cf0f	1
+gun	--new AB --intro --input gun.txt	0	1495	scene-0-3634	10D	200	1	4171	80	0	9f18effa91235bcb11de68d0901e4bd4fe02d417e49d3bac83f39bdb5ab11888	1
+end233	--new AB --intro --input end233.txt	0	858	scene-0-3634	10D	200	1	4171	200	0	1e48cacc1d8c2978bae86df1d44e1fc3a55e052882f0b1c2c95838e12c0b731e	1
+end234	--new AB --intro --input end234.txt	0	859	scene-0-3634	10D	200	1	4171	200	0	71bd8c630a1c82d045f4a67e8ede4a84985572834502847c1b4239446c557123	1
+finish	--new AB --intro --input finish.txt	0	1031	scene-0-3634	10D	200	1	4171	200	0	6d211e92bb9fa9002a8a0a247ef81070ee6253b4bc2716231b5813d742e0f1dd	1
+late	--new AB --intro --input late.txt	0	1031	scene-0-3634	10D	200	1	4171	200	0	056572e3449331de058f2a2f167c6781c3858a6f04a3d53f8a62ec2fd9dcd292	1

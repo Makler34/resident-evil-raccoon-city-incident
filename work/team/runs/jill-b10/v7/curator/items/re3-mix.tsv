@@ -1,0 +1,126 @@
+kind	first	second	result	amount_or_old_ammo	row	address	first_pc	second_pc	result_pc
+0	2	21	0	0	0	0x800A07C4	Merc's Handgun	H. Gun Bullets	
+0	3	21	0	0	1	0x800A07CC	Hand Gun	H. Gun Bullets	
+0	13	21	0	0	2	0x800A07D4	EAGLE 6.0	H. Gun Bullets	
+0	5	22	0	0	3	0x800A07DC	Magnum	Magnum Bullets	
+0	4	23	0	0	4	0x800A07E4	Shotgun	Shotgun Shells	
+0	16	23	0	0	5	0x800A07EC	Western Custom	Shotgun Shells	
+0	6	24	0	0	6	0x800A07F4	G. Launcher	Grenade Rounds	
+0	7	25	0	0	7	0x800A07FC	G. Launcher	Flame Rounds	
+0	8	26	0	0	8	0x800A0804	G. Launcher	Acid Rounds	
+0	9	27	0	0	9	0x800A080C	G. Launcher	Freeze Rounds	
+0	12	28	0	0	10	0x800A0814	Mine Thrower	M.T. Rounds	
+0	20	28	0	0	11	0x800A081C	M. Thrower E	M.T. Rounds	
+0	14	29	0	0	12	0x800A0824	Assault Rifle	A.R. Bullets	
+0	15	29	0	0	13	0x800A082C	Assault Rifle	A.R. Bullets	
+0	17	30	0	0	14	0x800A0834	SIGPRO E	H.G. Bullets E	
+0	18	30	0	0	15	0x800A083C	M92F E	H.G. Bullets E	
+0	19	31	0	0	16	0x800A0844	Benelli M3S E	S.G. Shell E	
+0	21	21	0	0	17	0x800A084C	H. Gun Bullets	H. Gun Bullets	
+0	22	22	0	0	18	0x800A0854	Magnum Bullets	Magnum Bullets	
+0	23	23	0	0	19	0x800A085C	Shotgun Shells	Shotgun Shells	
+0	24	24	0	0	20	0x800A0864	Grenade Rounds	Grenade Rounds	
+0	25	25	0	0	21	0x800A086C	Flame Rounds	Flame Rounds	
+0	26	26	0	0	22	0x800A0874	Acid Rounds	Acid Rounds	
+0	27	27	0	0	23	0x800A087C	Freeze Rounds	Freeze Rounds	
+0	28	28	0	0	24	0x800A0884	M.T. Rounds	M.T. Rounds	
+0	29	29	0	0	25	0x800A088C	A.R. Bullets	A.R. Bullets	
+0	30	30	0	0	26	0x800A0894	H.G. Bullets E	H.G. Bullets E	
+0	31	31	0	0	27	0x800A089C	S.G. Shell E	S.G. Shell E	
+0	129	129	0	0	28	0x800A08A4	Ink Ribbon	Ink Ribbon	
+0	130	130	0	0	29	0x800A08AC	Reloading Tool	Reloading Tool	
+0	42	32	0	0	30	0x800A08B4	F. Aid Box	F. Aid Spray	
+4	6	25	7	24	31	0x800A08BC	G. Launcher	Flame Rounds	G. Launcher
+4	6	26	8	24	32	0x800A08C4	G. Launcher	Acid Rounds	G. Launcher
+4	6	27	9	24	33	0x800A08CC	G. Launcher	Freeze Rounds	G. Launcher
+4	7	24	6	25	34	0x800A08D4	G. Launcher	Grenade Rounds	G. Launcher
+4	7	26	8	25	35	0x800A08DC	G. Launcher	Acid Rounds	G. Launcher
+4	7	27	9	25	36	0x800A08E4	G. Launcher	Freeze Rounds	G. Launcher
+4	8	25	7	26	37	0x800A08EC	G. Launcher	Flame Rounds	G. Launcher
+4	8	24	6	26	38	0x800A08F4	G. Launcher	Grenade Rounds	G. Launcher
+4	8	27	9	26	39	0x800A08FC	G. Launcher	Freeze Rounds	G. Launcher
+4	9	25	7	27	40	0x800A0904	G. Launcher	Flame Rounds	G. Launcher
+4	9	26	8	27	41	0x800A090C	G. Launcher	Acid Rounds	G. Launcher
+4	9	24	6	27	42	0x800A0914	G. Launcher	Grenade Rounds	G. Launcher
+3	17	21	2	0	43	0x800A091C	SIGPRO E	H. Gun Bullets	Merc's Handgun
+3	18	21	3	0	44	0x800A0924	M92F E	H. Gun Bullets	Hand Gun
+3	19	23	4	0	45	0x800A092C	Benelli M3S E	Shotgun Shells	Shotgun
+3	2	30	17	0	46	0x800A0934	Merc's Handgun	H.G. Bullets E	SIGPRO E
+3	3	30	18	0	47	0x800A093C	Hand Gun	H.G. Bullets E	M92F E
+3	4	31	19	0	48	0x800A0944	Shotgun	S.G. Shell E	Benelli M3S E
+1	33	33	36	1	49	0x800A094C	Green Herb	Green Herb	Mixed Herb
+1	33	34	37	1	50	0x800A0954	Green Herb	Blue Herb	Mixed Herb
+1	33	35	38	1	51	0x800A095C	Green Herb	Red Herb	Mixed Herb
+1	33	36	39	1	52	0x800A0964	Green Herb	Mixed Herb	Mixed Herb
+1	34	36	40	1	53	0x800A096C	Blue Herb	Mixed Herb	Mixed Herb
+1	33	37	40	1	54	0x800A0974	Green Herb	Mixed Herb	Mixed Herb
+1	35	37	41	1	55	0x800A097C	Red Herb	Mixed Herb	Mixed Herb
+1	34	38	41	1	56	0x800A0984	Blue Herb	Mixed Herb	Mixed Herb
+1	57	54	58	1	57	0x800A098C	Machine Oil	Oil Additive	Mixed Oil
+1	53	62	63	1	58	0x800A0994	BOTU	BOTU	Fire Hose
+1	65	66	67	1	59	0x800A099C	Lighter Oil	Lighter	Lighter
+1	73	75	74	1	60	0x800A09A4	BOTU	BOTU	BOTU
+1	76	77	78	1	61	0x800A09AC	Gold Gear	Silver Gear	Chronos Gear
+1	89	90	13	15	62	0x800A09B4	EAGLE Parts A	EAGLE Parts B	EAGLE 6.0
+1	91	92	16	6	63	0x800A09BC	M37 Parts A	M37 Parts B	Western Custom
+1	120	94	121	1	64	0x800A09C4	Clock T. Key	Chronos Chain	Chronos Key
+1	81	82	85	1	65	0x800A09CC	Vaccine Medium	Vaccine Base	Vaccine
+6	2	110	0	0	66	0x800A09D4	Merc's Handgun	Inf. Bullets	
+6	3	110	0	0	67	0x800A09DC	Hand Gun	Inf. Bullets	
+6	4	110	0	0	68	0x800A09E4	Shotgun	Inf. Bullets	
+6	5	110	0	0	69	0x800A09EC	Magnum	Inf. Bullets	
+6	17	110	0	0	70	0x800A09F4	SIGPRO E	Inf. Bullets	
+6	18	110	0	0	71	0x800A09FC	M92F E	Inf. Bullets	
+6	19	110	0	0	72	0x800A0A04	Benelli M3S E	Inf. Bullets	
+6	13	110	0	0	73	0x800A0A0C	EAGLE 6.0	Inf. Bullets	
+6	16	110	0	0	74	0x800A0A14	Western Custom	Inf. Bullets	
+6	6	110	0	0	75	0x800A0A1C	G. Launcher	Inf. Bullets	
+6	7	110	0	0	76	0x800A0A24	G. Launcher	Inf. Bullets	
+6	8	110	0	0	77	0x800A0A2C	G. Launcher	Inf. Bullets	
+6	9	110	0	0	78	0x800A0A34	G. Launcher	Inf. Bullets	
+6	12	110	0	0	79	0x800A0A3C	Mine Thrower	Inf. Bullets	
+6	20	110	0	0	80	0x800A0A44	M. Thrower E	Inf. Bullets	
+6	14	110	0	0	81	0x800A0A4C	Assault Rifle	Inf. Bullets	
+6	15	110	0	0	82	0x800A0A54	Assault Rifle	Inf. Bullets	
+6	10	110	0	0	83	0x800A0A5C	R. Launcher	Inf. Bullets	
+1	97	98	99	1	84	0x800A0A64	Gun Powder A	Gun Powder B	Gun Powder C
+1	97	97	100	1	85	0x800A0A6C	Gun Powder A	Gun Powder A	Gun Powder AA
+1	98	98	101	1	86	0x800A0A74	Gun Powder B	Gun Powder B	Gun Powder BB
+1	97	99	102	1	87	0x800A0A7C	Gun Powder A	Gun Powder C	Gun Powder AC
+1	98	99	103	1	88	0x800A0A84	Gun Powder B	Gun Powder C	Gun Powder BC
+1	99	99	104	1	89	0x800A0A8C	Gun Powder C	Gun Powder C	Gun Powder CC
+1	100	97	105	1	90	0x800A0A94	Gun Powder AA	Gun Powder A	Gun Powder AAA
+1	100	98	106	1	91	0x800A0A9C	Gun Powder AA	Gun Powder B	Gun Powder AAB
+1	101	97	107	1	92	0x800A0AA4	Gun Powder BB	Gun Powder A	Gun Powder BBA
+1	101	98	108	1	93	0x800A0AAC	Gun Powder BB	Gun Powder B	Gun Powder BBB
+1	104	99	109	1	94	0x800A0AB4	Gun Powder CC	Gun Powder C	Gun Powder CCC
+2	130	97	21	15	95	0x800A0ABC	Reloading Tool	Gun Powder A	H. Gun Bullets
+2	130	97	30	15	96	0x800A0AC4	Reloading Tool	Gun Powder A	H.G. Bullets E
+2	130	100	21	35	97	0x800A0ACC	Reloading Tool	Gun Powder AA	H. Gun Bullets
+2	130	100	30	35	98	0x800A0AD4	Reloading Tool	Gun Powder AA	H.G. Bullets E
+2	130	105	21	55	99	0x800A0ADC	Reloading Tool	Gun Powder AAA	H. Gun Bullets
+2	130	105	30	55	100	0x800A0AE4	Reloading Tool	Gun Powder AAA	H.G. Bullets E
+2	130	107	21	60	101	0x800A0AEC	Reloading Tool	Gun Powder BBA	H. Gun Bullets
+2	130	107	30	60	102	0x800A0AF4	Reloading Tool	Gun Powder BBA	H.G. Bullets E
+2	130	98	23	7	103	0x800A0AFC	Reloading Tool	Gun Powder B	Shotgun Shells
+2	130	98	31	7	104	0x800A0B04	Reloading Tool	Gun Powder B	S.G. Shell E
+2	130	101	23	18	105	0x800A0B0C	Reloading Tool	Gun Powder BB	Shotgun Shells
+2	130	101	31	18	106	0x800A0B14	Reloading Tool	Gun Powder BB	S.G. Shell E
+2	130	108	23	30	107	0x800A0B1C	Reloading Tool	Gun Powder BBB	Shotgun Shells
+2	130	108	31	30	108	0x800A0B24	Reloading Tool	Gun Powder BBB	S.G. Shell E
+2	130	106	23	20	109	0x800A0B2C	Reloading Tool	Gun Powder AAB	Shotgun Shells
+2	130	106	31	20	110	0x800A0B34	Reloading Tool	Gun Powder AAB	S.G. Shell E
+2	130	99	24	10	111	0x800A0B3C	Reloading Tool	Gun Powder C	Grenade Rounds
+2	130	102	25	10	112	0x800A0B44	Reloading Tool	Gun Powder AC	Flame Rounds
+2	130	103	26	10	113	0x800A0B4C	Reloading Tool	Gun Powder BC	Acid Rounds
+2	130	104	27	10	114	0x800A0B54	Reloading Tool	Gun Powder CC	Freeze Rounds
+5	24	97	25	6	115	0x800A0B5C	Grenade Rounds	Gun Powder A	Flame Rounds
+5	24	98	26	6	116	0x800A0B64	Grenade Rounds	Gun Powder B	Acid Rounds
+5	24	99	27	6	117	0x800A0B6C	Grenade Rounds	Gun Powder C	Freeze Rounds
+5	24	100	25	12	118	0x800A0B74	Grenade Rounds	Gun Powder AA	Flame Rounds
+5	24	101	26	12	119	0x800A0B7C	Grenade Rounds	Gun Powder BB	Acid Rounds
+5	24	104	27	12	120	0x800A0B84	Grenade Rounds	Gun Powder CC	Freeze Rounds
+5	24	105	25	18	121	0x800A0B8C	Grenade Rounds	Gun Powder AAA	Flame Rounds
+5	24	108	26	18	122	0x800A0B94	Grenade Rounds	Gun Powder BBB	Acid Rounds
+5	24	109	27	18	123	0x800A0B9C	Grenade Rounds	Gun Powder CCC	Freeze Rounds
+2	130	109	22	24	124	0x800A0BA4	Reloading Tool	Gun Powder CCC	Magnum Bullets

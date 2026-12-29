@@ -1,0 +1,240 @@
+atlas_id	area	floors	game	physical	mapping	geometry	cameras	doors	spawns	conditions	compatible_adjacent	observed_adjacent	pairs	note
+A01	A	a1	RE2	118	partial	partial	partial	partial	partial	partial	A02,A05	A02,A05		Вторая часть пути после магазина между 102 и площадкой аварии 119. Нужна граница с 102.
+A02	A	a1	RE2	102	partial	partial	partial	partial	partial	partial	A01,A06	A01,A06		Из 101 через 102 к 118. Для двора и переулка порядок надёжнее названия ROJI.
+A03	A	a1	RE2	11A	partial	partial	partial	partial	partial	partial	A04,A05	A04,A05		Промежуток 119–11B. Два вызова создания и предмет 20 согласуются с коротким салоном.
+A04	A	a1	RE2	11B	partial	partial	partial	partial	partial	partial	A03,A07	A03,A07		Последний отрезок перед двором 103, после 11A. Имя Extra 5 само по себе не идентифицирует бульвар.
+A05	A	a1	RE2	119	partial	partial	partial	partial	partial	partial	A01,A03	A01,A03		Звено 118–11A без команд предметов на диске 1. Граница на улице не задана.
+A06	A	a1	RE2	101	verified	partial	partial	partial	partial	partial	A02,A08	A02,A08		Магазин Кендо между стартом 100 и 102. Сопоставляется с двумя выкладками патронов в каталоге.
+A07	A	a1,b1	RE2	103	verified	partial	partial	partial	partial	partial	A04,B10	A04,B10		Двор связывает конец улицы 11B с вестибюлем 200. Не переносить на него координаты RE3.
+A07	A	a1,b1	RE3	R110,R125	partial	partial	partial	partial	partial	partial	B10,F05	B10,F05	R110=0,0 R125=0,0	Варианты двора между Книжной улицей и R111. Есть общие ракурсы между R110 и R125, но нет точного совпадения с 103.
+A08	A	a1	RE2	100	verified	partial	partial	partial	partial	partial	A06	A06		Западная точка старта обоих A перед магазином 101. Для Клэр расчёт и измерение Z расходятся на 100.
+A09	A	a2	RE2	104	verified	partial	partial	partial	partial	partial	A11	A11		Восточный старт обоих B, первая дверь в 105 на пути к сторожке.
+A10	A	a2	RE2	106	verified	partial	partial	partial	partial	partial	A11,A12	A11,A12		Помещение Hut между 105 и 107, проверяется вход с ключом 88.
+A11	A	a2	RE2	105	verified	partial	partial	partial	partial	partial	A09,A10	A09,A10		Задний двор между восточным стартом 104 и сторожкой 106.
+A12	A	a2	RE2	107	verified	partial	partial	partial	partial	partial	A10,B24	A10,B24		От сторожки 106 к площадке 108 через восточный двор. Бонусный 11C исключён из этой привязки.
+B01	B	b1	RE2	204	verified	partial	partial	partial	partial	partial	B07,B14,B19	B07,B14,B19		Г-образный участок 201–205 с ответвлением в 203.
+B02	B	b1	RE2	208	verified	partial	partial	partial	partial	partial	B18	B18		Фотолаборатория. Единственный внешний сосед 207, собственный переход не считать второй комнатой.
+B02	B	b1	RE3	R117	partial	unknown	unknown	partial	unknown	partial	B18	B18	R117=0,0	Внешний ресурс из R114. Проверять визит main/27 и возврат. Отсутствует отдельный пространственный JSON.
+B03	B	b1	RE2	20A	verified	partial	partial	partial	partial	partial	B04,B08,B10	B04,B08,B10		Коридор связывает холл 200, офис 20B и 20C.
+B04	B	b1	RE2	20B	verified	partial	partial	partial	partial	partial	B03,B05,B15	B03,B05,B15		Восточный офис на стыке 20A, 20F и лестницы 116.
+B05	B	b1,b2	RE2	116	verified	partial	partial	partial	partial	partial	B04,B21	B04,B21		Восточная лестница связывает офис 20B с этажом 109.
+B06	B	b1	RE2	209	verified	partial	partial	partial	partial	partial	B17,B18	B17,B18		Две двери между западным офисом 202 и лестничным коридором 207.
+B06	B	b1	RE3	R113	verified	partial	partial	partial	partial	partial	B17,B18	B17,B18	R113=8,8	Между R112 и R114. Обе стороны проверять отдельно для каждой из пар дверных команд.
+B07	B	b1	RE2	203	verified	partial	partial	partial	partial	partial	B01	B01		Тупик из 204 с меткой Document room.
+B08	B	b1	RE2	20C	verified	partial	partial	partial	partial	partial	B03,B09,B11,B13	B03,B09,B11,B13		Из 20A к пресс-залу 20D и двум проёмам 20E.
+B09	B	b1	RE2	20E	partial	partial	partial	partial	partial	partial	B08	B08		Сцена допросной содержит два проёма в 20C. Граница с B11 и сторона зеркала не выделены.
+B10	B	b1	RE2	200	verified	partial	partial	partial	partial	partial	A07,B03,B14,B17,B27	A07,B03,B14,B17,B27		Холл с пятью направлениями, включая двор 103 и галерею 110.
+B10	B	b1	RE3	R111	verified	partial	partial	partial	partial	partial	A07,B17	A07,B17	R111=15,15	Холл от двора R110 или R125 к R112. Общие камеры с верхним ярусом RE2 требуют разделения.
+B11	B	b1	RE2	20E	candidate	candidate	candidate	candidate	candidate	candidate	B08	B08		Второй вход из 20C в ресурс допросной. Без разделения зон наблюдательная остаётся гипотезой.
+B12	B	b1	RE2	206	verified	partial	partial	partial	partial	partial	B19	B19		Переговорная на ответвлении из 205, второй внешней двери в данных нет.
+B12	B	b1	RE3	R116	partial	unknown	unknown	partial	unknown	partial	B19	B19	R116=0,0	Внешняя цель из R115 в серии police. Нет собственного пространственного JSON.
+B13	B	b1	RE2	20D	verified	partial	partial	partial	partial	partial	B08	B08		Пресс-зал, тупик из 20C. Две другие двери из 20C ведут в 20E.
+B14	B	b1	RE2	201	verified	partial	partial	partial	partial	partial	B01,B10	B01,B10		Приёмная между холлом 200 и коридором 204.
+B15	B	b1	RE2	20F	verified	partial	partial	partial	partial	partial	B04,B16,B40	B04,B16,B40		Пересечение у офиса 20B с выходами в 210 и подвал 211.
+B16	B	b1	RE2	210	verified	partial	partial	partial	partial	partial	B15	B15		Комната дежурного с единственным соседом 20F.
+B17	B	b1	RE2	202	verified	partial	partial	partial	partial	partial	B06,B10	B06,B10		Западный офис ограничен холлом 200 и складом улик 209.
+B17	B	b1	RE3	R112	verified	partial	partial	partial	partial	partial	B06,B10	B06,B10	R112=12,12	Между R111 и R113. Выбор входа проверять по герою Джилл.
+B18	B	b1	RE2	207	verified	partial	partial	partial	partial	partial	B02,B06,B19,B34	B02,B06,B19,B34		Первый этаж. Соседи 205, 208 и 209 отличают этот пролёт от 10C. Вход к 10C на нижней отметке.
+B18	B	b1	RE3	R114	verified	partial	partial	partial	partial	partial	B02,B06,B19,B34	B02,B06,B19,B34	R114=6,6	Узел у фотолаборатории с дверями в R113, R115, R117 и R118. Не смешивать с верхней лестницей.
+B19	B	b1	RE2	205	verified	partial	partial	partial	partial	partial	B01,B12,B18	B01,B12,B18		Между 204 и лестницей 207 есть дверь в зал 206. Положение досок проверять по состоянию окна.
+B19	B	b1	RE3	R115	verified	partial	partial	partial	partial	partial	B12,B18	B12,B18	R115=11,11	Путь от R114 к R116 в серии police. Сцену окна анализировать отдельно.
+B20	B	b2	RE2	21B	verified	partial	partial	partial	partial	partial	B23,B31,B47	B23,B31,B47		Кабинет с выходами в 10A и 10D, скрытый маршрут в 308.
+B21	B	b2	RE2	109	verified	partial	partial	partial	partial	partial	B05,B23,B24	B05,B23,B24		Узел 108–10A с выходом к восточной лестнице 116.
+B23	B	b2	RE2	10A	verified	partial	partial	partial	partial	partial	B20,B21,B30,B33	B20,B21,B30,B33		Коридор у вертолёта. Ответвления к 10B, 10F и кабинету 21B.
+B24	B	b2	RE2	108	verified	partial	partial	partial	partial	partial	A12,B21	A12,B21		Площадка на крыше между двориком 107 и 109, без подстановки бонусной крыши.
+B25	B	b2,b3	RE2	112	verified	partial	partial	partial	partial	partial	B26,B27,B37	B26,B27,B37		Библиотека с переходами к 110, 117 и 113. Вертикальные зоны считать раздельно.
+B26	B	b2	RE2	113	partial	partial	partial	partial	partial	partial	B25,B28	B25,B28		Между библиотекой 112 и 114. Есть также вход из 10C, которого нет отдельной связью плана.
+B27	B	b2	RE2	110	verified	partial	partial	partial	partial	partial	B10,B25,B33	B10,B25,B33		Верхний холл между 200, библиотекой и комнатой сохранения 10F.
+B28	B	b2	RE2	114	verified	partial	partial	partial	partial	partial	B26,B29,B34	B26,B29,B34		Коридор у S.T.A.R.S. с дверями в 115 и верхнюю часть 10C. Не объединять с 113.
+B28	B	b2	RE3	R119	verified	partial	partial	partial	partial	partial	B29,B34	B29,B34	R119=6,6	От верхней лестницы R118 к запертой двери R11A. Не смешивать с лестничной площадкой.
+B29	B	b2	RE2	115	verified	partial	partial	partial	partial	partial	B28	B28		Кабинет S.T.A.R.S. с одним выходом в коридор 114.
+B29	B	b2	RE3	R11A	verified	partial	partial	partial	partial	partial	B28	B28	R11A=13,13	Кабинет в тупике за R119. Проверить использование ключа 117.
+B30	B	b2	RE2	10B	verified	partial	partial	partial	partial	partial	B23	B23		Склад произведений, боковое помещение у 10A.
+B31	B	b2	RE2	10D	verified	partial	partial	partial	partial	partial	B20,B32	B20,B32		Коридор кабинета между 21B и выставочной комнатой 10E.
+B32	B	b2	RE2	10E	partial	partial	partial	partial	partial	partial	B31	B31		Боковая комната после 10D. Название Reception room не определяет выставочную функцию.
+B33	B	b2	RE2	10F	verified	partial	partial	partial	partial	partial	B23,B27	B23,B27		Верхняя комната сохранения между 10A и холлом 110.
+B34	B	b2	RE2	10C	verified	partial	partial	partial	partial	partial	B18,B28	B18,B28		Верхний пролёт. Вход из 114 на Y −3600, из 207 на Y 0. Не отождествлять весь ресурс с плоской площадкой.
+B34	B	b2	RE3	R118	verified	partial	partial	partial	partial	partial	B18,B28	B18,B28	R118=10,10	Лестничный ресурс между R114 и R119. Отметки входов различаются, верхняя площадка связана с R119.
+B35	B	b3	RE2	111	verified	partial	partial	partial	partial	partial	B37,B41	B37,B41		Часовой механизм с входом из 117 и спуском к 219.
+B37	B	b3	RE2	117	verified	partial	partial	partial	partial	partial	B25,B35	B25,B35		Верхняя галерея соединяет библиотеку 112 с часами 111.
+B38	B	b0	RE2	214	verified	partial	partial	partial	partial	partial	B40	B40		Два независимых признака — единственный внешний сосед 211 и перенос содержимого шкафа A → B.
+B39	B	b0	RE2	215	verified	partial	partial	partial	partial	partial	B40	B40		Морг за дверью из 211, на входе указан ключ 92.
+B40	B	b0	RE2	211	verified	partial	partial	partial	partial	partial	B15,B38,B39,B43,B45,B46	B15,B38,B39,B43,B45,B46		Узел с шестью соседями, в том числе 214, 215, 216 и 20F.
+B41	B	b0	RE2	219	verified	partial	partial	partial	partial	partial	B35,B42,B44,B46	B35,B42,B44,B46		Тюремный коридор между 216, 21A и 301. Люк из 111 проверять отдельно.
+B42	B	b0	RE2	301	verified	partial	partial	partial	partial	partial	B41	B41		Камеры заключённых, тупик за 219.
+B43	B	b0	RE2	213	partial	partial	partial	partial	partial	partial	B40	B40		Машинная комната в тупике из 211. Отличать от морга 215 и шкафов 214.
+B44	B	b0	RE2	21A	verified	partial	partial	partial	partial	partial	B41,C13	B41,C13		Псарня ведёт от 219 к 302.
+B45	B	b0	RE2	212	verified	partial	partial	partial	partial	partial	B40,C05	B40,C05		Внешний проход из 211 к стройплощадке 307.
+B46	B	b0	RE2	216	verified	partial	partial	partial	partial	partial	B40,B41	B40,B41		Подземный гараж между 211 и 219.
+B47	B	b0	RE2	308	verified	partial	partial	partial	partial	partial	B20,B48	B20,B48		Скрытый проход из кабинета 21B в 300.
+B48	B	b0	RE2	300	verified	partial	partial	partial	partial	partial	B47,C01	B47,C01		Скрытая комната за проходом 308 с выходом к 309. Проверять по диску Клэр.
+C01	C	c0	RE2	309	verified	partial	partial	partial	partial	partial	B48,C10	B48,C10		Ветка Клэр между скрытой комнатой 300 и выходом 30A.
+C02	C	c0	RE2	306	verified	partial	partial	partial	partial	partial	C04	C04		Тупик с ключом 92 за 305. Сопоставление отстойника через предмет, без вывода о состоянии ящиков.
+C03	C	c0	RE2	30B,305	candidate	candidate	candidate	candidate	candidate	candidate				В данных прямая пара 30B–305. Отдельная сцена лаза не выделена, обе предполагаемые связи исключены из доказанных.
+C04	C	c0	RE2	305	partial	partial	partial	partial	partial	partial	C02,C05,C06,C08	C02,C05,C06,C08		Узел у отстойника между 30B, 306 и 307. Лифт требует локализации по зонам.
+C05	C	c0	RE2	307	partial	partial	partial	partial	partial	partial	B45,C04,C11	B45,C04,C11		Строительный проход от 212 к 305 с входом в восточную кладовую 30D.
+C06	C	c0	RE2	307	candidate	candidate	candidate	candidate	candidate	candidate	C04	C04		В 307 есть предмет 21 на диске Леона и путь в 305. Отдельный склад у лифта не отделён от C05.
+C07	C	c0	RE2	304	verified	partial	partial	partial	partial	partial	C09,C16	C09,C16		Выход ветки Леона между боссом 303 и северным проходом 402.
+C08	C	c0	RE2	30B	partial	partial	partial	partial	partial	partial	C04,C09,C12,C13	C04,C09,C12,C13		Узел стоков после 302 с ответвлениями к 30C, 303 и 305.
+C09	C	c0	RE2	303	verified	partial	partial	partial	partial	partial	C07,C08	C07,C08		Ветка Леона из 30B к 304 через помещение встречи.
+C10	C	c0	RE2	30A	verified	partial	partial	partial	partial	partial	C01,C17	C01,C17		Выход Клэр из 309 к 400.
+C11	C	c0	RE2	30D	verified	partial	partial	partial	partial	partial	C05	C05		Восточная кладовая в тупике у 307. Проектный люк в C28 рассматривается отдельно.
+C12	C	c0	RE2	30C	verified	partial	partial	partial	partial	partial	C08	C08		Западная кладовая у 30B. У Леона B расход после бонусного оружия не считать обычным.
+C13	C	c0	RE2	302	verified	partial	partial	partial	partial	partial	B44,C08	B44,C08		Проход от псарни 21A к септику 30B.
+C14	C	c1	RE2	401	partial	partial	partial	partial	partial	partial	C17,C20	C17,C20		Южная диспетчерская между 400 и 404. Части склада C31 требуют отделения.
+C15	C	c1	RE2	403	partial	partial	partial	partial	partial	partial	C16,C20	C16,C20		Северная диспетчерская между 402 и 404. Самопереходы не доказывают отдельный склад.
+C16	C	c1	RE2	402	verified	partial	partial	partial	partial	partial	C07,C15	C07,C15		Северная ветка 304–403.
+C17	C	c1	RE2	400	verified	partial	partial	partial	partial	partial	C10,C14	C10,C14		Южная ветка 30A–401. Возврат из 40C связан со сменой управления.
+C18	C	c1	RE2	409	verified	partial	partial	partial	partial	partial	C19,C22	C19,C22		Верхние мостки между 40B и 410. На диске Леона предметы 72 и 121.
+C19	C	c1	RE2	40B	verified	partial	partial	partial	partial	partial	C18,C28	C18,C28		Вентиляция между 405 и 409. Похожие камеры у 40F не заменяют эту цепочку.
+C20	C	c2	RE2	404	verified	partial	partial	partial	partial	partial	C14,C15,C28	C14,C15,C28		Т-образная развилка соединяет обе диспетчерские с 405.
+C21	C	c2,d0	RE2	500	verified	partial	partial	partial	partial	partial	C27,D02	C27,D02		Вагон канатной дороги между 40E и 501 с отсечкой возврата.
+C22	C	c2	RE2	410	verified	partial	partial	partial	partial	partial	C18,C26	C18,C26		Зона сброса между 40A и 409. Отличается от эпизода 40C у Шерри.
+C23	C	c2	RE2	40D	verified	partial	partial	partial	partial	partial	C27,C29	C27,C29		Переход между 407 и станцией 40E.
+C24	C	c2	RE2	401	candidate	candidate	candidate	candidate	candidate	candidate				Гипотеза о внутреннем участке возле люка южной диспетчерской. Самостоятельная дверь шлюза не установлена.
+C25	C	c2	RE2	40C	verified	partial	partial	partial	partial	partial	C30	C30		Эпизод Шерри из 40F с предметом 73 на диске Клэр. Возврат к 400 не считать пешеходной дверью.
+C26	C	c2	RE2	40A	verified	partial	partial	partial	partial	partial	C22,C33	C22,C33		Между 408 и 410, проверяется в опытах с аллигатором. Состояние врага отдельно от геометрии.
+C27	C	c2	RE2	40E	verified	partial	partial	partial	partial	partial	C21,C23	C21,C23		Нижний узел от 40D к вагону 500. Есть отдельный адрес на 501.
+C28	C	c2	RE2	405	verified	partial	partial	partial	partial	partial	C19,C20,C29	C19,C20,C29		Первый коллектор между 404 и 407, боковой ход в 40B.
+C29	C	c2	RE2	407	verified	partial	partial	partial	partial	partial	C23,C28,C33	C23,C28,C33		Второй коллектор с выходами на 405, 408 и в 40D.
+C30	C	c2	RE2	40F	verified	partial	partial	partial	partial	partial	C25,C31	C25,C31		Лаз из 401 в 40C на диске Клэр. Не переносить на обычного взрослого героя.
+C31	C	c2	RE2	401	partial	partial	partial	partial	partial	partial	C30	C30		Внутренние переходы 401 и выход к 40F. Отдельные зоны склада и пульта не подтверждены.
+C32	C	c2	RE2	403	candidate	candidate	candidate	candidate	candidate	candidate				Самопереходы северного пульта 403. Нужна проверка границы потайного помещения.
+C33	C	c2	RE2	408	verified	partial	partial	partial	partial	partial	C26,C29	C26,C29		Нижняя площадка у воды между 407 и 40A. Без доказательства доступа из парка.
+D02	D	d0	RE2	501	verified	partial	partial	partial	partial	partial	C21,D03	C21,D03		Платформа у кабины 500 и первого тоннеля 502.
+D03	D	d0	RE2	502	verified	partial	partial	partial	partial	partial	D02,D04	D02,D04		Путь от платформы 501 к 508.
+D04	D	d0	RE2	508	verified	partial	partial	partial	partial	partial	D03,D07	D03,D07		Второй тоннель между 502 и 503.
+D05	D	d1	RE2	507	verified	partial	partial	partial	partial	partial	D08	D08		Ключ подъёма 94 и вход из 506 при отсутствии платформы.
+D06	D	d1,e1,e4	RE2	505	verified	partial	partial	partial	partial	partial	D08,E14,E35	D08,E14,E35		Кабина соединена с верхними и нижними вариантами площадки. Не сливать остановки.
+D07	D	d1	RE2	503	verified	partial	partial	partial	partial	partial	D04,D08	D04,D08		Комната пульта между 508 и двумя состояниями 504 и 506.
+D08	D	d1,e1	RE2	504,506,509,600,606	partial	partial	partial	partial	partial	partial	D05,D06,D07,E02	D05,D06,D07,E02		Поворотная платформа до и после спуска. 504 и 506 задают варианты, 509, 600 и 606 требуют границ с другими этажами.
+E01	E	e1,e4,e6	RE2	601	verified	partial	partial	partial	partial	partial	E02,E14,E30	E02,E14,E30		Лифт с выходами в 602, 606 и 700. Разделить назначения по фазе.
+E02	E	e1	RE2	602	verified	partial	partial	partial	partial	partial	D08,E01,E04,E35	D08,E01,E04,E35		Проход от технической остановки 600 к лифту 601 и насосной 603.
+E03	E	e1	RE2	604	verified	partial	partial	partial	partial	partial	E04	E04		Верхняя силовая комната от 603, с предметом 98 на первом диске.
+E04	E	e1,e2	RE2	603	verified	partial	partial	partial	partial	partial	E02,E03,E08	E02,E03,E08		Насосная связывает 602 с 604 и 605.
+E08	E	e3	RE2	605	partial	partial	partial	partial	partial	partial	E04	E04		Нижняя силовая ветка у 603, вторая тупиковая комната после 604.
+E09	E	e4	RE2	610	partial	partial	partial	partial	partial	partial	E12	E12		Помещение CT Scan с предметом 96 и дверью из 60C под ключ 97.
+E10	E	e4	RE2	60D	verified	partial	partial	partial	partial	partial	E12	E12		Холодильная комната из 60C.
+E11	E	e4	RE2	60F	partial	partial	partial	partial	partial	partial	E12			Капсулы за 60C. Опыты с отпечатком условные, обычный вход B пока не доказан.
+E12	E	e4	RE2	60C	verified	partial	partial	partial	partial	partial	E09,E10,E11,E16	E09,E10,E16		Восточная развилка к 60D, 60F и 610 с двумя вариантами шахты.
+E14	E	e4	RE2	606	partial	partial	partial	partial	partial	partial	D06,E01,E16,E17	D06,E01,E16,E17		Стыковка кабины, лифта, охраны и шахты. Не отделена граница с D08.
+E15	E	e4	RE2	60E	verified	partial	partial	partial	partial	partial	E21,E26	E21,E26		Верх лестницы от 60B к 616.
+E16	E	e4	RE2	608,611	partial	partial	partial	partial	partial	partial	E12,E14,E21	E12,E14,E21		Два варианта шахты с соседями 606, 60B и 60C. Нужен выбор ресурса по состоянию.
+E17	E	e4	RE2	607	verified	partial	partial	partial	partial	partial	E14	E14		Охрана при входе из 606. Есть обратная связь к 601, проверить этаж.
+E18	E	e4	RE2	60A	conflict	candidate	candidate	candidate	candidate	candidate	E19,E21	E19,E21		По предмету 97 и выходу к 609. Имя Private room B противоречит букве A атласа.
+E19	E	e4	RE2	609	conflict	candidate	candidate	candidate	candidate	candidate	E18,E21	E18,E21		Второй блок между 60B и 60A. Имя Private room A противоречит букве B атласа.
+E21	E	e4	RE2	60B	verified	partial	partial	partial	partial	partial	E15,E16,E18,E19	E15,E16,E18,E19		Западная развилка к спальням 609 и 60A и лестнице 60E.
+E22	E	e5	RE2	616	partial	partial	partial	partial	partial	partial	E25,E27	E25,E27		В исходной сети один узел между 60E, 612 и 617. Разделение с E26 пока условно.
+E23	E	e5	RE2	613	verified	partial	partial	partial	partial	partial	E24	E24		Компьютерная в тупике у 614.
+E24	E	e5	RE2	614	verified	partial	partial	partial	partial	partial	E23,E27,E28	E23,E27,E28		Развилка 612, 613 и 615 перед лабораторией.
+E25	E	e5	RE2	617	verified	partial	partial	partial	partial	partial	E22,E30	E22,E30		Хранилище из 616 с выходом к 700.
+E26	E	e5	RE2	616	candidate	candidate	candidate	candidate	candidate	candidate	E15	E15		Площадка между 60E и центральной развилкой предположительно внутри 616.
+E27	E	e5	RE2	612	verified	partial	partial	partial	partial	partial	E22,E24	E22,E24		Комната управления между 616 и 614.
+E28	E	e5	RE2	615	verified	partial	partial	partial	partial	partial	E24	E24		Лаборатория P-4 с входом из 614.
+E30	E	e6	RE2	700	verified	partial	partial	partial	partial	partial	E01,E25,E31,E33	E01,E25,E31,E33		Платформа с двумя сюжетными входами из 601 и 617 и развилкой к 701 и 703.
+E31	E	e6	RE2	701	verified	partial	partial	partial	partial	partial	E30,E32	E30,E32		Путь от 700 к площадке 702.
+E32	E	e6	RE2	702	verified	partial	partial	partial	partial	partial	E31	E31		Конечная ветка от 701, проверять сцену босса по B.
+E33	E	e6	RE2	703	partial	partial	partial	partial	partial	partial	E30,E34	E30,E34		Первая секция поезда после 700, далее 704.
+E34	E	e6	RE2	704	verified	partial	partial	partial	partial	partial	E33	E33		Конечный вагон за 703.
+E35	E	e1	RE2	600,509	candidate	candidate	candidate	candidate	candidate	candidate	D06,E02	D06,E02		Техническая остановка между 505 и 602. Для 509 не установлен прямой переход к 602.
+F01	U	u1	RE3	R10D	partial	partial	partial	partial	partial	partial	F19	F19		Начало записи main перед загрузкой склада R101. Номер запускающей команды подтверждён только управляемой пробой.
+F02	U	u1	RE3	R102,R11D	partial	partial	partial	partial	partial	partial	F08,F19	F08,F19		Пара раннего и позднего переулка между складом и торговой улицей. Отделить смену набора дверей.
+F03	U	u1	RE3	R108,R122	partial	partial	partial	partial	partial	partial	F10,F12	F10,F12		Узкий участок от двора к R109 и R123. Набор камер в двух версиях различается.
+F04	U	u1	RE3	R107	partial	partial	partial	partial	partial	partial	F12,F13	F12		Узел между двором и жилой улицей в двух фазах. В main здесь изменение предметов 65, 66 и 67.
+F05	U	u1	RE3	R10A,R124	partial	partial	partial	partial	partial	partial	A07,F10,F21	A07,F10,F21		Примыкание R110 и R125. Поздний вариант допускает направление R21A.
+F06	U	u1	RE3	R10F	candidate	unknown	unknown	candidate	unknown	candidate	F13			Внешний ID. Три проверки входа контролируемые, точное расположение витрины не доказано.
+F07	U	u1	RE3	R104,R11F	partial	partial	partial	partial	partial	partial	F08,F13	F08,F13		Участок между торговой и жилой улицей. В main у R104 меняется инвентарь, включая 65.
+F08	U	u1	RE3	R103,R11E	partial	partial	partial	partial	partial	partial	F02,F07,F12	F02,F07,F12		Первая развилка от переулка к R104 и R105, позже R11F и R120.
+F09	U	u1	RE3	R10E	partial	partial	partial	partial	partial	partial	F10,F15	F10,F15		Участок между развилкой и двором конторы R10B. Сравнить R109 и R123 до и после тушения.
+F10	U	u1	RE3	R109,R123	partial	partial	partial	partial	partial	partial	F03,F05,F09,F18	F03,F05,F09		Развилка с четырьмя соседями, включая внешний R10C. Не переносить все ракурсы R123 на R109.
+F11	U	u1	RE3	R200	partial	partial	partial	partial	partial	partial	F17,F29,F46	F17,F29,F46		От R218 к гаражу R201. Два входа в гараж требуют проверки условий обвала.
+F12	U	u1	RE3	R105,R120	partial	partial	partial	partial	partial	partial	F03,F04,F08,F13	F03,F04,F08,F13		Развилка между R103, R106, R107 и R108 с поздним вариантом R120.
+F13	U	u1	RE3	R106,R121	partial	partial	partial	partial	partial	partial	F04,F06,F07,F12	F07,F12		Улица у бара с выходом к внешней цели R10F и возвратом во двор.
+F14	U	u1	RE3	R11B	partial	partial	partial	partial	partial	partial	F15,F16	F15,F16		Помещение между R10B и R11C, в основной серии есть обратный путь из подсобки.
+F15	U	u1	RE3	R10B	partial	partial	partial	partial	partial	partial	F09,F14	F09,F14		От R10E к R11B. Два адреса перехода из переулка не считать двумя дворами.
+F16	U	u1	RE3	R11C	partial	partial	partial	partial	partial	partial	F14	F14		Тупик из R11B. В main к моменту выхода есть изменение предмета 58.
+F17	U	u1	RE3	R218	partial	partial	partial	partial	partial	partial	F11,F21	F11,F21		Между R21A и R200. В основной серии появляется предмет 63, который затем расходуется в R123.
+F18	U	u1	RE3	R10C	partial	unknown	unknown	partial	unknown	partial	F10			Внешняя цель из R109 и R123, обе двери встречаются в записях. Коллизии внутри не выгружены.
+F19	U	u1	RE3	R101	partial	partial	partial	partial	partial	partial	F01,F02,F20	F01,F02,F20		От старта R10D к R102. После визита R100 открывается дверь с кодом ключа 115.
+F20	U	u1	RE3	R100	partial	unknown	unknown	partial	unknown	partial	F19	F19		Внешний кабинет в петле R101–R100–R101. В основной серии добавляется 115, нужный для выхода из склада.
+F21	U	u1	RE3	R21A	partial	partial	partial	partial	partial	partial	F05,F17	F05,F17		Между R124 и R218, первый участок после двери 114. Уточнить границу с F17.
+F22	F	f1	RE3	R20B	partial	partial	partial	partial	partial	partial	F23,F24,F33	F23,F24,F33		Стыковка наружной зоны с двумя входами в R20C и двумя подходами со стороны R20A.
+F23	F	f1	RE3	R20C,R215	partial	partial	partial	partial	partial	partial	F22,F24,H01,H04	F22,F24,H01,H04		Две фазы состава. Из R215 возможны разные точки прибытия к башне. Передний вагон не отделён от заднего.
+F24	F	f1	RE3	R20C,R215	candidate	candidate	candidate	candidate	candidate	candidate	F22,F23	F22,F23		Проёмы из R20B и самопереходы R20C. Граница с передним вагоном по номеру сцены не определяется.
+F25	F	f1	RE3	R207	partial	partial	partial	partial	partial	partial	F37,F38,F41,F45	F37,F41,F45		Перекрёсток между R206, R208 и двумя подходами к редакции. В main выбывают 68 и 69.
+F26	F	f1	RE3	R202	partial	partial	partial	partial	partial	partial	F30,F35	F30,F35		Путь от внешнего R21B к R203. Около развилки проверить обратную дверь с ключом 118.
+F27	F	f1	RE3	R209	partial	partial	partial	partial	partial	partial	F34,F45	F34,F45		Узкий участок от R208 к R20A. Внешний путь проверять с учётом обвала.
+F28	F	f1	RE3	R216	partial	unknown	unknown	partial	unknown	partial	F41	F41		Внешняя цель от R206. Визит есть в main, связь с конкретной командой проверялась прямым вызовом.
+F29	F	f1	RE3	R201	partial	partial	partial	partial	partial	partial	F11,F30	F11,F30		Между стоянкой R200 и внешним R21B. В main появляется предмет 51. Нижняя зона требует разделения.
+F30	F	f1	RE3	R21B	partial	unknown	unknown	partial	unknown	partial	F26,F29	F26,F29		Внешний участок между R201 и R202. В наборе 155 нет собственной геометрии.
+F31	F	f1	RE3	R20E,R217	partial	partial	partial	partial	partial	partial	F32,F45	F32,F45		Варианты подхода к R20D. Сверить состояние после взрыва и доступ к магазину.
+F32	F	f1	RE3	R20D	partial	partial	partial	partial	partial	partial	F31	F31		Два подхода R20E и R217. В основной записи добавляется 57 и используется у R11C.
+F33	F	f1	RE3	R20A	candidate	candidate	candidate	candidate	candidate	candidate	F22	F22		Нижний путь после обвала. Оба выхода к R20B принадлежат R20A, этаж отделять по координатам.
+F34	F	f1	RE3	R20A	partial	partial	partial	partial	partial	partial	F27	F27		Верхняя часть между R209 и R20B. Нужна маска до и после разрушения для деления с F33.
+F35	F	f1	RE3	R203	partial	partial	partial	partial	partial	partial	F26,F43,F47	F26,F43,F47		Развилка к R204, R205 и R202. В основной записи при возврате меняется наличие 49.
+F36	F	f1	RE3	R20F	partial	partial	partial	partial	partial	partial	F37,F38	F37		Из R210 или R219, в main получен 68. Путь к R207 со стороны окна проверять по флагу события.
+F37	F	f1	RE3	R210,R219	partial	partial	partial	partial	partial	partial	F25,F36	F25,F36		Альтернативы между R207 и R20F с общими камерами. Возможна общая зона с F38.
+F38	F	f1	RE3	R20F,R207	candidate	candidate	candidate	candidate	candidate	candidate	F25,F36			Не установлена отдельная сцена приземления. Прямой адрес от R20F к R207 не доказывает две двери.
+F39	F	f1	RE3	R211	partial	partial	partial	partial	partial	partial	F40,F47	F40,F47		От R205 или R206 в подвал R212. Есть четыре отдельных адреса обратного хода из подвала.
+F40	F	f1	RE3	R212	partial	partial	partial	partial	partial	partial	F39,F41	F39,F41		Участок под R211 с вариантами выхода к R206. Нужна проверка события затопления.
+F41	F	f1	RE3	R206	partial	partial	partial	partial	partial	partial	F25,F28,F40,F47	F25,F28,F40,F47		Развилка от R205 к R207 с ответвлениями к R211 и R216. Отдельно проверять вызов R216.
+F42	F	f1	RE3	R214	partial	partial	partial	partial	partial	partial	F43			Приход из R213, возврат к R204. В main добавляются предметы 52 и 5.
+F43	F	f1	RE3	R204	partial	partial	partial	partial	partial	partial	F35,F42,F44	F35,F44		Развилка между площадкой R203 и двумя проходами в R213 и R214.
+F44	F	f1	RE3	R213	partial	partial	partial	partial	partial	partial	F43	F43		Короткая ветка между R204 и R214. План выделяет тупик, фактическое направление требует проверки.
+F45	F	f1	RE3	R208	partial	partial	partial	partial	partial	partial	F25,F27,F31	F25,F27,F31		Узел к R207, R209 и двум состояниям АЗС. В main здесь появляется 49.
+F46	F	f1	RE3	R201	candidate	candidate	candidate	candidate	candidate	candidate	F11	F11		У R201 есть нижняя область и два адреса к R200. Нужен замер высоты после падения, отдельного ID не доказано.
+F47	F	f1	RE3	R205	partial	partial	partial	partial	partial	partial	F35,F39,F41	F35,F39,F41		Связывает R203, R206 и R211. В main фиксируется смена 79 на 80.
+H01	H	h1	RE3	R305,R311	partial	partial	partial	partial	partial	partial	F23,H06	F23,H06		Вход после одного из исходов поездки через R215. Выход к R306, поздний путь через R312.
+H02	H	h1	RE3	R300,R310	partial	partial	partial	partial	partial	partial	H08	H08		Помещение на конце музыкального зала. Вход в R310 со сменой управления, связь с R300.
+H03	H	h1	RE3	R309,R315	partial	partial	partial	partial	partial	partial	H10,J09	H10,J09		Тупик за паучьим коридором до открытия выхода к парку. Поздняя пара R315–R417.
+H04	H	h1	RE3	R303,R30D	partial	partial	partial	partial	partial	partial	F23,H07,H08,H11	F23,H07,H08,H11		Вариант прибытия из R215 и зона после события R30B. Не трактовать R30D как свободный пешеходный переход.
+H05	H	h1	RE3	R302,R30F,R317	partial	partial	partial	partial	partial	partial	H07,H08	H07,H08		Из R301 к R304. В последующих состояниях часть ракурсов в R30F и R317 общая с музыкальным залом.
+H06	H	h1	RE3	R306,R312	partial	partial	partial	partial	partial	partial	H01,H09	H01,H09		Сначала внешний ресурс между R305 и R307, позднее R312 на пути к R313.
+H07	H	h1	RE3	R304,R30E,R316	partial	partial	partial	partial	partial	partial	H04,H05,H09,H12	H04,H05,H09,H12		Холл связывает R302, R303, R307, R30A. Есть два последующих варианта с совпадающими камерами.
+H08	H	h1	RE3	R301,R30F,R317	partial	partial	partial	partial	partial	partial	H02,H04,H05	H02,H04,H05		Между R300, R302 и R303. В поздних ресурсах кадры соседствуют со столовой.
+H09	H	h1	RE3	R307,R313	partial	partial	partial	partial	partial	partial	H06,H07,H10	H06,H07,H10		От холла к R308 с ответвлением к спальне через R306. У Карлоса проверить R313.
+H10	H	h1	RE3	R308,R314	partial	partial	partial	partial	partial	partial	H03,H09	H03,H09		Переход к залу часов R309 или R315 с тем же рядом ракурсов.
+H11	H	h2	RE3	R30B	partial	partial	partial	partial	partial	partial	H04,H12,H13	H04,H12,H13		Связь между R30A и внешней R30C. В сюжетном переходе фигурирует R30D.
+H12	H	h2	RE3	R30A	partial	partial	partial	partial	partial	partial	H07,H11	H07,H11		Верхняя часть холла между R304 и R30B.
+H13	H	h3	RE3	R30C	partial	unknown	unknown	partial	unknown	partial	H11	H11		Внешний ресурс из R30B. В main отражаются изменения предметов 94, 121 и 77.
+I01	I	i1	RE3	R404	partial	partial	partial	partial	partial	partial	I02,I05,I08	I02,I05,I08		Узел после R403 перед двумя этажами R405 и R409. В main меняется наличие 64.
+I02	I	i1	RE3	R403	partial	unknown	unknown	partial	unknown	partial	I01,I03	I01,I03		Внешний участок между R402 и R404. Уточнить границы приёмной внутри входной группы.
+I03	I	i1	RE3	R402	partial	partial	partial	partial	partial	partial	I02,J09	I02,J09		Вход от R417 через R403. Отметить состояние после разрушения больницы.
+I04	I	i4	RE3	R408	partial	partial	partial	partial	partial	partial	I05	I05		Ветка R405 с получением 116, который открывает внешнюю сцену R406.
+I05	I	i4	RE3	R405	partial	partial	partial	partial	partial	partial	I01,I04,I06,I07,I08	I01,I04,I06,I07,I08		Стык R406, R407 и R408 с двумя выходами по лифту.
+I06	I	i4	RE3	R407	partial	partial	partial	partial	partial	partial	I05	I05		Незакрытый тупик от R405, соседняя дверь в R406 требует ключа 116.
+I07	I	i4	RE3	R406	partial	unknown	unknown	partial	unknown	partial	I05	I05		Внешняя цель за ключом 116 после R408. В main добавляется 82.
+I08	I	i0	RE3	R409	partial	partial	partial	partial	partial	partial	I01,I05,I09	I01,I05,I09		Нижняя развилка с двумя направлениями лифта и входом в R40A.
+I09	I	i0	RE3	R40A	partial	partial	partial	partial	partial	partial	I08,I10	I08,I10		Между R409 и R40B. Несколько адресов к одной лаборатории.
+I10	I	i0	RE3	R40B	partial	partial	partial	partial	partial	partial	I09	I09		Тупик после R40A. У Карлоса в main меняются 88, 81, 82 и 85.
+J01	P	p1	RE3	R410	partial	partial	partial	partial	partial	partial	J04,J05	J04,J05		Дренаж между R40D и двумя вариантами кладбища R411 и R415.
+J02	P	p1	RE3	R510,R504	candidate	candidate	candidate	candidate	candidate	candidate	J10,J22	J10,J22		Выбор у моста содержит адрес R504 с нулевой точкой. Переход от выхода водостока к фильтрам не выделен.
+J03	P	p1	RE3	R40F	partial	partial	partial	partial	partial	partial	J10,J13	J10,J13		От R40E к мосту R510. В main получен 124, нужный для входа в домик.
+J04	P	p1	RE3	R40D	partial	partial	partial	partial	partial	partial	J01,J08	J01,J08		Ветка от R40C в R410. Условие осушения независимо от наличия двери.
+J05	P	p1	RE3	R411,R415	partial	partial	partial	partial	partial	partial	J01,J06	J01,J06		Два состояния между R410 и R412. До и после домика активируются разные команды создания.
+J06	P	p1	RE3	R412	partial	partial	partial	partial	partial	partial	J05,J07,J12	J05,J07,J12		Узел R411, R415 с ответвлениями к внешнему R413 и к R414.
+J07	P	p1	RE3	R413	partial	unknown	unknown	partial	unknown	partial	J06	J06		Внешняя кладовая из R412. Статической сетки и собственных камер в наборе нет.
+J08	P	p1	RE3	R40C	partial	partial	partial	partial	partial	partial	J04,J09,J13	J04,J09,J13		Развилка между R400, R40D и R40E с отдельным подходом для R417.
+J09	P	p1	RE3	R400,R417	partial	partial	partial	partial	partial	partial	H03,I03,J08,J11	H03,I03,J08,J11		Два состояния проезда, к больнице и к парку. Джилл и Карлос имеют разные входы.
+J10	P	p1	RE3	R510	partial	partial	partial	partial	partial	partial	J02,J03,J28	J02,J03,J28		Мост после R40F с двумя целями R500 и R504. Условия исхода изучать по выбору игрока.
+J11	P	p1	RE3	R401	partial	unknown	unknown	partial	unknown	partial	J09	J09		Внешняя ветка из R400. В основной серии получен 123, нужен у прохода в R40C.
+J12	P	p1	RE3	R414	partial	partial	partial	partial	partial	partial	J06	J06		Ветка от домика R412, у Джилл в main появляется 125, затем расходуется в R40F.
+J13	P	p1	RE3	R40E	partial	partial	partial	partial	partial	partial	J03,J08	J03,J08		От развилки R40C к тропе R40F. Не объединять с веткой фонтана.
+J14	J	j1	RE3	R50C	partial	partial	partial	partial	partial	partial	J16,J20	J16,J20		Перед финальным залом R50D, со стороны тоннеля R50B.
+J15	J	j1,j2	RE3	R503	partial	partial	partial	partial	partial	partial	J23	J23		Самопереходы с выходами на разных уровнях между R507 и R500. Границу с диспетчерской проверить вручную.
+J16	J	j1	RE3	R50B	partial	partial	partial	partial	partial	partial	J14,J25	J14,J25		Между R50A и R50C. Два определения входа в R50A требуют контроля отсечки.
+J17	J	j1	RE3	R50E	partial	partial	partial	partial	partial	partial	J18	J18		Последняя загрузка из R50F, нет исходящей двери. Достижение конца записи отдельно от доступности управления.
+J18	J	j1	RE3	R50F	partial	partial	partial	partial	partial	partial	J17,J20	J17,J20		Загрузка между R50D и R50E. Финальный вызов команды не доказывает контакт с дверью.
+J19	J	j1	RE3	R505	partial	unknown	unknown	partial	unknown	partial	J21,J22	J21,J22		Внешняя сцена между R504 и R506. У Джилл в main появляется 111.
+J20	J	j1	RE3	R50D	partial	partial	partial	partial	partial	partial	J14,J18	J14,J18		После R50C перед R50F. Для запуска финала разделять вызов и физическое движение.
+J21	J	j1	RE3	R506	partial	partial	partial	partial	partial	partial	J19	J19		Ветка из внешней R505. Наблюдается расход 111 и смена 126 на 127 в основной записи.
+J22	J	j1	RE3	R504	partial	partial	partial	partial	partial	partial	J02,J19,J23	J02,J19,J23		От R507 к внешнему R505. Дополнительный сюжетный вход с моста через R510.
+J23	J	j1	RE3	R507	partial	partial	partial	partial	partial	partial	J15,J22	J15,J22		Участок между фильтрами R504 и выходом R503 на нижнюю отметку.
+J24	J	j1	RE3	R502	candidate	candidate	candidate	candidate	candidate	candidate				В R502 есть самопереход на другую высоту. Сторону шкафа и доступ к ней требуется локализовать.
+J25	J	j2	RE3	R50A	partial	partial	partial	partial	partial	partial	J16,J28	J16,J28		Вход из R500 и продолжение к R50B в конце основной записи.
+J26	J	j2	RE3	R503	partial	partial	partial	partial	partial	partial	J28,J32	J28,J32		Узел между R500, R508 и R507. Лифт использует тот же ресурс.
+J28	J	j2	RE3	R500	partial	partial	partial	partial	partial	partial	J10,J25,J26,J29	J10,J25,J26,J29		Развилка от моста R510 к комнате R501, пульту R503 и вышке R50A.
+J29	J	j2	RE3	R501	partial	partial	partial	partial	partial	partial	J28,J30	J28,J30		Помещение между R500 и R502. В main появляется предмет 126.
+J30	J	j2	RE3	R502	partial	partial	partial	partial	partial	partial	J29	J29		От R501 к внутреннему подъёмнику. Для J24 установить область отдельно.
+J31	J	j2	RE3	R509	partial	partial	partial	partial	partial	partial	J32	J32		Вход через R508. В main получается 96, позже расходуется на пути к R50A.
+J32	J	j2	RE3	R508	partial	partial	partial	partial	partial	partial	J26,J31	J26,J31		Тамбур между R503 и тремя определениями перехода к R509.

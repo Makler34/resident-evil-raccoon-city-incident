@@ -1,0 +1,20 @@
+# Locally supplied media, private profiles and generated binaries
+/data/
+/Packs/
+/saves/
+/checks/
+/hd.tsv
+/tests/webp-check/
+/screenshots/
+*.exe
+*.obj
+*.res
+*.dll
+*.pdb
+*.log
+*.png
+*.bmp
+*.wav
+*.sav
+*.new
+__pycache__/

@@ -1,0 +1,946 @@
+[
+  [
+    {
+      "from": "B20",
+      "to": "B47",
+      "row": {
+        "en": "M79 Grenade Launcher",
+        "name": "Гранатомёт M79",
+        "kind": "arm",
+        "qty": "1",
+        "tag": 79,
+        "mode": "CB",
+        "detail": "Сейф Айронса. В стволе шесть осколочных гранат. Общая находка · из варианта B10 (Клэр B).",
+        "key": "B20/arm16/M79 Grenade Launcher",
+        "blocked": ""
+      }
+    },
+    {
+      "from": "B20",
+      "to": "B47",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 702,
+        "mode": "H",
+        "detail": "Северные шкафчики, 50% вместо мин",
+        "key": "J11/702/Grenade Rounds"
+      }
+    },
+    {
+      "from": "C14",
+      "to": "C10",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 704,
+        "mode": "H",
+        "detail": "Юго-западные полки",
+        "key": "J12/704/Grenade Rounds"
+      }
+    },
+    {
+      "from": "C14",
+      "to": "C10",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 242,
+        "mode": "CB",
+        "detail": "Сумка справа на центральном столе",
+        "key": "C14/242/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F28",
+      "to": "C08",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 491,
+        "mode": "H",
+        "detail": "Полка у хранилища",
+        "key": "F28/491/Shotgun Shells"
+      }
+    },
+    {
+      "from": "C16",
+      "to": "C08",
+      "row": {
+        "en": "Blue Herb",
+        "name": "Синяя трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 253,
+        "mode": "LA",
+        "detail": "Мостик у пультовой № 2",
+        "key": "C16/253/Blue Herb"
+      }
+    },
+    {
+      "from": "C15",
+      "to": "C07",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "2×7",
+        "tag": 730,
+        "mode": "H",
+        "detail": "У приборов загрязнения воды",
+        "key": "J23/730/Shotgun Shells"
+      }
+    },
+    {
+      "from": "C15",
+      "to": "C07",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 250,
+        "mode": "LA",
+        "detail": "Северо-западная тумба",
+        "key": "C15/250/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F37",
+      "to": "A08",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 518,
+        "mode": "H",
+        "detail": "Скамья у восточного таксофона",
+        "key": "F37/518/First Aid Spray"
+      }
+    },
+    {
+      "from": "D07",
+      "to": "D02",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 300,
+        "mode": "LA",
+        "detail": "Стол у пульта",
+        "key": "D07/300/Shotgun Shells"
+      }
+    },
+    {
+      "from": "C28",
+      "to": "D02",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 273,
+        "mode": "LA",
+        "detail": "Тело в юго-восточной нише",
+        "key": "C28/273/Shotgun Shells"
+      }
+    },
+    {
+      "from": "F25",
+      "to": "D02",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 477,
+        "mode": "H",
+        "detail": "Полицейский у ворот мэрии",
+        "key": "F25/477/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "D07",
+      "to": "D02",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 299,
+        "mode": "LA",
+        "detail": "Шкаф у северо-западной двери",
+        "key": "D07/299/First Aid Spray"
+      }
+    },
+    {
+      "from": "C33",
+      "to": "E14",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 286,
+        "mode": "LA",
+        "detail": "Стол с машинкой к югу от бассейна",
+        "key": "C33/286/Shotgun Shells"
+      }
+    },
+    {
+      "from": "B29",
+      "to": "E14",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 579,
+        "mode": "H",
+        "detail": "Стол Барри",
+        "key": "B29/579/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F14",
+      "to": "E14",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 433,
+        "mode": "H",
+        "detail": "Шкаф у северо-восточных окон",
+        "key": "F14/433/First Aid Spray"
+      }
+    },
+    {
+      "from": "B12",
+      "to": "C12",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 567,
+        "mode": "H",
+        "detail": "Каминная полка, 50% вместо западного офиса",
+        "key": "B12/567/Shotgun Shells"
+      }
+    },
+    {
+      "from": "D08",
+      "to": "E03",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×15",
+        "tag": 301,
+        "mode": "LA",
+        "detail": "У западных бочек. На ПК и Dreamcast сверху",
+        "key": "D08/301/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "B29",
+      "to": "B02",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 577,
+        "mode": "H",
+        "detail": "Аптечка у стола Ребекки",
+        "key": "B29/577/First Aid Spray"
+      }
+    },
+    {
+      "from": "B10",
+      "to": "B38",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 76,
+        "mode": "H",
+        "detail": "Стойка приёмной",
+        "key": "B10/76/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F32",
+      "to": "B38",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 500,
+        "mode": "H",
+        "detail": "Полка за прилавком",
+        "key": "F32/500/First Aid Spray"
+      }
+    },
+    {
+      "from": "B10",
+      "to": "B43",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 562,
+        "mode": "H",
+        "detail": "У двойных дверей главного входа",
+        "key": "B10/562/Green Herb"
+      }
+    },
+    {
+      "from": "C31",
+      "to": "D05",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 276,
+        "mode": "CB",
+        "detail": "Юго-западная ниша",
+        "key": "C31/276/Grenade Rounds"
+      }
+    },
+    {
+      "from": "F22",
+      "to": "F18",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×14",
+        "tag": 464,
+        "mode": "H",
+        "detail": "У тела возле выхода во двор",
+        "key": "F22/464/Shotgun Shells"
+      }
+    },
+    {
+      "from": "F34",
+      "to": "F18",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 504,
+        "mode": "H",
+        "detail": "На земле",
+        "key": "F34/504/Green Herb"
+      }
+    },
+    {
+      "from": "F47",
+      "to": "F46",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 552,
+        "mode": "H",
+        "detail": "У фонтана",
+        "key": "F47/552/Green Herb"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "I09",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 754,
+        "mode": "H",
+        "detail": "Скамья у ящика на западе",
+        "key": "J29/754/First Aid Spray"
+      }
+    },
+    {
+      "from": "J21",
+      "to": "J07",
+      "row": {
+        "en": "Gun Powder A",
+        "name": "Порох A",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 720,
+        "mode": "H",
+        "detail": "Шкаф напротив панели, 50% вместо комнаты отдыха",
+        "key": "J21/720/Gun Powder A"
+      }
+    },
+    {
+      "from": "J21",
+      "to": "J07",
+      "row": {
+        "en": "Gun Powder B",
+        "name": "Порох B",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 721,
+        "mode": "H",
+        "detail": "Край стола, 50% вместо комнаты отдыха",
+        "key": "J21/721/Gun Powder B"
+      }
+    },
+    {
+      "from": "J04",
+      "to": "J07",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 682,
+        "mode": "H",
+        "detail": "Напротив входных ворот",
+        "key": "J04/682/Green Herb"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "J24",
+      "row": {
+        "en": "Gun Powder A",
+        "name": "Порох A",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 756,
+        "mode": "H",
+        "detail": "Стол, 50% вместо водоконтроля",
+        "key": "J29/756/Gun Powder A"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "J24",
+      "row": {
+        "en": "Gun Powder B",
+        "name": "Порох B",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 756,
+        "mode": "H",
+        "detail": "Стол, 50% вместо водоконтроля",
+        "key": "J29/756/Gun Powder B"
+      }
+    },
+    {
+      "from": "J26",
+      "to": "J24",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 741,
+        "mode": "H",
+        "detail": "Юго-восток зала",
+        "key": "J26/741/Green Herb"
+      }
+    }
+  ],
+  [
+    {
+      "from": "B20",
+      "to": "B47",
+      "row": {
+        "en": "M79 Grenade Launcher",
+        "name": "Гранатомёт M79",
+        "kind": "arm",
+        "qty": "1",
+        "tag": 159,
+        "mode": "CA",
+        "detail": "Сейф Айронса. В стволе шесть осколочных гранат. Общая находка · из варианта B29 (Клэр A).",
+        "key": "B20/arm16/M79 Grenade Launcher",
+        "blocked": ""
+      }
+    },
+    {
+      "from": "B20",
+      "to": "B47",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 702,
+        "mode": "H",
+        "detail": "Северные шкафчики, 50% вместо мин",
+        "key": "J11/702/Grenade Rounds"
+      }
+    },
+    {
+      "from": "C14",
+      "to": "C10",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 704,
+        "mode": "H",
+        "detail": "Юго-западные полки",
+        "key": "J12/704/Grenade Rounds"
+      }
+    },
+    {
+      "from": "C14",
+      "to": "C10",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 242,
+        "mode": "CA",
+        "detail": "Сумка справа на центральном столе",
+        "key": "C14/242/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F28",
+      "to": "C08",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 491,
+        "mode": "H",
+        "detail": "Полка у хранилища",
+        "key": "F28/491/Shotgun Shells"
+      }
+    },
+    {
+      "from": "C16",
+      "to": "C08",
+      "row": {
+        "en": "Blue Herb",
+        "name": "Синяя трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 253,
+        "mode": "LB",
+        "detail": "Мостик у пультовой № 2",
+        "key": "C16/253/Blue Herb"
+      }
+    },
+    {
+      "from": "C15",
+      "to": "C07",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "2×7",
+        "tag": 730,
+        "mode": "H",
+        "detail": "У приборов загрязнения воды",
+        "key": "J23/730/Shotgun Shells"
+      }
+    },
+    {
+      "from": "C15",
+      "to": "C07",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 250,
+        "mode": "LB",
+        "detail": "Северо-западная тумба",
+        "key": "C15/250/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F37",
+      "to": "A08",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 518,
+        "mode": "H",
+        "detail": "Скамья у восточного таксофона",
+        "key": "F37/518/First Aid Spray"
+      }
+    },
+    {
+      "from": "D07",
+      "to": "D02",
+      "row": {
+        "en": "Flame Rounds",
+        "name": "Зажигательные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 300,
+        "mode": "CA",
+        "detail": "Стол у пульта",
+        "key": "D07/300/Flame Rounds"
+      }
+    },
+    {
+      "from": "C28",
+      "to": "D02",
+      "row": {
+        "en": "Flame Rounds",
+        "name": "Зажигательные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 273,
+        "mode": "CA",
+        "detail": "Тело в юго-восточной нише",
+        "key": "C28/273/Flame Rounds"
+      }
+    },
+    {
+      "from": "F25",
+      "to": "D02",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 477,
+        "mode": "H",
+        "detail": "Полицейский у ворот мэрии",
+        "key": "F25/477/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "D07",
+      "to": "D02",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 299,
+        "mode": "CA",
+        "detail": "Шкаф у северо-западной двери",
+        "key": "D07/299/First Aid Spray"
+      }
+    },
+    {
+      "from": "C33",
+      "to": "E14",
+      "row": {
+        "en": "Flame Rounds",
+        "name": "Зажигательные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 286,
+        "mode": "CA",
+        "detail": "Стол с машинкой к югу от бассейна",
+        "key": "C33/286/Flame Rounds"
+      }
+    },
+    {
+      "from": "B29",
+      "to": "E14",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 579,
+        "mode": "H",
+        "detail": "Стол Барри",
+        "key": "B29/579/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F14",
+      "to": "E14",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 433,
+        "mode": "H",
+        "detail": "Шкаф у северо-восточных окон",
+        "key": "F14/433/First Aid Spray"
+      }
+    },
+    {
+      "from": "B12",
+      "to": "D05",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×7",
+        "tag": 567,
+        "mode": "H",
+        "detail": "Каминная полка, 50% вместо западного офиса",
+        "key": "B12/567/Shotgun Shells"
+      }
+    },
+    {
+      "from": "D08",
+      "to": "E03",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×15",
+        "tag": 301,
+        "mode": "CA",
+        "detail": "У западных бочек. На ПК и Dreamcast сверху",
+        "key": "D08/301/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "B29",
+      "to": "B02",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 577,
+        "mode": "H",
+        "detail": "Аптечка у стола Ребекки",
+        "key": "B29/577/First Aid Spray"
+      }
+    },
+    {
+      "from": "B10",
+      "to": "B38",
+      "row": {
+        "en": "Hand Gun Bullets",
+        "name": "Пистолетные патроны",
+        "kind": "ammo",
+        "qty": "1×30",
+        "tag": 76,
+        "mode": "H",
+        "detail": "Стойка приёмной",
+        "key": "B10/76/Hand Gun Bullets"
+      }
+    },
+    {
+      "from": "F32",
+      "to": "B38",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 500,
+        "mode": "H",
+        "detail": "Полка за прилавком",
+        "key": "F32/500/First Aid Spray"
+      }
+    },
+    {
+      "from": "B10",
+      "to": "B43",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 562,
+        "mode": "H",
+        "detail": "У двойных дверей главного входа",
+        "key": "B10/562/Green Herb"
+      }
+    },
+    {
+      "from": "C31",
+      "to": "E23",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 276,
+        "mode": "CA",
+        "detail": "Юго-западная ниша",
+        "key": "C31/276/Grenade Rounds"
+      }
+    },
+    {
+      "from": "E09",
+      "to": "E23",
+      "row": {
+        "en": "Grenade Rounds",
+        "name": "Осколочные гранаты",
+        "kind": "ammo",
+        "qty": "1×6",
+        "tag": 317,
+        "mode": "CA",
+        "detail": "Каталка у двери",
+        "key": "E09/317/Grenade Rounds"
+      }
+    },
+    {
+      "from": "F22",
+      "to": "F18",
+      "row": {
+        "en": "Shotgun Shells",
+        "name": "Патроны для дробовика",
+        "kind": "ammo",
+        "qty": "1×14",
+        "tag": 464,
+        "mode": "H",
+        "detail": "У тела возле выхода во двор",
+        "key": "F22/464/Shotgun Shells"
+      }
+    },
+    {
+      "from": "F34",
+      "to": "F18",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 504,
+        "mode": "H",
+        "detail": "На земле",
+        "key": "F34/504/Green Herb"
+      }
+    },
+    {
+      "from": "F47",
+      "to": "F46",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "2",
+        "tag": 552,
+        "mode": "H",
+        "detail": "У фонтана",
+        "key": "F47/552/Green Herb"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "I09",
+      "row": {
+        "en": "First Aid Spray",
+        "name": "Лечебный спрей",
+        "kind": "herb",
+        "qty": "1",
+        "tag": 754,
+        "mode": "H",
+        "detail": "Скамья у ящика на западе",
+        "key": "J29/754/First Aid Spray"
+      }
+    },
+    {
+      "from": "J21",
+      "to": "J07",
+      "row": {
+        "en": "Gun Powder A",
+        "name": "Порох A",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 720,
+        "mode": "H",
+        "detail": "Шкаф напротив панели, 50% вместо комнаты отдыха",
+        "key": "J21/720/Gun Powder A"
+      }
+    },
+    {
+      "from": "J21",
+      "to": "J07",
+      "row": {
+        "en": "Gun Powder B",
+        "name": "Порох B",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 721,
+        "mode": "H",
+        "detail": "Край стола, 50% вместо комнаты отдыха",
+        "key": "J21/721/Gun Powder B"
+      }
+    },
+    {
+      "from": "J04",
+      "to": "J07",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 682,
+        "mode": "H",
+        "detail": "Напротив входных ворот",
+        "key": "J04/682/Green Herb"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "J24",
+      "row": {
+        "en": "Gun Powder A",
+        "name": "Порох A",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 756,
+        "mode": "H",
+        "detail": "Стол, 50% вместо водоконтроля",
+        "key": "J29/756/Gun Powder A"
+      }
+    },
+    {
+      "from": "J29",
+      "to": "J24",
+      "row": {
+        "en": "Gun Powder B",
+        "name": "Порох B",
+        "kind": "ammo",
+        "qty": "3",
+        "tag": 756,
+        "mode": "H",
+        "detail": "Стол, 50% вместо водоконтроля",
+        "key": "J29/756/Gun Powder B"
+      }
+    },
+    {
+      "from": "J26",
+      "to": "J24",
+      "row": {
+        "en": "Green Herb",
+        "name": "Зелёная трава",
+        "kind": "herb",
+        "qty": "3",
+        "tag": 741,
+        "mode": "H",
+        "detail": "Юго-восток зала",
+        "key": "J26/741/Green Herb"
+      }
+    }
+  ]
+]

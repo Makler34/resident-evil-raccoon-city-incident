@@ -1,0 +1,224 @@
+{
+  "version": "1.24",
+  "full": true,
+  "count": 12288,
+  "cases": {
+    "route50 line avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "route50 line once": {
+      "n": 512,
+      "finish": 512,
+      "quota": 416,
+      "short": 96,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "route50 line fight": {
+      "n": 512,
+      "finish": 120,
+      "quota": 96,
+      "short": 24,
+      "ammo": 144,
+      "slots": 248,
+      "health": 0
+    },
+    "route50 keep avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "route50 keep once": {
+      "n": 512,
+      "finish": 440,
+      "quota": 348,
+      "short": 92,
+      "ammo": 72,
+      "slots": 0,
+      "health": 0
+    },
+    "route50 keep fight": {
+      "n": 512,
+      "finish": 72,
+      "quota": 48,
+      "short": 24,
+      "ammo": 272,
+      "slots": 168,
+      "health": 0
+    },
+    "route30 line avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "route30 line once": {
+      "n": 512,
+      "finish": 464,
+      "quota": 464,
+      "short": 0,
+      "ammo": 0,
+      "slots": 48,
+      "health": 0
+    },
+    "route30 line fight": {
+      "n": 512,
+      "finish": 144,
+      "quota": 144,
+      "short": 0,
+      "ammo": 0,
+      "slots": 368,
+      "health": 0
+    },
+    "route30 keep avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "route30 keep once": {
+      "n": 512,
+      "finish": 448,
+      "quota": 448,
+      "short": 0,
+      "ammo": 0,
+      "slots": 64,
+      "health": 0
+    },
+    "route30 keep fight": {
+      "n": 512,
+      "finish": 136,
+      "quota": 136,
+      "short": 0,
+      "ammo": 88,
+      "slots": 288,
+      "health": 0
+    },
+    "swept50 line avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "swept50 line once": {
+      "n": 512,
+      "finish": 224,
+      "quota": 224,
+      "short": 0,
+      "ammo": 192,
+      "slots": 96,
+      "health": 0
+    },
+    "swept50 line fight": {
+      "n": 512,
+      "finish": 0,
+      "quota": 0,
+      "short": 0,
+      "ammo": 472,
+      "slots": 40,
+      "health": 0
+    },
+    "swept50 keep avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 48,
+      "short": 464,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "swept50 keep once": {
+      "n": 512,
+      "finish": 64,
+      "quota": 8,
+      "short": 56,
+      "ammo": 224,
+      "slots": 224,
+      "health": 0
+    },
+    "swept50 keep fight": {
+      "n": 512,
+      "finish": 0,
+      "quota": 0,
+      "short": 0,
+      "ammo": 500,
+      "slots": 12,
+      "health": 0
+    },
+    "swept30 line avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "swept30 line once": {
+      "n": 512,
+      "finish": 416,
+      "quota": 416,
+      "short": 0,
+      "ammo": 0,
+      "slots": 96,
+      "health": 0
+    },
+    "swept30 line fight": {
+      "n": 512,
+      "finish": 32,
+      "quota": 32,
+      "short": 0,
+      "ammo": 208,
+      "slots": 272,
+      "health": 0
+    },
+    "swept30 keep avoid": {
+      "n": 512,
+      "finish": 512,
+      "quota": 512,
+      "short": 0,
+      "ammo": 0,
+      "slots": 0,
+      "health": 0
+    },
+    "swept30 keep once": {
+      "n": 512,
+      "finish": 296,
+      "quota": 296,
+      "short": 0,
+      "ammo": 120,
+      "slots": 96,
+      "health": 0
+    },
+    "swept30 keep fight": {
+      "n": 512,
+      "finish": 32,
+      "quota": 32,
+      "short": 0,
+      "ammo": 312,
+      "slots": 168,
+      "health": 0
+    }
+  },
+  "differences": []
+}

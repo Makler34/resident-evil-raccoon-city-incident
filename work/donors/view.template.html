@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:">
+<title>Raccoon City · Доноры сцен</title>
+<style>
+:root{color-scheme:dark;--bg:#101819;--panel:#172223;--line:#354443;--txt:#edf3ee;--sub:#adc0bb;--mint:#8fe3bf;--gold:#ffcf88;--red:#ffa896}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.53 "Segoe UI",sans-serif}main{max-width:1450px;margin:auto;padding:24px 4vw}button,input,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:7px;min-height:38px;max-width:100%}button,select{cursor:pointer}button,input,select{padding:7px 12px}button:hover,select:hover{border-color:var(--mint)}a{color:var(--mint);text-underline-offset:4px}a:hover{color:white}:focus-visible{outline:2px solid #fff;outline-offset:1px}
+header,.flex,.bar,nav,footer{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header,footer,.between{justify-content:space-between}header{margin-bottom:20px}nav{gap:20px;font-size:14px}small,.sub,footer{color:var(--sub);font-size:13px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3vw,42px);line-height:1.2;letter-spacing:-.03em}h2{font-size:clamp(24px,2.1vw,32px);line-height:1.23}h3{font-size:16px;margin:0 0 6px}b{font-weight:600}.cap{font:600 12px/1.6 Consolas,monospace;text-transform:uppercase;letter-spacing:.105em;color:var(--mint);margin-bottom:6px}.separate{border-top:1px solid var(--line);padding-top:17px;margin-top:18px}
+.bar{margin-bottom:14px;gap:8px}.bar input{flex:1 1 235px}.bar select{flex:0 1 auto}.bar button{color:var(--mint)}.grid{display:grid;grid-template-columns: minmax(270px,30%) minmax(0,1fr);gap:18px}aside,article{background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0}aside{align-self:start;overflow:hidden}#list{max-height:calc(100vh - 295px);min-height:260px;overflow:auto;scrollbar-color:#506965 transparent}.row{display:grid;grid-template-columns:36px 1fr 40px;gap:7px;align-items:center;text-align:left;width:100%;border:0;border-bottom:1px solid #2a393a;border-radius:0;padding:13px;font-size:14px}.row[aria-current=true],.row:hover{background:#223938}.row[aria-current=true]{box-shadow:inset 4px 0 var(--mint)}.row span{min-width:0;overflow-wrap:anywhere}.row small{display:block;font:12px/1.5 Consolas,monospace}.row i{font:600 13px Consolas,monospace;text-align:right}.r2{color:var(--mint)}.r3{color:var(--gold)}.count{padding:11px 16px;border-bottom:1px solid var(--line)}.count b{font:600 14px Consolas,monospace}
+article{padding:clamp(16px,2vw,28px);overflow-wrap:anywhere;min-height:300px}article p+p{margin-top:8px}.tag{border:1px solid currentColor;font:600 15px/1.4 Consolas,monospace;padding:6px 12px;border-radius:6px}.reason{font-size:18px;line-height:1.4;margin-top:15px}.data{font-size:13px;color:var(--sub);margin-top:7px}.warn{color:var(--red)}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.cols small{display:block;margin-top:10px}.measures{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}.measures td,.measures th{border-bottom:1px solid var(--line);padding:7px 5px;text-align:right;font-variant-numeric:tabular-nums}.measures th{color:var(--sub);font-weight:500}.measures :first-child{text-align:left}.note{border-left:3px solid var(--gold);padding-left:14px;margin-top:16px}.links{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.links button{font-size:13px;min-height:30px;padding:4px 9px}.empty{padding:20px;color:var(--sub)}.mobile{display:none}footer{margin-top:18px}details{margin-top:15px;font-size:14px;color:var(--sub)}summary{cursor:pointer;color:var(--mint)}details p{margin-top:8px}article h3 span{font-weight:400}#top{scroll-margin:10px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}#list{min-height:0;max-height:225px}.mobile{display:inline}.bar select{flex:1 1 135px}.bar input{flex-basis:100%}.cols{grid-template-columns:1fr}main{padding:15px}.measures td,.measures th{padding:5px 3px}nav{gap:12px}.row{padding-block:9px}article{padding:16px}.reason{font-size:17px}}
+</style></head>
+<body><main id="top"><header><div><div class="cap">Raccoon City / Атлас 1.24 · Сверка 1.25</div><h1>Доноры сцен</h1></div>
+<nav><a href="RULES.md">Правила</a><a href="REPORT.md">Сравнение</a><a href="registry.tsv" download>Реестр TSV</a><a href="bridges.tsv" download>Стыки TSV</a></nav></header>
+<div class="bar">
+<input type="search" id="q" placeholder="Поиск по названию, B34, 10C, R118…" aria-label="Поиск">
+<select aria-label="Набор" id="scope"><option value="">Все локации</option><option value="shared">Общие комнаты</option><option value="cross">На стыке игр</option><option value="risk">Гипотезы и конфликты</option><option value="missing">Нет части данных RDT</option><option value="many">Несколько ресурсов</option></select>
+<select id="game" aria-label="Донор"><option value="">Оба донора</option><option>RE2</option><option>RE3</option></select>
+<select id="area" aria-label="Район"><option value="">Все районы</option></select>
+<select id="floor" aria-label="Этаж"><option value="">Все этажи</option></select>
+<button id="reset">Сбросить</button></div>
+<div class="grid"><aside><div class="flex between count"><b id="num" aria-live="polite"></b><small id="totals"></small></div><div id="list"></div></aside><article id="card" tabindex="-1"></article></div>
+<footer><span>27.12.2026 · Кандидаты по данным PS1 USA · Проверка стыков в игре открыта</span><a class="mobile" href="#top">К фильтрам</a><a href="shared.tsv">Замеры общих сцен</a></footer>
+</main><script type="application/json" id="payload">@@DATA@@</script>
+<script>
+const data=JSON.parse(document.getElementById('payload').textContent), $=id=>document.getElementById(id);
+const rooms=data.rows, ids=Object.fromEntries(rooms.map(r=>[r.atlas_id,r])), title=r=>r.name+({B18:' · 1F',B34:' · 2F, зал со статуями'}[r.atlas_id]||'');
+const codes={verified:'подтверждена',partial:'частичная',candidate:'гипотеза',conflict:'конфликт',unknown:'нет данных'};
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const filters=['q','scope','game','area','floor'];
+for(let [k,d] of new Map(rooms.map(r=>[r.area,r.district])))$('area').add(new Option(k+' · '+d,k));
+for(let f of Array.from(new Set(rooms.flatMap(r=>r.floors.split(',')))).sort())$('floor').add(new Option(f.toUpperCase(),f));
+let current=ids[location.hash.slice(1)]?location.hash.slice(1):'B34';
+function match(r){
+ let t=$('q').value.trim().toLowerCase(),s=$('scope').value;
+ let scope=!s||s===r.scope||s==='cross'&&r.other_donor_neighbors||s==='risk'&&['candidate','conflict'].includes(r.mapping)||s==='missing'&&r.no_rdt||s==='many'&&r.physical.includes(',');
+ return scope&&(!$('area').value||$('area').value===r.area)&&(!$('floor').value||r.floors.split(',').includes($('floor').value))&&(!$('game').value||$('game').value===r.donor)&&[r.atlas_id,title(r),r.re2_candidates,r.re3_candidates,r.district].join(' ').toLowerCase().includes(t)
+}
+const color=g=>g==='RE2'?'r2':'r3';
+function drawList(){
+ const found=rooms.filter(match),n=found.filter(r=>r.donor==='RE2').length;
+ if(!found.some(r=>r.atlas_id===current))current=found[0]?.atlas_id||'';
+ $('num').textContent=found.length+' из '+rooms.length;
+ $('totals').textContent='RE2 · '+n+'   /   RE3 · '+(found.length-n);
+ $('list').innerHTML=found.map(r=>'<button class="row" data-id="'+r.atlas_id+'" aria-current="'+(r.atlas_id===current)+'"><b>'+r.atlas_id+'</b><span>'+esc(title(r))+'<small>'+esc(r.physical)+(r.scope==='shared'?' · обе игры':'')+'</small></span><i class="'+color(r.donor)+'">'+r.donor+'</i></button>').join('')||'<p class="empty">Сбросьте фильтры для нового поиска.</p>';
+ drawCard();
+}
+function comparison(x){
+ let line=(n,a,b,c)=>'<tr><td>'+n+'</td><td>'+a+'</td><td>'+b+'</td><td>'+c+'</td></tr>';
+ return '<table class="measures"><thead><tr><th>Метрика</th><th>'+x.re2+'</th><th>'+x.re3+'</th><th>Общие</th></tr></thead><tbody>'+
+ line('Границы XZ',x.sca2,x.sca3,x.common_xz)+line('Камеры',x.cameras2,x.cameras3,x.same_index_view)+line('Зоны смены',x.zones2,x.zones3,x.common_zones)+line('Модели',x.models_leon+' / '+x.models_claire,x.models3,'—')+'</tbody></table>';
+}
+function drawCard(){
+ let r=ids[current],c=data.choices[current];
+ if(!r){$('card').innerHTML='<p class="empty">Нет подходящих локаций.</p>';return}
+ let s='<div class="cap">'+current+' / '+esc(r.district)+' / '+r.floors.toUpperCase()+'</div><div class="flex between"><h2>'+esc(title(r))+'</h2><span class="tag '+color(r.donor)+'">'+r.donor+' · '+r.physical+'</span></div>';
+ s+='<p class="reason">'+esc(r.reason)+'</p><p class="data">'+(c?'Уверенность в выборе — '+c.confidence:'Один источник')+' · Привязка — <span class="'+(['conflict','candidate'].includes(r.mapping)?'warn':'')+'">'+codes[r.mapping]+'</span> · HD-профиль '+r.hd_profile+(r.hd_enabled_by_default==='true'?' включён по умолчанию':' выключен по умолчанию')+'</p>';
+ if(r.no_rdt)s+='<p class="warn">В таблице измеренных RDT отсутствует '+esc(r.no_rdt)+'.</p>';
+ if(c){
+   s+='<div class="cols separate">'+['re2','re3'].map(g=>'<div><h3 class="'+color(g.toUpperCase())+'">'+g.toUpperCase()+' · '+r[g+'_candidates']+'</h3><p>'+esc(c[g])+'</p><small>'+esc(c['route'+g[2]])+'</small></div>').join('')+'</div>';
+   s+=data.measures[current].map(comparison).join('')+'<details><summary>Как сравнивались записи</summary><p>Для камер сверены индекс, позиция, цель и проекция. Для зон — направление смены и вершины без кода этажа. XZ отражает общие границы в плане. Модели — число команд для двух дисков RE2 и записей RE3. Прочерк означает отсутствие сравнимых данных.</p></details>';
+   s+='<div class="separate"><h3>Решение для города</h3><p>'+esc(c.city)+'</p><div class="note"><h3>Проверить</h3>'+esc(c.test)+'</div></div>';
+ }
+ if(r.city_124)s+='<div class="separate"><h3>План атласа 1.24</h3><p>'+esc(r.city_124)+'</p></div>';
+ for(const [text,field] of [['Соседи по атласу','neighbors'],['Общий ресурс с другими местами','related_ids']]){
+  if(!r[field])continue;
+  s+='<div class="separate"><h3>'+text+'</h3><div class="links">'+r[field].split(',').map(k=>'<button data-jump="'+k+'" class="'+color(ids[k].donor)+'">'+k+' · '+esc(title(ids[k]))+' · '+ids[k].donor+'</button>').join('')+'</div></div>';
+ }
+ if(r.other_donor_neighbors)s+='<p class="data">Другой донор по соседству — '+r.other_donor_neighbors.split(',').join(', ')+'. Стыки ещё не проверены.</p>';
+ $('card').innerHTML=s;
+}
+function reset(){for(let i of filters)$(i).value=''}
+function go(id,scroll=false){
+ current=id;
+ if(!match(ids[id]))reset();
+ drawList();
+ const row=$('list').querySelector('[aria-current=true]');
+ if(row)row.scrollIntoView({block:'nearest'});
+ if(scroll&&innerWidth<=850)$('card').scrollIntoView({block:'start'});
+}
+for(let id of filters)$(id).addEventListener('input',()=>{drawList();$('list').scrollTop=0});
+$('reset').onclick=()=>{reset();go('B34')};
+document.addEventListener('click',ev=>{
+ let target=ev.target.closest('button[data-id],button[data-jump]');
+ if(!target)return;
+ let k=target.dataset.id||target.dataset.jump;
+ if(location.hash!=='#'+k)location.hash=k;
+ go(k,true)
+});
+window.addEventListener('hashchange',()=>{let k=location.hash.slice(1);if(ids[k])go(k,true)});
+go(current);
+</script></body></html>

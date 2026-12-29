@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "architecture-example",
+  "distribution": "pc-sourcenext",
+  "profiles": "profiles.json",
+  "room": "B34",
+  "hd": {
+    "enabled": true,
+    "selection": "selected-game-profile",
+    "fallback": "base-for-view",
+    "keepEnabledOnFallback": true,
+    "profileSource": "donor"
+  },
+  "views": [
+    {
+      "id": "B34/gallery/07",
+      "state": "default",
+      "source": {
+        "game": "RE2",
+        "edition": "PS1-US",
+        "room": "10C",
+        "cut": 7
+      },
+      "logicalCanvas": [
+        320,
+        240
+      ],
+      "fallback": "base",
+      "authoringPrefix": "ROOM_10C_07",
+      "candidates": [
+        {
+          "profile": "RE2/TeamX/20220716",
+          "status": "unverified",
+          "bindings": []
+        },
+        {
+          "profile": "RE2/SHDP/2.0-hotfix",
+          "status": "unverified",
+          "bindings": []
+        }
+      ]
+    },
+    {
+      "id": "B34/gallery/08",
+      "state": "default",
+      "source": {
+        "game": "RE2",
+        "edition": "PS1-US",
+        "room": "10C",
+        "cut": 8
+      },
+      "logicalCanvas": [
+        320,
+        240
+      ],
+      "fallback": "base",
+      "authoringPrefix": "ROOM_10C_08",
+      "candidates": [
+        {
+          "profile": "RE2/TeamX/20220716",
+          "status": "unverified",
+          "bindings": []
+        },
+        {
+          "profile": "RE2/SHDP/2.0-hotfix",
+          "status": "unverified",
+          "bindings": []
+        }
+      ]
+    },
+    {
+      "id": "B34/aisle",
+      "state": "default",
+      "origin": "project",
+      "derivedFrom": [
+        "B34/gallery/07",
+        "B34/gallery/08"
+      ],
+      "fallback": "base",
+      "candidates": []
+    }
+  ]
+}

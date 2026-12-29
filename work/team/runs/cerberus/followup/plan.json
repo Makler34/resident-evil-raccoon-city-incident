@@ -1,0 +1,418 @@
+{
+  "id": "AN-CERBERUS",
+  "plan_version": 2,
+  "class": "ORIGINAL",
+  "baseline": "47d96acd0d06409de0b02af8469d07d830455914d1b8b6e1ebdb6a6b07c6027e",
+  "launcher": "c734aaea0b38f99e5bbfe2453d132a8a23c31d74decbfe75d4bec1f197c8e3a5",
+  "manifest": "208f4086c1873fe123c1593d00f9ce20c95b3ef56450625b53bcb55de4597a29",
+  "request": "f672c6596c4be95529e098a9fe7c58cfa6c1df90432c1002fd0c28ed07a77454",
+  "previous": "dc84a8fa452008f65a9bb8f1493d1192c19bae62eccd7e367612e262b9210fce",
+  "criteria": [
+    {
+      "id": "D47-01",
+      "name": "«Блуждание по участкам»",
+      "method": "demo",
+      "scenario": "Проверить ранний и поздний выбор маршрута на свободном пути и у стены. Использовать области донора там, где известны.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-02",
+      "name": "«Обход препятствий»",
+      "method": "demo",
+      "scenario": "Повороты и выход к цели через доступные проходы, без пересечения стен.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-03",
+      "name": "«Обнаружение героя»",
+      "method": "demo",
+      "scenario": "Проверить расстояние, скорость, шум, условия маршрута, этаж и сигнал рядом и вдали.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-04",
+      "name": "«Прямой переход к бегу RE2»",
+      "method": "demo",
+      "scenario": "Нужен отдельный вход прогулки RE2 с бегом вместо подхода в условиях 20F. Проверить обычную прогулку отдельно.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-05",
+      "name": "«Сближение»",
+      "method": "demo",
+      "scenario": "Сдвиги точки, направление, медленный шаг, разгон и переход к атаке при выстреле и громких шагах.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-06",
+      "name": "«Тупик»",
+      "method": "demo",
+      "scenario": "Не двигаться сквозь стену. Проверить выход из контакта по правилам каждой версии.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-07",
+      "name": "«Отступление»",
+      "method": "demo",
+      "scenario": "Проверить временный побег с выбором участка при малом здоровье героя и заходе сзади.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-08",
+      "name": "«Высота и лестницы»",
+      "method": "demo",
+      "scenario": "Сравнить преследование и возможность атаки при разнице высот. Лестницы 104 и зал, края и ровный контроль.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-09",
+      "name": "«Движение на уклоне»",
+      "method": "visual",
+      "scenario": "Проверить опору, наклон, изменение скорости и возвращение к обычной позе в RE3.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-10",
+      "name": "«Взгляд и шея»",
+      "method": "visual",
+      "scenario": "Сравнить блокировку и поворот вслед за целью при шаге, беге, прыжке и ранении.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-11",
+      "name": "«Случайные решения»",
+      "method": "demo",
+      "scenario": "Проверить набор допустимых исходов, паузы и повтор со старта с тем же состоянием. Не закреплять случайные сроки.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-12",
+      "name": "«Момент броска»",
+      "method": "visual",
+      "scenario": "Сверить выбор, взлёт и момент контакта по движениям обеих игр, в том числе у ворот и в смешанной группе.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-13",
+      "name": "«Укус у преграды»",
+      "method": "demo",
+      "scenario": "Сравнить выбор атаки, контакт и промах у стены. Исключить урон сквозь непроходимую преграду.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-14",
+      "name": "«Столкновение с героем»",
+      "method": "visual",
+      "scenario": "Проверить подход, упор и раздвижение тел на земле и в воздухе, узкий проход.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-15",
+      "name": "«Разновидности уклонения»",
+      "method": "visual",
+      "scenario": "Проверить выбор направления по стороне нападения, оружию и состоянию Джилл, раннее нажатие, позднее и ограниченное пространство.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-16",
+      "name": "«Умения в RE2»",
+      "method": "demo",
+      "scenario": "Сохранить способности героя по RC-04. Сравнить отказ в уклонении для персонажей RE2 в изолированном тесте при наличии подлинных данных.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-17",
+      "name": "«Реакция разных героев»",
+      "method": "visual",
+      "scenario": "Проверить передний и задний укус и парное падение на подлинных дорожках. Различать доступность героев и источник пса.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-18",
+      "name": "«Толчок и время восстановления»",
+      "method": "visual",
+      "scenario": "Сверить направление, момент защиты, восстановление и повторное управление.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-19",
+      "name": "«Особый урон RE2»",
+      "method": "demo",
+      "scenario": "Проверить отдельно условие специального таймера и обычный режим. Не включать особый режим в обычном прохождении.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-20",
+      "name": "«Второй персонаж»",
+      "method": "demo",
+      "scenario": "Проверить выбор второй доступной цели и отключение при её отсутствии. Вне сюжета только реальное соответствие материалам.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-21",
+      "name": "«Приоритет цели»",
+      "method": "demo",
+      "scenario": "Сравнить правила RE2 и RE3 по дистанции, состоянию, приоритету и потере цели. Не придумывать урон спутнику.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-22",
+      "name": "«Взаимодействие стаи»",
+      "method": "demo",
+      "scenario": "Проверить две собаки и смешанную группу, поворот, тревогу, различия состояний, взаимное положение, удаление одной.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-23",
+      "name": "«Игнорирование выстрела»",
+      "method": "demo",
+      "scenario": "Особые условия RE3 при еде и прогулке, обычный пёс контроль, реакция на приближение.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-24",
+      "name": "«После гибели героя»",
+      "method": "visual",
+      "scenario": "Проверить других собак в двух исходах, подход к телу и остановку, однократное списание.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-25",
+      "name": "«Здоровье при первой встрече»",
+      "method": "demo",
+      "scenario": "Сравнить диапазон RE3 для R109 и диапазоны четырёх вариантов меню. Повторяемость и старые сохранения.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-26",
+      "name": "«Уцелевшие после возвращения»",
+      "method": "demo",
+      "scenario": "Проверить две двери и загрузку с сохранением ранений и смерти по RC-09/10. Сопоставить оригинал отдельно.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-27",
+      "name": "«Оружие»",
+      "method": "demo",
+      "scenario": "Проверить классы оружия, дальности и значение попадания, доступные Джилл и дополнительные как изолированные опыты, без выдачи инвентаря в сюжет.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-28",
+      "name": "«Сильный удар»",
+      "method": "visual",
+      "scenario": "Проверить отбрасывание и подброс с земли и с воздуха нужными видами попадания, условия быстрого подъёма.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-29",
+      "name": "«Серия выстрелов»",
+      "method": "demo",
+      "scenario": "Сравнить вторую пулю на земле, в воздухе, лёжа и при вставании, контроль A01 на фазе 21/9 и промах.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-30",
+      "name": "«Поджигание оружием»",
+      "method": "visual",
+      "scenario": "Отличить реакцию на огненное попадание, обычный урон и изначально горящего пса.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-31",
+      "name": "«Кислота»",
+      "method": "visual",
+      "scenario": "Воспроизвести доступные исходы реакции и гибели на проверенной основе. Не менять сюжетное оружие.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-32",
+      "name": "«Электричество»",
+      "method": "visual",
+      "scenario": "Проверить применимость для RE2 и отсутствие назначения там, где данных нет.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-33",
+      "name": "«Заморозка»",
+      "method": "visual",
+      "scenario": "Проверить холод в RE3 и исход гибели. Без вымышленных движений.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-34",
+      "name": "«Повреждение головы»",
+      "method": "visual",
+      "scenario": "Проверить сильное смертельное попадание, дистанцию и ветви в прыжке, отсутствие урона Джилл от эффекта.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-35",
+      "name": "«Задняя часть туловища»",
+      "method": "visual",
+      "scenario": "Проверить специальную гибель RE3 и контроль без неё. Идентифицировать доказанные части.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-36",
+      "name": "«Кровь»",
+      "method": "visual",
+      "scenario": "Сравнить места, время и характер эффектов при ходьбе, атаке, еде, серии и смерти.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-37",
+      "name": "«За оградой переулка»",
+      "method": "visual",
+      "scenario": "Проверить до и после сигнала R109. Нужен активный пёс до сигнала, безопасный вход и отдельная атака, однократность.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-38",
+      "name": "«Вольер»",
+      "method": "visual",
+      "scenario": "Проверить лай, вставание, перемещения, выбор броска, условия комнаты, выход и повтор.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-39",
+      "name": "«Отскок от преграды»",
+      "method": "visual",
+      "scenario": "Проверить настоящую преграду и открытое место рядом с героем, возврат к движению.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-40",
+      "name": "«Появление по сигналу»",
+      "method": "visual",
+      "scenario": "Проверить ожидание, запуск, прыжок с огнём и без укуса, контроль с отсутствующим сигналом.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-41",
+      "name": "«Отрыв от еды»",
+      "method": "visual",
+      "scenario": "Сравнить дистанцию, шум и отдельный сценарный сигнал при удалённом герое.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-42",
+      "name": "«Возврат в переулок»",
+      "method": "demo",
+      "scenario": "Проверить оба входа R109, момент перехода к подходу и укус, не подгонять случайный выбор. Сравнить с trial4.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-43",
+      "name": "«Смертельная сцена»",
+      "method": "visual",
+      "scenario": "Сравнить относительное положение и высоту, сигнал остальным, вой, еду и завершение, включая неподходящий угол.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-44",
+      "name": "«Сторона звука»",
+      "method": "demo",
+      "scenario": "Сравнить левый и правый каналы при движении и смене камеры, контроль в центре.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-45",
+      "name": "«Расстояние звука»",
+      "method": "demo",
+      "scenario": "Сравнить громкость одинакового события вблизи и на удалении, отдельно фон и паузу.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-46",
+      "name": "«Записи в разных комнатах»",
+      "method": "demo",
+      "scenario": "Проверить различия банков R115,121,124 и основного. Не заменять текущую комнату данными другой.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "D47-47",
+      "name": "«Звуки стаи»",
+      "method": "demo",
+      "scenario": "Проверить одновременно идущие звуки, приоритеты, отсутствие зависаний после удаления и при паузе.",
+      "source": "request.md, ../research/{README.md,observations.md,reentry.md}, ../animator/clips.tsv, ../curator/{sounds,rooms,cues}.tsv, SPECIFICATION RC-01,03,04,07–10,26–31"
+    },
+    {
+      "id": "CER-01",
+      "name": "«Выбор и управление»",
+      "method": "demo",
+      "scenario": "F2 на доступных аренах в историях AB и BA. По отдельности выбрать, поставить, запустить каждого из 4, поставить ещё одного, удалить выбранного, выйти, вернуться. Проверить чистую копию запуска и отсутствие записи в старую игру.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-02",
+      "name": "«Движение и опора»",
+      "method": "visual",
+      "scenario": "Поза, голова, опора, походка, разгон, остановка, поворот, препятствие и перепад, разные ракурсы и обе игры. Сопоставить движения с исходными, отметить недоступные запуски.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-03",
+      "name": "«Выбор цели и стая»",
+      "method": "demo",
+      "scenario": "Реакция на близость, шаг, бег, выстрел и сигнал других собак, смена направления и возврат, условия выбора спутника и применимость. Смешанная группа, удаление одной собаки, другие типы врагов.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-04",
+      "name": "«Бросок и промах»",
+      "method": "visual",
+      "scenario": "Разбег, выбор расстояния и траектории, промах и приземление, уклонение, новый заход. Исключить урон без контакта, проверить непрерывность и контроль высоты.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-05",
+      "name": "«Укус»",
+      "method": "demo",
+      "scenario": "Передний и задний контакт, отскок, одно списание здоровья, реакция и возврат управления, повторный заход и отличия версий. Разделить обычный и смертельный исходы.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-06",
+      "name": "«Гибель героя»",
+      "method": "visual",
+      "scenario": "Проверить смертельное столкновение в лоб и неподходящий угол, падение и контакт пары, продолжение, вой и поведение других собак. Без цепочки урона живому за один бросок.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-07",
+      "name": "«Попадания»",
+      "method": "demo",
+      "scenario": "Попадание, промах, серия на земле, в воздухе, при приземлении, лёжа и при восстановлении. Повторить «мгновенный повтор атаки» (A01) и его контроль либо доказать более раннюю смену состояния и воспроизвести на той же фазе.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-08",
+      "name": "«Падение и гибель пса»",
+      "method": "visual",
+      "scenario": "Лёгкое и сильное попадание, опрокидывание, приземление, подъём, прерванный подъём, смерть, отсутствие атак из мёртвого состояния. Учесть применимость особых попаданий.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-09",
+      "name": "«Условия сцены»",
+      "method": "demo",
+      "scenario": "Сон, пробуждение, кормление, угроза, вольер, прыжки, вход по сигналу, эффекты оружия и различия RE2/RE3. Отделить судя по данным недоступные для текущей арены условия от непроверенных.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-10",
+      "name": "«Звук»",
+      "method": "demo",
+      "scenario": "События, исходные банки, своевременность, наложение нескольких собак, удар, промах, смерть, исчезновение, пауза, громкость и отсутствие лишнего повтора.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    },
+    {
+      "id": "CER-11",
+      "name": "«Сохранность игры»",
+      "method": "demo",
+      "scenario": "Проверить применимые RC-26–31, затронутые общие механизмы, неизменность чужих файлов и нетронутый контроль с другим противником. Отдельно записать известные или непроверенные вопросы. Не принимать без полной проверки.",
+      "source": "request.md, moves.md, RE2 EM20.C, RE3 em20.c, оригинальные диски, RC-01,03,04,08–10,26–31, ANIMATION.md"
+    }
+  ]
+}

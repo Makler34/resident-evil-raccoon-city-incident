@@ -1,0 +1,7 @@
+order	index	path	room	cut	hp	ribbons	sha256
+AB	1	street-back-ba/prior_test_saves/AB/01.sav	100	1	200	2	51b83c3fc24559c051da929fad77d12b9ac737a21ba93111ff05887ca64b0343
+AB	2	street-back-ba/prior_test_saves/AB/02.sav	10C	0	96	1	f9b4a8e82f63bc60e565f7be10560836ed461efa807d6863d8a56e6f80627dd1
+AB	3	street-back-ba/prior_test_saves/AB/03.sav	200	6	96	0	1bd687a4dd8b3838c3488d623aae827f1410dd6bb6c3fc93367d0e12d8989bdd
+BA	1	hall-ab/prior_test_saves/BA/01.sav	100	1	200	2	065117477afb71b1e79a2abcbc0c12c1ff8d4abc9f06636998c8bd174e6d9b06
+BA	2	hall-ab/prior_test_saves/BA/02.sav	10C	0	96	1	b95a28498870c8aab2f656720c053b66012c3b1a761e3548fe1bb45f2d3dfb38
+BA	3	hall-ab/prior_test_saves/BA/03.sav	200	6	96	0	281d15e63ee6b330ded9dd7e93924eb0a71050d65e9feac6c0c45bf47619d40e

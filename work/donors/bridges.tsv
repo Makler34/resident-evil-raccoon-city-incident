@@ -1,0 +1,13 @@
+link_id	a	a_game	a_scenes	b	b_game	b_scenes	origin	gate	atlas_a_to_b	atlas_b_to_a	design	seam_test
+A04A07	A04	RE2	11B	A07	RE3	R110,R125	base	>	partial	verified	A входит от автобуса. До аварии Джилл может выйти со двора на бульвар.	pending
+A07B10	A07	RE3	R110,R125	B10	RE2	200	base	-	partial	partial	Общий парадный вход. Со стороны Аптауна сюда попадает Джилл.	pending
+B02B18	B02	RE2	208	B18	RE3	R114	base		partial	partial		pending
+B06B17	B06	RE3	R113	B17	RE2	202	base	office	partial	partial	В RE2 открыть из склада улик. В RE3 Джилл входит из западного офиса.	pending
+B18B19	B18	RE3	R114	B19	RE2	205	base		partial	partial		pending
+B18B34	B18	RE3	R114	B34	RE2	10C	base		partial	partial		pending
+A04F05	A04	RE2	11B	F05	RE3	R10A,R124	new	alley,j1,r1	design	design	Новая пешеходная калитка.	pending
+A11F11	A11	RE2	105	F11	RE3	R200	new	yard,j2,r2	design	design	Решётка в служебном проезде.	pending
+B46F29	B46	RE2	216	F29	RE3	R201	new	ramp,r3,j3	design	design	Ворота на рампе.	pending
+C29F46	C29	RE2	407	F46	RE3	R201	new	grate,r5,j3	design	design	Решётка коллектора.	pending
+C33J09	C33	RE2	408	J09	RE3	R400,R417	new	service,r5	design	design	Служебный люк под дорогой. В октябре разрешён только возвратный обход из проезда у парка.	pending
+D03J22	D03	RE2	502	J22	RE3	R504	new	duct,r6,f3	design	design	Осушаемая галерея между фабричным тоннелем и фильтрами завода.	pending

@@ -1,0 +1,36 @@
+1 -
+1 TAB
+1 -
+1 S
+1 -
+1 ENTER coverA
+1 -
+1 D page2A
+1 -
+1 ESC
+1 -
+1 TAB
+1 -
+1 S
+1 -
+1 D
+1 -
+1 ENTER coverB
+1 -
+1 RIGHT page2B
+1 -
+1 UP backA
+1 -
+1 ESC
+1 -
+1 TAB
+1 -
+1 J archive
+1 -
+1 DOWN revisitB
+1 -
+1 ESC
+1 -
+1 TAB emptySlots
+1 -
+1 ESC

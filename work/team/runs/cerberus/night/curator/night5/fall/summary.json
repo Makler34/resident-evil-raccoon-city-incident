@@ -1,0 +1,19 @@
+{
+  "turns": 67300,
+  "violations": 0,
+  "backAfter": 0,
+  "frontAfter": 0,
+  "moved": 134029,
+  "head": 67082,
+  "frontFall": 66817,
+  "rooms": 27,
+  "tests": 134600,
+  "live": {
+    "owner": 23140,
+    "plain": 22100,
+    "stop": 22880,
+    "ground": 22880
+  },
+  "liveErrors": {},
+  "version": "7e6a14f2540cc31f8318224d183fcb30b78fb3bb93207049d58d996418b1560d"
+}

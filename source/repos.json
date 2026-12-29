@@ -1,0 +1,48 @@
+{
+  "re2": {
+    "owner": "owner",
+    "repo": "research-re2",
+    "url": "https://example.invalid/owner/research-re2.git",
+    "branch": "main",
+    "commit": "e34de09004cdb4fbb52780c3842024ea65380c56",
+    "tree": "eabbd4245c14761ebaf269c2a4500842c908d1da",
+    "tracked_files": 1772,
+    "exports": {
+      "spatial": {
+        "root": "spatial/RE2-DualShock-USA",
+        "listed": 1015,
+        "status": "PARTIAL",
+        "rows": 500
+      }
+    }
+  },
+  "re3": {
+    "owner": "owner",
+    "repo": "research-re3",
+    "url": "https://example.invalid/owner/research-re3.git",
+    "branch": "main",
+    "commit": "3ef69208a7ec4b2e7b09281ac2ac2e108550c9ec",
+    "tree": "f2b9e90af529583b083843e808e0cddf30561e97",
+    "tracked_files": 821,
+    "exports": {
+      "runtime": {
+        "root": "runtime/SLUS-00923",
+        "listed": 161,
+        "status": "PARTIAL",
+        "rows": 155
+      },
+      "spatial": {
+        "root": "spatial/SLUS-00923",
+        "listed": 160,
+        "status": "PARTIAL",
+        "rows": 155
+      },
+      "story": {
+        "root": "story/SLUS-00923",
+        "listed": 161,
+        "status": "PARTIAL",
+        "rows": 155
+      }
+    }
+  }
+}

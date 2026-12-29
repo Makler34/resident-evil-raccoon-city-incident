@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "registry.tsv": "d41e94d6548ef018eea0c71d79d70d4e0e6ac3b020f6defe42bace1da74f41ff",
+    "places.tsv": "fb9ebbfa831fff525c297459ced65278b6f7ae6ba58338737fcb8392f284b756",
+    "rooms.tsv": "d46590f933e409a96711302942aa8b5f4d459e1e46bdf4d5888d31fc70e02ece",
+    "geometry.tsv": "98726b216bef253a7f69dbaac36a2ea64291d6923806d0046f66a7bbbadae4eb",
+    "notes.tsv": "d580faffe12b8965039d4e79df6366d0453a450f155c2fcb7f63d457baa1774c"
+  },
+  "atlas": 228,
+  "room_variants": 669,
+  "locations_with_rows": 138,
+  "locations_with_missing_donor_data": [],
+  "rows": 1020,
+  "by_kind": {
+    "RE2 climb": 100,
+    "RE2 drop": 116,
+    "RE2 ladder": 102,
+    "RE2 lift": 38,
+    "RE2 slope": 24,
+    "RE2 stairs": 105,
+    "RE2 transfer": 12,
+    "RE2 trough": 16,
+    "RE2 vertical": 160,
+    "RE3 climb": 49,
+    "RE3 drop": 57,
+    "RE3 ladder": 24,
+    "RE3 lift": 13,
+    "RE3 mound": 5,
+    "RE3 slope": 32,
+    "RE3 stairs": 95,
+    "RE3 transfer": 22,
+    "RE3 vertical": 50
+  },
+  "by_game": {
+    "RE3": 347,
+    "RE2": 673
+  },
+  "confidence": {
+    "decoded": 551,
+    "candidate": 458,
+    "measured": 11
+  },
+  "without_active_donor": 348
+}

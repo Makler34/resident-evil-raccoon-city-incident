@@ -1,0 +1,22 @@
+case	exit	menu_class_seen	visible_classes	detail
+menu	0	1	0	4 pages
+new-AB	0	0	0	10D hp=200 scene=0 ticks=3
+load-AB	0	0	0	100 hp=200 scene=0 ticks=3
+new-BA	0	0	0	10D hp=200 scene=0 ticks=3
+load-BA	0	0	0	100 hp=200 scene=0 ticks=3
+intro	0	0	0	10D hp=200 scene=1 ticks=3
+pipe	0	0	0	10D hp=200 scene=0 ticks=3
+smoke	0	0	0	window.bmp
+test	0	0	0	"PASS	AC-06 trigger R101 via climb"
+badcmd	1	0	0	Unknown game option
+badcheck	1	0	0	Unknown game option
+branch	1	0	0	Unknown branch
+slot0	1	0	0	Invalid slot
+slottext	1	0	0	Invalid slot
+missing	1	0	0	Save damaged or missing
+corrupt	1	0	0	Save damaged or missing
+badinput	1	0	0	Tape not readable
+folder	1	0	0	Tape not readable
+empty	1	0	0	Missing option value
+missingarg	1	0	0	Missing option value
+default-out	1	0	0	Unknown game option

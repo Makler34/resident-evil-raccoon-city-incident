@@ -1,0 +1,76 @@
+1 - world131
+1 TAB 
+1 - 
+1 S 
+1 - 
+1 ENTER 
+1 - 
+1 ENTER 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 ENTER 
+1 - 
+1 ENTER 
+1 - 
+1 ENTER cover131
+1 - 
+1 D page131
+1 - 
+1 ESC 
+1 - world132
+1 TAB 
+1 - 
+1 S 
+1 - 
+1 ENTER 
+1 - 
+1 ENTER 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 - 
+1 ENTER 
+1 - 
+1 ENTER cover132
+1 - 
+1 D page132
+1 - 
+1 UP 
+1 - 
+1 ESC 
+1 - world_again
+1 TAB 
+1 - 
+1 J list
+1 - 
+1 D 
+1 - 
+1 ENTER reopen
+1 - 
+1 RIGHT page-again
+1 - 
+1 ESC 
+1 - 
+1 ESC 
+1 - 
+1 ESC 

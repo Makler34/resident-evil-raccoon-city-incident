@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Подъёмы и спуски · Raccoon City</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1450px;padding:24px;color:#dcdfdb;background:#141818;font:15px/1.48 "Segoe UI",sans-serif}header,form,.row,footer,nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between}a,summary,b,h3{color:#efc288}a:hover{color:white}h1{font-size:clamp(23px,3.8vw,42px);line-height:1.1;margin:.3em 0}h3{margin:0}p{max-width:1000px}small,.faint,footer{color:#acbab9}input,button,select{font:inherit;color:#f5f4ea;padding:9px 13px;border:1px solid #536363;border-radius:4px;background:#1e2827;max-width:100%}input{flex:1;min-width:190px}button,summary{cursor:pointer}button:hover,summary:hover{color:white;background:#374847}button:disabled{opacity:.42;cursor:auto}form,footer{padding:15px 0;border-block:1px solid #414a48}nav{padding:14px 0;justify-content:space-between}article{padding:14px 0;border-top:1px solid #38413f;overflow-wrap:anywhere}code,output,.num{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}strong{color:#87d4c2}em{color:#ffc380;font-style:normal}.tag{padding:2px 6px;background:#273434;border-radius:3px}summary{padding:6px 0}article>div{margin:5px 0}details{max-width:1120px}dl{display:grid;grid-template-columns:145px 1fr;gap:3px 12px}dd{margin:0}dt{color:#a7bbbb}details a{display:inline-block;margin:5px 7px 4px 0}footer{margin-top:15px}#location{border-left:3px solid #efc288;padding-left:14px;margin:12px 0}#location:empty{display:none}@media(max-width:670px){body{padding:14px}form{gap:7px}input{flex-basis:100%}dl{display:block}dd{margin-bottom:5px}select{flex:1;min-width:120px}}
+</style>
+<header><div><small>RACCOON CITY　 /　 АТЛАС</small><h1>Подъёмы и спуски</h1></div><div class="row"><a href="../donors/index.html">Доноры комнат</a><a href="README.md">Правила проверки</a><a href="places.tsv">Все места · TSV</a></div></header>
+<p>Выберите комнату или введите код, район, номер диска, анимацию или флаг. Одна запись описывает участок либо условие в конкретном варианте сцены. У одного подъёма может быть несколько записей. Возможность пройти зависит от сценария.</p>
+<form id="filters"><input id="query" type="search" placeholder="Например, F13, R108 или RE2 200" aria-label="Поиск"><select id="game" aria-label="Игра"><option value="">Обе игры</option><option>RE2</option><option>RE3</option></select><select id="kind" aria-label="Тип"><option value="">Все виды</option></select><select id="level" aria-label="Доказательство"><option value="">Все источники</option></select>
+<select id="choose" aria-label="Выбор донора"><option value="">Все варианты</option><option value="yes">Выбранные доноры</option><option value="compare">Для сравнения</option><option value="other">Вне привязки</option></select><button type="reset">Сбросить</button></form>
+<details><summary id="jump"></summary><div id="ids"></div></details><div id="location"></div>
+<nav><output aria-live="polite" id="status"></output><div class="row"><button id="prev">← Назад</button><button id="next">Дальше →</button></div></nav>
+<section id="results"></section><footer>Координаты и высоты в единицах оригинала. Пропуски не означают нулевую высоту. Данные PS1 сами по себе не подтверждают прохождение на Windows. <a href="atlas.tsv">Покрытие атласа</a><a href="audit.json">Сводка</a></footer>
+<script>
+const [atlas,[columns,...body]]=/*DATA*/null;
+const $=id=>document.getElementById(id),el=(tag,txt,c)=>{let item=document.createElement(tag);item.textContent=txt||'';if(c)item.className=c;return item};
+const types={climb:'Взобраться',drop:'Спрыгнуть',slope:'Склон',stairs:'Ступени',ladder:'Лестница',lift:'Подъёмник',vertical:'Смена высоты',transfer:'Переход',trough:'Углубление',mound:'Возвышение'};
+const proof={measured:'Измерено на PS1',decoded:'По коду и данным',candidate:'Требует проверки'};
+const rooms=new Map(atlas.map(x=>[x.atlas_id,x])),lookup=id=>rooms.get(id)?.name||'';
+const names=ids=>ids.split(',').filter(Boolean).map(id=>id+' '+lookup(id)).join(' · ');
+const text=r=>Object.values(r).join(' ').toLowerCase();
+const records=body.map(row=>{let r=Object.fromEntries(columns.map((k,i)=>[k,row[i]]));r.search=text(r)+' '+(r.atlas+','+r.compare_only).split(',').map(id=>{let a=rooms.get(id);return a?a.name.toLowerCase()+' '+a.district.toLowerCase():''}).join(' ')+' '+(types[r.kind]||'').toLowerCase();return r});
+for(const [id,key,map] of [['kind','kind',types],['level','confidence',proof]])for(const value of [...new Set(records.map(r=>r[key]))].sort())$(id).add(new Option(map[value]||value,value));
+$('jump').textContent='К локации атласа · '+atlas.length;
+for(const a of atlas){const l=el('a',a.atlas_id);l.href='#'+a.atlas_id;l.title=a.name+' · '+a.donor+' '+a.physical;l.onclick=()=>jump(a.atlas_id);$('ids').append(l)}
+const batch=25;let page=0,subset=[];
+function show(){
+ const start=page*batch;$('prev').disabled=!start;$('next').disabled=start+batch>=subset.length;
+ $('status').value=(subset.length?(start+1)+'–'+Math.min(start+batch,subset.length)+' / ':'')+subset.length+' записей';
+ const list=$('results');list.replaceChildren();
+ if(!subset.length)list.append(el('p','Записей при этих условиях нет. Для проверки комнаты откройте покрытие атласа и её исходный сценарий.'));
+ for(const r of subset.slice(start,start+batch)){
+ const box=el('article'),title=el('div','','row');
+ title.append(el('h3',r.game+'　'+r.variant+'　'+(types[r.kind]||r.kind)),el('code',r.id,'tag'),el(r.confidence==='measured'?'strong':r.confidence==='candidate'?'em':'span',proof[r.confidence]||r.confidence));box.append(title);
+ if(r.atlas)box.append(el('div',names(r.atlas)));
+ if(r.compare_only)box.append(el('div','Только для сравнения · '+names(r.compare_only),'faint'));
+ if(!r.atlas&&!r.compare_only)box.append(el('div','Без связи с атласом','faint'));
+ if(r.practice){const practice=el('div',r.practice);practice.style.maxWidth='810px';practice.style.color='#c3dfda';if(r.trace){const link=el('a','Ввод Windows ↗');link.href='../team/runs/jill-b10/v6/curator/'+(r.trace==='chapter'?'inputs/':r.trace==='slope'?'incline/':'steps/')+r.trace+'.txt';practice.append('　',link)}box.append(practice)}
+ let header=[r.action,r.condition,r.target?'→ '+r.target:''].filter(Boolean).join(' · ');if(header)box.append(el('div',header));
+ let p=[r.x0,r.z0,r.x1,r.z1].map(x=>x||'—'),xy=(r.rotated==='1'?'Локальные XZ (':'XZ (')+p[0]+', '+p[1]+') … ('+p[2]+', '+p[3]+')';
+ box.append(el('code',xy+'　 Y '+(r.y0||'—')+' … '+(r.y1||'—')+'　 '+(r.animation||''),'faint'));
+ if(r.low_x)box.append(el('div','По центру от ('+r.low_x+', '+r.low_z+') до ('+r.high_x+', '+r.high_z+')　 Угол вверх '+r.yaw_up+' · вниз '+r.yaw_down,'num'));
+ let det=el('details'),dl=el('dl');det.append(el('summary','Открыть источник и параметры'),dl);
+ for(const [k,v]of Object.entries({'Диск':r.disc,'Источник':r.locator,'Контур XZ':r.corners_xz,'Этажи':[r.floor_min,r.floor_max].filter(Boolean).join(' … '),SCA:r.sca,'Форма':r.shape,'Маска':r.mask,'Атрибут':r.attr,'Анимация':r.animation}))if(v)dl.append(el('dt',k),el('dd',v,'num'));
+ box.append(det);list.append(box)
+ }}
+function filter(){
+ page=0;let q=$('query').value.trim().toLowerCase(),terms=q.split(/\s+/),selected=rooms.get(q.toUpperCase()),loc=$('location');loc.replaceChildren();
+ if(selected){loc.append(el('b',selected.atlas_id+'　'+selected.name+'　'+selected.donor+' '+selected.physical),el('div',selected.district+' · '+(selected.variants||'Нет данных по варианту')),el('div',selected.kinds.split(" ").map(p=>{let [k,v]=p.split("=");return k?(types[k]||k)+" × "+v:""}).join("　")||'В выбранном источнике места не выделены'));if(selected.source_gap)loc.append(el('em','Нет разбора '+selected.source_gap))}
+ let pick=$('choose').value;
+ subset=records.filter(r=>!['game','kind'].some(k=>$(k).value&&r[k]!==$(k).value)&&(!$('level').value||$('level').value===r.confidence)&&(!pick||(pick==='yes'?r.atlas:pick==='compare'?r.compare_only:!r.atlas&&!r.compare_only))&&terms.every(t=>rooms.has(t.toUpperCase())?(r.atlas+','+r.compare_only).split(',').includes(t.toUpperCase()):/^r?[1-7][\da-f]{2}$/.test(t)?r.physical.toLowerCase()===t.replace(/^r/,'')&&(!t.startsWith('r')||r.game==='RE3'):r.search.includes(t)));
+ show()
+}
+function jump(val){$('filters').reset();$('query').value=val;$('jump').parentNode.open=false;filter()}
+$('prev').onclick=()=>{if(page){page--;show()}};$('next').onclick=()=>{if((page+1)*batch<subset.length){page++;show()}};
+$('filters').oninput=filter;$('filters').onsubmit=e=>{e.preventDefault();filter()};$('filters').onreset=()=>queueMicrotask(filter);
+window.onhashchange=()=>jump(location.hash.slice(1));window.onhashchange();
+</script></html>

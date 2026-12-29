@@ -1,0 +1,13 @@
+{
+  "story": "AB",
+  "event": 9432,
+  "sequence": "946328843e6552938870b30c7da059e7f1ea3d9018c461e12a37dba0ebddb102",
+  "reference_first_step": 19,
+  "reference_run": 75,
+  "first_step": 20,
+  "run": 62,
+  "first_hidden": null,
+  "positions": 97,
+  "camera_at_hide": null,
+  "matches_motion": true
+}

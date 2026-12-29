@@ -1,0 +1,121 @@
+{
+  "role": "rc_tester",
+  "plan_sha256": "07200c024322f85d73cee81e2633b5898f1d872ecd4b47497fb451f2e58b5dfb",
+  "build_sha256": "b75f37a86124872aff7e31e71e2e74b110d3d4e98b4a642c4b1263512e6d38c3",
+  "results": [
+    {
+      "id": "ONE-01",
+      "method": "demo",
+      "status": "PASS",
+      "observed": "Чистая версия сверена по 412 файлам, основная Game по 583. В чистой копии ровно содержимое описи без слотов. Основную проверял только по файлам описи и наличию одного EXE. В обоих каталогах один Raccoon City.exe B75F37A8. В изолированном окне один PID и HWND на входе и возврате, без дочерних процессов на проверенных точках.",
+      "evidence": [
+        "final/composition.tsv",
+        "final/sources.tsv",
+        "b75f37a8/summary.tsv",
+        "final/dispatch.tsv",
+        "final.py"
+      ]
+    },
+    {
+      "id": "ONE-02",
+      "method": "demo",
+      "status": "PASS",
+      "observed": "Свежая копия чистой поставки. С --input AB и BA сразу в R10D, 200 HP, seed 4171, scene 0. С явным --intro обе в scene 1. --load AB/BA 1 в R100, 200 HP. Открытие и закрытие инвентаря на 13 и 17. Оба тестовых слота неизменны. При нуле и пустом слоте код 1 без игрового журнала. По исходникам пакетный вход минует меню без пользовательского переключателя.",
+      "evidence": [
+        "final/runs.tsv",
+        "final/dispatch.tsv",
+        "final/events.tsv",
+        "final/slots.tsv",
+        "final/direct.txt",
+        "final/curator-delivery.tsv"
+      ]
+    },
+    {
+      "id": "ONE-03",
+      "method": "visual",
+      "status": "PASS",
+      "observed": "Наблюдал окно без параметров на закрытом рабочем столе Windows. В двух циклах обе истории, вкладки, загрузка, новая игра и возврат. В основной серии 73 смены состояния меню и 22 перехода меню и игры без наблюдаемого возврата старого изображения. Захват GDI дискретный. Контрольные точки не гарантируют наблюдение каждой развёртки монитора.",
+      "evidence": [
+        "b75f37a8/summary.tsv",
+        "b75f37a8/edges.tsv",
+        "b75f37a8/latency.tsv",
+        "b75f37a8/quick/main.png",
+        "b75f37a8/quick/newAB-scene.png",
+        "b75f37a8/quick/newBA-scene.png",
+        "b75f37a8/quick/loadAB-scene.png",
+        "b75f37a8/quick/events.tsv",
+        "b75f37a8/late/events.tsv"
+      ]
+    },
+    {
+      "id": "ONE-04",
+      "method": "visual",
+      "status": "PASS",
+      "observed": "В окне проверены быстрый и поздний Esc, перерисовка и естественный выход из всех шести роликов. Первые четыре штатных завершения в end, оставшиеся два в natural. PROLOGUE 55,799 с и OPN 90,917 с, затем 520,5 мс до первого игрового титра. Прежнего фона после ухода не увидел. Для INS01 использован разрешённый тестовый AB02. Отдельно у куратора 6/6 воспроизведений. Граница GDI охватывает окна, фон и смену сцен, аппаратное изображение фильма и звук отдельно не оценивал.",
+      "evidence": [
+        "b75f37a8/edges.tsv",
+        "b75f37a8/repaint/paint.tsv",
+        "b75f37a8/end/events.tsv",
+        "b75f37a8/end/door-scene.png",
+        "b75f37a8/end/post-INS01.png",
+        "b75f37a8/natural/events.tsv",
+        "b75f37a8/natural/first.png",
+        "b75f37a8/quick/newAB-PROLOGUE-destroyed.png",
+        "b75f37a8/slots.tsv",
+        "final/curator-final-films.log"
+      ]
+    },
+    {
+      "id": "ONE-05",
+      "method": "visual",
+      "status": "PASS",
+      "observed": "Все 9+8 страниц инструкций 131 и 132 совпали с пикселями оригинала и имеют сплошной фон на четырёх кромках. До исправления сверху 960, слева 720 несовпадений. При повторном чтении у куратора хеши обложки и следующей страницы 132 совпадают с первым открытием. Содержимое, ход игры и микс совпали между двумя версиями.",
+      "evidence": [
+        "b75f37a8/pages/edges.tsv",
+        "92df0333/pages/edges.tsv",
+        "b75f37a8/pages/document131-0.png",
+        "b75f37a8/pages/document132-6.png",
+        "final/curator-final-borders.json"
+      ]
+    },
+    {
+      "id": "ONE-06",
+      "method": "demo",
+      "status": "PASS",
+      "observed": "В исходниках совпали 11 заголовков Цербера 7, victim.h из Street и 78/81 файлов ZFix3. Отличия ZFix3 перечислены в sources.tsv. В смешанной F2 прошли укусы на 54 и 164 и по 105 обновлений каждого пса на захвате 193–297. Девять моих повторов на финальном EXE совпали по полным журналам со stage2, включая граничные попадания 233 и 234, добивку и освобождение. Полные AB и BA сверены по журналам сценариста и повторам куратора с 96 HP в R200 и загрузкой всех шести слотов. В своей копии загрузил по одному слоту на историю. Ранее отмеченная смена позы в F2 у дополнительной модели RE2 относится к прежней версии и отдельно сохраняется.",
+      "evidence": [
+        "final/sources.tsv",
+        "final/runs.tsv",
+        "final/pair.tsv",
+        "final/events.tsv",
+        "play/facts.tsv",
+        "final/curator-final-routes.tsv",
+        "final/curator-final-menu.log",
+        "final/writer-identity.tsv",
+        "final/writer-saves.tsv",
+        "final/animator-92df0333-practice.tsv",
+        "final/animator-92df0333-runs.tsv",
+        "final/curator-final-street-AB.json",
+        "final/curator-final-street-BA.json",
+        "final/reviewed.tsv"
+      ]
+    },
+    {
+      "id": "ONE-07",
+      "method": "demo",
+      "status": "PASS",
+      "observed": "В окне открытие списка сохранений первый раз заняло 110–320 мс, повторно 29–48 мс. Чёрная пауза после пропуска OPN до 537 мс на первом входе. Отдельно проверены таблицы куратора. В обеих сериях из 15 732 шагов охоты нет превышения 33,33 мс, максимум 28,504 мс. В переулке с 0, 1, 4 псами максимумы 17,171, 25,586 и 25,807 мс. Два превышения во всей серии пришлись на первую отрисовку, 208 и 219 мс до появления псов. Диагностическая программа измеряет вычисления и отрисовку в память. Обе постоянные инструкции подтверждены в профиле и WORKFLOW.",
+      "evidence": [
+        "final/rules.tsv",
+        "final/curator-timing-first-groups.tsv",
+        "final/curator-timing-reverse-groups.tsv",
+        "final/curator-timing-first-cases.tsv",
+        "final/curator-timing-reverse-cases.tsv",
+        "b75f37a8/latency.tsv",
+        "b75f37a8/edges.tsv"
+      ]
+    }
+  ],
+  "open": [],
+  "verdict": "APPROVED"
+}

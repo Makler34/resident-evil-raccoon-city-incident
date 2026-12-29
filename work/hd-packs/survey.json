@@ -1,0 +1,677 @@
+{
+  "dateLocal": "2026-12-27",
+  "scope": "PC / SourceNext / Classic Rebirth",
+  "archives": {
+    "teamx-re2": {
+      "source": "https://www.moddb.com/downloads/resident-evil-2-hd-mod",
+      "archive": "Resident_Evil_2_HD_mod_v20220716.zip",
+      "downloadsAtCheck": 66912,
+      "archiveBytes": 1818920676,
+      "directoryOffset": 1818629830,
+      "directoryBytes": 290824,
+      "entriesWithDirectories": 4163,
+      "files": 4151,
+      "zipMethods": {
+        "0": 4151
+      },
+      "webpByFolder": {
+        "hires/bgd": 1216,
+        "hires/mask": 825,
+        "hires/misc": 631,
+        "hires/skin": 359,
+        "hires/skin2": 967
+      },
+      "webpHeaderSamples": {
+        "bgd": {
+          "file": "hires/bgd/008FCB65.webp",
+          "width": 1280,
+          "height": 960,
+          "chunk": "VP8"
+        },
+        "mask": {
+          "file": "hires/mask/005BD636.webp",
+          "width": 1024,
+          "height": 1024,
+          "chunk": "VP8L"
+        },
+        "skin": {
+          "file": "hires/skin/0071EAC6.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8"
+        },
+        "skin2": {
+          "file": "hires/skin2/094ECDF3.webp",
+          "width": 512,
+          "height": 256,
+          "chunk": "VP8"
+        }
+      },
+      "jpgExtras": [],
+      "cacheStats": {
+        "rooms": 124,
+        "size": 15756,
+        "words": 2265,
+        "hits": 2265,
+        "unique": 2034,
+        "zeroes": 0,
+        "categories": {
+          "bgd": 1369,
+          "mask": 896
+        },
+        "sample": {
+          "10C": {
+            "total": 23,
+            "categories": {
+              "bgd": 12,
+              "mask": 11
+            }
+          },
+          "114": {
+            "total": 5,
+            "categories": {
+              "bgd": 4,
+              "mask": 1
+            }
+          },
+          "115": {
+            "total": 11,
+            "categories": {
+              "bgd": 6,
+              "mask": 5
+            }
+          },
+          "207": {
+            "total": 18,
+            "categories": {
+              "bgd": 10,
+              "mask": 8
+            }
+          },
+          "208": {
+            "total": 13,
+            "categories": {
+              "bgd": 9,
+              "mask": 4
+            }
+          }
+        }
+      }
+    },
+    "teamx-re3": {
+      "source": "https://www.moddb.com/downloads/resident-evil-3-hd-mod",
+      "archive": "Resident_Evil_3_HD_mod_v20220716.zip",
+      "downloadsAtCheck": 68732,
+      "archiveBytes": 2019000234,
+      "directoryOffset": 2018644730,
+      "directoryBytes": 355482,
+      "entriesWithDirectories": 5065,
+      "files": 5048,
+      "zipMethods": {
+        "0": 5048
+      },
+      "webpByFolder": {
+        "hires/bgd": 1315,
+        "hires/door": 63,
+        "hires/effect": 336,
+        "hires/effect0": 48,
+        "hires/info": 106,
+        "hires/item": 108,
+        "hires/map": 92,
+        "hires/mask0": 943,
+        "hires/mask1": 818,
+        "hires/memo": 280,
+        "hires/misc": 116,
+        "hires/skin": 481,
+        "hires/skin0": 129,
+        "hires/slide": 29
+      },
+      "webpHeaderSamples": {
+        "bgd": {
+          "file": "hires/bgd/000284CD.webp",
+          "width": 1280,
+          "height": 960,
+          "chunk": "VP8"
+        },
+        "mask0": {
+          "file": "hires/mask0/0042DD3F.webp",
+          "width": 2048,
+          "height": 2048,
+          "chunk": "VP8L"
+        },
+        "mask1": {
+          "file": "hires/mask1/008E41E3.webp",
+          "width": 2048,
+          "height": 2048,
+          "chunk": "VP8L"
+        },
+        "skin": {
+          "file": "hires/skin/00FC944C.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8X"
+        },
+        "skin0": {
+          "file": "hires/skin0/0199DBF3.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8L"
+        }
+      },
+      "jpgExtras": [],
+      "cacheStats": {
+        "rooms": 166,
+        "size": 24584,
+        "words": 3905,
+        "hits": 3896,
+        "unique": 3064,
+        "zeroes": 0,
+        "categories": {
+          "bgd": 1593,
+          "mask0": 1195,
+          "mask1": 1108,
+          "-": 9
+        },
+        "sample": {
+          "114": {
+            "total": 45,
+            "categories": {
+              "bgd": 20,
+              "mask0": 16,
+              "mask1": 9
+            }
+          },
+          "117": {
+            "total": 22,
+            "categories": {
+              "bgd": 8,
+              "mask0": 7,
+              "mask1": 7
+            }
+          },
+          "118": {
+            "total": 17,
+            "categories": {
+              "bgd": 8,
+              "mask0": 5,
+              "mask1": 4
+            }
+          },
+          "119": {
+            "total": 22,
+            "categories": {
+              "bgd": 8,
+              "mask0": 7,
+              "mask1": 7
+            }
+          },
+          "11A": {
+            "total": 18,
+            "categories": {
+              "bgd": 6,
+              "mask0": 6,
+              "mask1": 6
+            }
+          }
+        }
+      }
+    },
+    "shdp-re2": {
+      "source": "https://www.moddb.com/downloads/resident-evil-2-seamless-hd-project-for-pc-sourcenext",
+      "archive": "RE2_SHDP_2.0_update_for_TeamX_HD_patch.2.zip",
+      "downloadsAtCheck": 102336,
+      "archiveBytes": 756694610,
+      "directoryOffset": 756388892,
+      "directoryBytes": 305696,
+      "entriesWithDirectories": 2896,
+      "files": 2889,
+      "zipMethods": {
+        "0": 2577,
+        "14": 312
+      },
+      "webpByFolder": {
+        "hires/bgd": 1213,
+        "hires/mask": 825,
+        "hires/misc": 398,
+        "hires/skin": 301,
+        "hires/skin2": 28
+      },
+      "webpHeaderSamples": {
+        "bgd": {
+          "file": "hires/bgd/008FCB65.webp",
+          "width": 1280,
+          "height": 960,
+          "chunk": "VP8"
+        },
+        "mask": {
+          "file": "hires/mask/005BD636.webp",
+          "width": 1024,
+          "height": 1024,
+          "chunk": "VP8L"
+        },
+        "skin": {
+          "file": "hires/skin/0071EAC6.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8X"
+        },
+        "skin2": {
+          "file": "hires/skin2/094ECDF3.webp",
+          "width": 512,
+          "height": 256,
+          "chunk": "VP8X"
+        }
+      },
+      "jpgExtras": [],
+      "cacheStats": {
+        "rooms": 124,
+        "size": 15472,
+        "words": 2194,
+        "hits": 2193,
+        "unique": 1992,
+        "zeroes": 0,
+        "categories": {
+          "bgd": 1348,
+          "mask": 845,
+          "-": 1
+        },
+        "sample": {
+          "10C": {
+            "total": 24,
+            "categories": {
+              "bgd": 15,
+              "mask": 9
+            }
+          },
+          "114": {
+            "total": 5,
+            "categories": {
+              "bgd": 4,
+              "mask": 1
+            }
+          },
+          "115": {
+            "total": 10,
+            "categories": {
+              "bgd": 5,
+              "mask": 5
+            }
+          },
+          "207": {
+            "total": 22,
+            "categories": {
+              "bgd": 14,
+              "mask": 8
+            }
+          },
+          "208": {
+            "total": 12,
+            "categories": {
+              "bgd": 9,
+              "mask": 3
+            }
+          }
+        }
+      }
+    },
+    "shdp-re3": {
+      "source": "https://www.moddb.com/downloads/resident-evil-3-nemesis-seamless-hd-project-for-pc-sourcenext",
+      "archive": "RE3_SHDP_2.0_update_for_TeamX_HD_patch.zip",
+      "downloadsAtCheck": 110752,
+      "archiveBytes": 1143299041,
+      "directoryOffset": 1142825254,
+      "directoryBytes": 473765,
+      "entriesWithDirectories": 4460,
+      "files": 4443,
+      "zipMethods": {
+        "0": 3604,
+        "14": 839
+      },
+      "webpByFolder": {
+        "hires/bgd": 1290,
+        "hires/door": 63,
+        "hires/effect": 277,
+        "hires/effect0": 24,
+        "hires/info": 106,
+        "hires/item": 108,
+        "hires/mask0": 943,
+        "hires/mask1": 818,
+        "hires/memo": 143,
+        "hires/misc": 87,
+        "hires/skin": 267,
+        "hires/skin0": 112,
+        "hires/slide": 32
+      },
+      "webpHeaderSamples": {
+        "bgd": {
+          "file": "hires/bgd/000284CD.webp",
+          "width": 1280,
+          "height": 960,
+          "chunk": "VP8X"
+        },
+        "mask0": {
+          "file": "hires/mask0/0042DD3F.webp",
+          "width": 2048,
+          "height": 2048,
+          "chunk": "VP8L"
+        },
+        "mask1": {
+          "file": "hires/mask1/008E41E3.webp",
+          "width": 2048,
+          "height": 2048,
+          "chunk": "VP8L"
+        },
+        "skin": {
+          "file": "hires/skin/00FC944C.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8L"
+        },
+        "skin0": {
+          "file": "hires/skin0/0199DBF3.webp",
+          "width": 512,
+          "height": 1024,
+          "chunk": "VP8L"
+        }
+      },
+      "jpgExtras": [
+        "DATA_A/BSS/R31001.JPG",
+        "DATA_A/BSS/R31002.JPG",
+        "DATA_A/BSS/R31705.JPG",
+        "DATA_A/BSS/R31706.JPG",
+        "DATA_A/BSS/R31707.JPG"
+      ],
+      "cacheStats": {
+        "rooms": 168,
+        "size": 24088,
+        "words": 3754,
+        "hits": 3741,
+        "unique": 2955,
+        "zeroes": 0,
+        "categories": {
+          "bgd": 1513,
+          "mask0": 1155,
+          "mask1": 1070,
+          "bgd/slide": 3,
+          "-": 13
+        },
+        "sample": {
+          "114": {
+            "total": 36,
+            "categories": {
+              "bgd": 16,
+              "mask0": 13,
+              "mask1": 7
+            }
+          },
+          "117": {
+            "total": 22,
+            "categories": {
+              "bgd": 8,
+              "mask0": 7,
+              "mask1": 7
+            }
+          },
+          "118": {
+            "total": 17,
+            "categories": {
+              "bgd": 8,
+              "mask0": 5,
+              "mask1": 4
+            }
+          },
+          "119": {
+            "total": 21,
+            "categories": {
+              "bgd": 7,
+              "mask0": 7,
+              "mask1": 7
+            }
+          },
+          "11A": {
+            "total": 18,
+            "categories": {
+              "bgd": 6,
+              "mask0": 6,
+              "mask1": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "matchingPaths": {
+    "RE2": {
+      "hires/bgd": {
+        "both": 1213,
+        "teamxOnly": 3,
+        "shdpOnly": 0
+      },
+      "hires/mask": {
+        "both": 825,
+        "teamxOnly": 0,
+        "shdpOnly": 0
+      },
+      "hires/misc": {
+        "both": 398,
+        "teamxOnly": 233,
+        "shdpOnly": 0
+      },
+      "hires/skin": {
+        "both": 296,
+        "teamxOnly": 63,
+        "shdpOnly": 5
+      },
+      "hires/skin2": {
+        "both": 28,
+        "teamxOnly": 939,
+        "shdpOnly": 0
+      }
+    },
+    "RE3": {
+      "hires/bgd": {
+        "both": 1289,
+        "teamxOnly": 26,
+        "shdpOnly": 1
+      },
+      "hires/door": {
+        "both": 62,
+        "teamxOnly": 1,
+        "shdpOnly": 1
+      },
+      "hires/effect": {
+        "both": 270,
+        "teamxOnly": 66,
+        "shdpOnly": 7
+      },
+      "hires/effect0": {
+        "both": 24,
+        "teamxOnly": 24,
+        "shdpOnly": 0
+      },
+      "hires/info": {
+        "both": 106,
+        "teamxOnly": 0,
+        "shdpOnly": 0
+      },
+      "hires/item": {
+        "both": 108,
+        "teamxOnly": 0,
+        "shdpOnly": 0
+      },
+      "hires/map": {
+        "both": 0,
+        "teamxOnly": 92,
+        "shdpOnly": 0
+      },
+      "hires/mask0": {
+        "both": 943,
+        "teamxOnly": 0,
+        "shdpOnly": 0
+      },
+      "hires/mask1": {
+        "both": 818,
+        "teamxOnly": 0,
+        "shdpOnly": 0
+      },
+      "hires/memo": {
+        "both": 143,
+        "teamxOnly": 137,
+        "shdpOnly": 0
+      },
+      "hires/misc": {
+        "both": 86,
+        "teamxOnly": 30,
+        "shdpOnly": 1
+      },
+      "hires/skin": {
+        "both": 251,
+        "teamxOnly": 230,
+        "shdpOnly": 16
+      },
+      "hires/skin0": {
+        "both": 112,
+        "teamxOnly": 17,
+        "shdpOnly": 0
+      },
+      "hires/slide": {
+        "both": 27,
+        "teamxOnly": 2,
+        "shdpOnly": 5
+      }
+    }
+  },
+  "cacheB34": {
+    "re2": {
+      "bgd": {
+        "references": [
+          12,
+          15
+        ],
+        "distinct": [
+          12,
+          15
+        ],
+        "commonDistinct": 12,
+        "sameOrder": false
+      },
+      "mask": {
+        "references": [
+          11,
+          9
+        ],
+        "distinct": [
+          11,
+          9
+        ],
+        "commonDistinct": 9,
+        "sameOrder": false
+      }
+    },
+    "re3": {
+      "bgd": {
+        "references": [
+          8,
+          8
+        ],
+        "distinct": [
+          8,
+          8
+        ],
+        "commonDistinct": 8,
+        "sameOrder": false
+      },
+      "mask0": {
+        "references": [
+          5,
+          5
+        ],
+        "distinct": [
+          5,
+          5
+        ],
+        "commonDistinct": 5,
+        "sameOrder": false
+      },
+      "mask1": {
+        "references": [
+          4,
+          4
+        ],
+        "distinct": [
+          4,
+          4
+        ],
+        "commonDistinct": 4,
+        "sameOrder": false
+      }
+    }
+  },
+  "control": {
+    "RE2": {
+      "generator": {
+        "url": "https://www.moddb.com/mods/resident-evil-2-hd-mod/downloads/mask-generator-tool-for-resident-evil-2-hd-mod",
+        "webpByFolder": {
+          "dump/bgd": 1330,
+          "dump/mask": 825
+        }
+      },
+      "addon": {
+        "url": "https://www.moddb.com/downloads/re-enhance-re2-v30",
+        "webpByFolder": {
+          "hires/bgd": 1298,
+          "hires/mask": 825,
+          "hires/misc": 219,
+          "hires/skin": 256,
+          "hires/skin2": 4
+        },
+        "backgroundsWithSuffix": 89,
+        "differentStemCountWithSuffix": 59,
+        "maskPathSetMatchesBoth": true
+      }
+    },
+    "RE3": {
+      "generator": {
+        "url": "https://www.moddb.com/mods/resident-evil-3-hd-mod/downloads/mask-generator-tool-for-resident-evil-3-hd-mod",
+        "webpByFolder": {
+          "dump/bgd320": 184,
+          "dump/bgd640": 1253,
+          "dump/mask0": 943,
+          "dump/mask1": 818
+        }
+      },
+      "addon": {
+        "url": "https://www.moddb.com/downloads/re-enhance-re3-v22",
+        "webpByFolder": {
+          "hires/bgd": 1315,
+          "hires/door": 56,
+          "hires/effect": 321,
+          "hires/effect0": 52,
+          "hires/info": 106,
+          "hires/item": 108,
+          "hires/mask0": 943,
+          "hires/mask1": 818,
+          "hires/misc": 37,
+          "hires/skin": 150,
+          "hires/skin0": 57,
+          "hires/slide": 1
+        },
+        "backgroundsWithSuffix": 40,
+        "differentStemCountWithSuffix": 17,
+        "maskPathSetMatchesBoth": true
+      }
+    }
+  },
+  "sameFullWebpPathsBetweenGames": {
+    "teamx": [
+      "hires/skin/3AE14BE4.webp",
+      "hires/skin/DB0A53A1.webp"
+    ],
+    "shdp": [
+      "hires/skin/3AE14BE4.webp",
+      "hires/skin/DB0A53A1.webp"
+    ]
+  },
+  "totalFiles": 16531,
+  "webpHeaderSamples": 18
+}

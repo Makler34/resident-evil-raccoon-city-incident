@@ -1,0 +1,54 @@
+{
+  "locations": 228,
+  "source_options": 239,
+  "shared": 11,
+  "source_pairs": 12,
+  "donors": {
+    "RE2": 124,
+    "RE3": 104
+  },
+  "shared_donors": {
+    "RE3": 3,
+    "RE2": 8
+  },
+  "atlas_mapping": {
+    "verified": 228
+  },
+  "selected_mapping": {
+    "verified": 228
+  },
+  "connections": 267,
+  "bridges": {
+    "base": 6,
+    "new": 6
+  },
+  "shared_resource_ids": 18,
+  "selected_multi_scene_locations": 27,
+  "selected_missing_resources": {},
+  "export_revisions": {
+    "re2": "5cbaac5a2d0038ab3b09050f3f9b1be71eb30207",
+    "re3": "b8fcbf42223139a34607d4966418710c49a24820"
+  },
+  "additional_re3": "6c2d39bc5ec8fb4a9168f0bbe3b31e3e3dbd1f20",
+  "verified_files_by_manifest": {
+    "exports": 1895,
+    "engine_review": 26
+  },
+  "source_hashes": {
+    "source/rooms.tsv": "824012ea4b8c683912c6d62edb1aad556b6415dae599905902552e90bc67ee03",
+    "source/edges.tsv": "28752eb81765e5d6497a352b1fc172683784a6ae98c086fb3b3d2afb5ff81b89",
+    "work/mapping.tsv": "94eaeda9117d3a7fdddc26cff549137202c0a547dcb34472737aa1524b20a325",
+    "work/links.tsv": "c06a2247890ae4917800859469ef254dec6e6297de7de9ae729bce4fb3835d63",
+    "work/v125/common.tsv": "2aa7ee65e7ae4c801efe4bd6ecc767bdcc6d7f1a15807eab2da49bf368e02865",
+    "work/v125-pass2/associations.tsv": "ec29e3cefbea2003545f3eef09ccb250373766f86aa0ac81cebb0707c3adc7e8",
+    "work/v125-pass2/resources.tsv": "500f365cb8813348b80fed5862f9aac4215a7cd7959936c26e5e1db68ae3e25b",
+    "work/v125/observed-re2.tsv": "6278716c580857bfbf5ef954526f9327ca38e5afb026b7d7bd46dc461d3575a4",
+    "work/v125/observed-re3.tsv": "bdd409a81314dc9d88985792b42e692654e3b185d7d999a6d7d18f7cab16a320",
+    "work/engine-review/shared.tsv": "de71909a966d6cdd6c816b6f47b6db0f5a4b57fc666baf5f1bf9055d6828b822",
+    "work/engine-review/rooms.tsv": "b22e013b1f3763e28e93210d9a256ad8c52a800fbcbbdee564c7f041359d8946",
+    "work/engine-review/portals.tsv": "d80b66fe77dbb62d2d04bc8c3cfc1e469027d3584cf42ddd8463287378432a66",
+    "work/engine-review/sha256.tsv": "8d7b9a129e574a8080c7e053a39e272e02132066c4fe08543980958409044b8d",
+    "work/v125/tests/sources.json": "444d7dab48826e11e65210d9c59d444daba829affeae0363d00997d03fd12323",
+    "work/preflight/20261226-202826/logs/files.tsv": "cb74fabef04dfc9dbad7a12d77150db9c7b2e1c75eaec0a1fa4d6fd13a18f61a"
+  }
+}

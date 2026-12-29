@@ -1,0 +1,122 @@
+game	em	id	name	category	module	placements	matched_room_assets	articles	revisions	packs	tokens
+2	16	10	Police Zombie	enemy	em10	86	86	4	2	2	2016000,2016100
+2	17	11	Brad Zombie	enemy	em10	2	2	4	2	2	2017000,2017100
+2	18	12	Male Zombie	enemy	em10	142	142	4	2	8	2018000,2018001,2018002,2018003,2018100,2018101,2018102,2018103
+2	19	13	Female Zombie	enemy	em10	32	32	4	2	2	2019000,2019100
+2	21	15	Test Subject Zombie	enemy	em10	6	6	4	2	2	2021000,2021100
+2	22	16	Scientist Zombie	enemy	em10	22	22	4	2	2	2022000,2022100
+2	23	17	Naked Zombie	enemy	em10	46	46	4	2	2	2023000,2023100
+2	24	18	Civilian Zombie	enemy	em10	20	20	4	2	2	2024000,2024100
+2	30	1E	Civilian Zombie	enemy	em10	10	10	4	1	1	2030000
+2	31	1F	Civilian Zombie	enemy	em10	832	832	4	2	6	2031000,2031001,2031002,2031100,2031101,2031102
+2	32	20	Cerberus	enemy	em20	176	176	4	2	2	2032000,2032100
+2	33	21	Crow	enemy	em21	152	152	4	2	2	2033000,2033100
+2	34	22	Licker	enemy	em22	89	89	4	2	2	2034000,2034100
+2	35	23	Alligator	boss	em23	2	2	4	2	2	2035000,2035100
+2	36	24	Evolved Licker	enemy	em24	48	48	4	1	1	2036000
+2	37	25	Giant Spider	enemy	em25	54	54	4	1	1	2037000
+2	38	26	Baby Spider	small	em26	166	166	4	2	2	2038000,2038100
+2	39	27	G Embryo	small	em27	26	26	4	2	2	2039000,2039100
+2	40	28	G Adult	boss	em28	8	8	4	2	2	2040000,2040100
+2	41	29	Cockroach	enemy	em29	120	120	4	2	2	2041000,2041100
+2	42	2A	Tyrant (Mr. X)	boss	em2a	35	35	4	2	2	2042000,2042100
+2	43	2B	Super Tyrant	boss	em2b	2	2	4	2	2	2043000,2043100
+2	44	2C	Tyrant Claws (part)	part-script	em2c	2	2	4	2	2	2044000,2044100
+2	45	2D	Zombie Arms	enemy	em2d	20	20	4	2	2	2045000,2045100
+2	46	2E	Ivy	enemy	em2e	70	70	4	2	2	2046000,2046100
+2	47	2F	Vine	enemy	em2f	86	86	4	1	1	2047000
+2	48	30	William Birkin G1	boss	em30	10	10	4	2	2	2048000,2048100
+2	49	31	William Birkin G2	boss	em31	4	4	4	2	2	2049000,2049100
+2	51	33	William Birkin G3	boss	em33	3	3	4	2	2	2051000,2051100
+2	52	34	William Birkin G4	boss	em34	14	14	4	2	2	2052000,2052100
+2	54	36	William Birkin G5	excluded-G5	em36	3	0	4	1	0	
+2	55	37	Birkin G5 Tentacle	excluded-G5	em37	12	0	4	2	0	
+2	57	39	Poison Ivy	enemy	em2e	48	48	4	2	2	2057000,2057100
+2	58	3A	Giant Moth	boss	em3a	2	2	4	2	2	2058000,2058100
+2	59	3B	Maggot	small	em3b	14	14	4	1	1	2059000
+2	62	3E		prop	em3e	2	0	4	1	0	
+2	63	3F		prop	em3f	4	0	4	1	0	
+2	64	40		character		5	0	4	1	0	
+2	65	41		character		58	0	4	2	0	
+2	66	42		character		2	0	2	1	0	
+2	67	43		character		6	0	4	2	0	
+2	68	44		character		7	0	4	1	0	
+2	69	45		character		62	0	4	1	0	
+2	70	46		character		3	0	2	1	0	
+2	71	47		character		13	0	4	1	0	
+2	72	48		character		4	0	4	2	0	
+2	73	49		character		2	0	4	1	0	
+2	74	4A	Marvin Zombie	enemy-converted	em10	6	6	4	2	2	2074000,2074100
+2	75	4B		character		1	0	2	1	0	
+2	79	4F		character		24	0	4	1	0	
+2	80	50		character		8	0	4	1	0	
+2	81	51		character		5	0	4	1	0	
+2	84	54		character		2	0	4	1	0	
+2	85	55		character		1	0	4	1	0	
+2	88	58		character		0	0	4	1	0	
+2	89	59		character		0	0	4	1	0	
+2	90	5A		character		0	0	4	1	0	
+3	16	10	Male Zombie	enemy	em10	63	63	14	2	8	3016000,3016001,3016002,3016003,3016100,3016101,3016102,3016103
+3	17	11	Female Zombie	enemy	em10	4	4	4	2	2	3017000,3017100
+3	18	12	Heavy Zombie	enemy	em10	4	4	2	1	1	3018000
+3	19	13	Female Zombie	enemy	em10	9	9	2	1	2	3019000,3019001
+3	20	14	Police Zombie	enemy	em10	21	21	4	1	1	3020000
+3	21	15	Male Zombie	enemy	em10	26	26	5	2	2	3021000,3021100
+3	22	16	Male Zombie	enemy	em16	38	38	5	2	16	3022000,3022001,3022002,3022003,3022004,3022005,3022006,3022007,3022100,3022101,3022102,3022103,3022104,3022105,3022106,3022107
+3	23	17	Male Zombie	enemy	em10	40	40	4	2	8	3023000,3023001,3023002,3023003,3023100,3023101,3023102,3023103
+3	24	18	Naked Zombie	enemy	em16	42	42	5	2	4	3024000,3024001,3024100,3024101
+3	25	19	Male Zombie	enemy	em16	44	44	4	2	16	3025000,3025001,3025002,3025003,3025004,3025005,3025006,3025007,3025100,3025101,3025102,3025103,3025104,3025105,3025106,3025107
+3	26	1A	Male Zombie	enemy	em16	24	24	3	2	10	3026000,3026001,3026002,3026003,3026004,3026100,3026101,3026102,3026103,3026104
+3	27	1B	Scientist Zombie	enemy	em16	56	56	7	2	16	3027000,3027001,3027002,3027003,3027004,3027005,3027006,3027007,3027100,3027101,3027102,3027103,3027104,3027105,3027106,3027107
+3	28	1C	Female Zombie	enemy	em16	4	4	4	1	2	3028000,3028001
+3	29	1D	Police Zombie	enemy	em16	70	70	6	2	6	3029000,3029001,3029002,3029100,3029101,3029102
+3	30	1E	Male Zombie	enemy	em16	137	137	15	1	8	3030000,3030001,3030002,3030003,3030004,3030005,3030006,3030007
+3	31	1F	Male Zombie	enemy	em16	74	74	10	2	16	3031000,3031001,3031002,3031003,3031004,3031005,3031006,3031007,3031100,3031101,3031102,3031103,3031104,3031105,3031106,3031107
+3	32	20	Cerberus	enemy	em20	58	58	17	2	2	3032000,3032100
+3	33	21	Crow	enemy	em21	99	99	9	2	2	3033000,3033100
+3	34	22	Hunter Beta	enemy	em22	49	49	16	2	2	3034000,3034100
+3	35	23	Drain Deimos	enemy	em23	37	37	10	2	2	3035000,3035100
+3	36	24	Hunter Gamma	enemy	em22	11	11	3	2	2	3036000,3036100
+3	37	25	Giant Spider	enemy	em25	15	15	5	1	1	3037000
+3	38	26	Baby Spider	small	em26	21	21	5	1	1	3038000
+3	39	27	Larva	small	em27	13	13	7	2	2	3039000,3039100
+3	40	28	Brain Sucker	enemy	em23	29	29	9	2	2	3040000,3040100
+3	44	2C		body	em2c	2	0	2	1	0	
+3	45	2D	Zombie Arms	enemy	em2d	6	6	1	1	1	3045000
+3	47	2F	Marvin Zombie	enemy	em10	1	1	1	1	1	3047000
+3	48	30	Grave Digger	boss	em30	1	1	1	1	1	3048000
+3	50	32	Sliding Worm	small	em32	63	63	7	2	2	3050000,3050100
+3	51	33	Grave Digger (tunnels)	boss	em33	1	1	1	1	1	3051000
+3	52	34	Nemesis I	boss	em34	138	138	41	2	2	3052000,3052100
+3	53	35	Nemesis I (tentacle)	boss	em34	1	1	1	1	1	3053000
+3	54	36	Nemesis II	boss	em36	17	17	12	2	2	3054000,3054100
+3	55	37	Nemesis II Tentacle	part-attack	em37	17	17	12	1	1	3055000
+3	56	38	Nemesis III	boss	em38	1	1	1	1	1	3056000
+3	57	39	Nemesis III Tentacle	part-attack	em39	2	2	1	1	1	3057000
+3	58	3A	Nemesis II (script)	boss-script	em36	7	7	4	1	1	3058000
+3	59	3B	Nemesis I Tentacle	part-attack	em37	1	1	1	1	1	3059000
+3	62	3E	Helicopter	machine	em3e	1	1	1	1	1	3062000
+3	63	3F	Helicopter	machine	em3e	1	1	1	1	1	3063000
+3	64	40		character-static	em40	1	0	1	1	0	
+3	80	50		character		15	0	9	1	0	
+3	81	51		character		6	0	4	1	0	
+3	82	52		character		11	0	8	1	0	
+3	83	53		character		5	0	4	1	0	
+3	84	54		character		3	0	2	1	0	
+3	85	55		character		4	0	1	1	0	
+3	86	56		character		4	0	2	1	0	
+3	87	57		character		2	0	1	1	0	
+3	88	58		character		2	0	2	1	0	
+3	89	59		character		1	0	1	1	0	
+3	90	5A		character		3	0	2	1	0	
+3	91	5B		character		1	0	1	1	0	
+3	92	5C		character		23	0	16	1	0	
+3	95	5F		character		7	0	6	1	0	
+3	96	60		character		1	0	1	1	0	
+3	97	61		character		1	0	1	1	0	
+3	98	62		character		0	0	7	1	0	
+3	99	63		character		0	0	7	1	0	
+3	100	64		character		0	0	7	1	0	
+3	101	65		character		0	0	7	1	0	
+3	102	66		character		0	0	7	1	0	
+3	103	67		character		1	0	1	1	0	

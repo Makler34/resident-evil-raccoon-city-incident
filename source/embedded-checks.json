@@ -1,0 +1,1065 @@
+{
+  "audits124": {
+    "main": {
+      "n": 512,
+      "turns": 28672,
+      "cuts": 98304,
+      "saves": 111108,
+      "events": 83968,
+      "bosses": 51200,
+      "steps": 113664
+    },
+    "graph": {
+      "steps": 702067,
+      "cuts": 25604,
+      "probes": 139635,
+      "checks": 17408,
+      "routes": 384387,
+      "scenes": 42496,
+      "n": 1024,
+      "blocks": 135531,
+      "single": 43213,
+      "edges": 1384718,
+      "cross": 59776,
+      "checksOnMap": 3227
+    },
+    "cycle": {
+      "n": 42,
+      "loops": 2304,
+      "actions": 9496,
+      "holds": 256,
+      "reloads": 10830,
+      "pins": 6,
+      "branches": 0,
+      "errors": [],
+      "peak": {
+        "J": 5,
+        "CB": 3,
+        "LB": 3
+      },
+      "profile": {},
+      "blocked": 2,
+      "bridge": 2,
+      "cleared": 36864
+    },
+    "variants": {
+      "n": 256,
+      "stories": 256
+    },
+    "runs": {
+      "route50 line avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {
+          "undefined/LB/B30": 32
+        },
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 480,
+          "30-2-2": 32
+        }
+      },
+      "route50 line once": {
+        "n": 512,
+        "finish": 512,
+        "quota": 416,
+        "down": 1536,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 96,
+        "ok": 416,
+        "withDown": 512,
+        "allDown": 512,
+        "early": {},
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {
+          "w": 8896,
+          "s": 4032,
+          "r": 14336,
+          "g": 640,
+          "p": 3632,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "route50 line fight": {
+        "n": 512,
+        "finish": 120,
+        "quota": 96,
+        "down": 2636,
+        "skips": 2220,
+        "min": 52,
+        "ammo": 144,
+        "slots": 248,
+        "health": 0,
+        "short": 24,
+        "ok": 96,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/F/J19": 32,
+          "ammo/F/J31": 144,
+          "slots/J/F39": 120,
+          "slots/J/H05": 88,
+          "slots/J/F17": 8
+        },
+        "byBranch": [
+          72,
+          48
+        ],
+        "spent": {
+          "s": 14738,
+          "w": 6696,
+          "p": 21712,
+          "i": 4608,
+          "a": 944,
+          "g": 2648,
+          "r": 8288,
+          "f": 1416,
+          "u": 523,
+          "b": 378
+        },
+        "variants": {}
+      },
+      "route50 keep avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {
+          "undefined/LB/B30": 32
+        },
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 480,
+          "30-2-2": 32
+        }
+      },
+      "route50 keep once": {
+        "n": 512,
+        "finish": 440,
+        "quota": 348,
+        "down": 1464,
+        "skips": 0,
+        "min": 52,
+        "ammo": 72,
+        "slots": 0,
+        "health": 0,
+        "short": 92,
+        "ok": 348,
+        "withDown": 512,
+        "allDown": 440,
+        "early": {},
+        "problems": {
+          "ammo/LB/C09": 72
+        },
+        "byBranch": [
+          256,
+          184
+        ],
+        "spent": {
+          "w": 8896,
+          "s": 4144,
+          "r": 12320,
+          "g": 640,
+          "p": 3352,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "route50 keep fight": {
+        "n": 512,
+        "finish": 72,
+        "quota": 48,
+        "down": 2472,
+        "skips": 2200,
+        "min": 52,
+        "ammo": 272,
+        "slots": 168,
+        "health": 0,
+        "short": 24,
+        "ok": 48,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/F/J19": 16,
+          "ammo/F/J31": 96,
+          "slots/J/F39": 56,
+          "ammo/LB/C09": 176,
+          "slots/J/H05": 96
+        },
+        "byBranch": [
+          72,
+          0
+        ],
+        "spent": {
+          "s": 13796,
+          "w": 6744,
+          "p": 18301,
+          "i": 5472,
+          "a": 944,
+          "g": 2648,
+          "r": 5152,
+          "f": 1584,
+          "u": 670
+        },
+        "variants": {}
+      },
+      "route30 line avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {},
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 512
+        }
+      },
+      "route30 line once": {
+        "n": 512,
+        "finish": 464,
+        "quota": 464,
+        "down": 1456,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 48,
+        "health": 0,
+        "short": 0,
+        "ok": 464,
+        "withDown": 512,
+        "allDown": 464,
+        "early": {},
+        "problems": {
+          "slots/LB/B04": 16,
+          "slots/J/F17": 32
+        },
+        "byBranch": [
+          224,
+          240
+        ],
+        "spent": {
+          "w": 8896,
+          "g": 1056,
+          "s": 2640,
+          "r": 12992,
+          "p": 5184,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "route30 line fight": {
+        "n": 512,
+        "finish": 144,
+        "quota": 144,
+        "down": 2608,
+        "skips": 1120,
+        "min": 52,
+        "ammo": 0,
+        "slots": 368,
+        "health": 0,
+        "short": 0,
+        "ok": 144,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/J/F17": 96,
+          "slots/J/F39": 240,
+          "slots/CB/B30": 32
+        },
+        "byBranch": [
+          48,
+          96
+        ],
+        "spent": {
+          "g": 3124,
+          "s": 25628,
+          "w": 9216,
+          "i": 2112,
+          "a": 912,
+          "r": 4032,
+          "p": 34728,
+          "f": 1344,
+          "u": 256
+        },
+        "variants": {}
+      },
+      "route30 keep avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {},
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 512
+        }
+      },
+      "route30 keep once": {
+        "n": 512,
+        "finish": 448,
+        "quota": 448,
+        "down": 1440,
+        "skips": 0,
+        "min": 52,
+        "ammo": 0,
+        "slots": 64,
+        "health": 0,
+        "short": 0,
+        "ok": 448,
+        "withDown": 512,
+        "allDown": 448,
+        "early": {},
+        "problems": {
+          "slots/LB/B04": 16,
+          "slots/LB/B30": 16,
+          "slots/J/F17": 32
+        },
+        "byBranch": [
+          224,
+          224
+        ],
+        "spent": {
+          "w": 8896,
+          "g": 1056,
+          "s": 2784,
+          "r": 12544,
+          "p": 4784,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "route30 keep fight": {
+        "n": 512,
+        "finish": 136,
+        "quota": 136,
+        "down": 2912,
+        "skips": 1160,
+        "min": 52,
+        "ammo": 88,
+        "slots": 288,
+        "health": 0,
+        "short": 0,
+        "ok": 136,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/J/F17": 48,
+          "slots/J/F39": 208,
+          "ammo/LB/D08": 56,
+          "slots/CB/B30": 32,
+          "ammo/LB/C09": 32
+        },
+        "byBranch": [
+          48,
+          88
+        ],
+        "spent": {
+          "g": 3124,
+          "s": 27036,
+          "w": 9216,
+          "i": 3072,
+          "a": 1080,
+          "r": 3808,
+          "p": 35256,
+          "f": 1416,
+          "u": 320,
+          "b": 264
+        },
+        "variants": {}
+      },
+      "swept50 line avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 40,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {},
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 512
+        }
+      },
+      "swept50 line once": {
+        "n": 512,
+        "finish": 224,
+        "quota": 224,
+        "down": 1272,
+        "skips": 72,
+        "min": 52,
+        "ammo": 192,
+        "slots": 96,
+        "health": 0,
+        "short": 0,
+        "ok": 224,
+        "withDown": 512,
+        "allDown": 224,
+        "early": {},
+        "problems": {
+          "ammo/F/J31": 192,
+          "slots/J/F17": 48,
+          "slots/J/B46": 48
+        },
+        "byBranch": [
+          160,
+          64
+        ],
+        "spent": {
+          "w": 8896,
+          "s": 3808,
+          "r": 11648,
+          "g": 640,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "swept50 line fight": {
+        "n": 512,
+        "finish": 0,
+        "quota": 0,
+        "down": 3500,
+        "skips": 2900,
+        "min": 200,
+        "ammo": 472,
+        "slots": 40,
+        "health": 0,
+        "short": 0,
+        "ok": 0,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "ammo/F/J31": 472,
+          "slots/F/J19": 40
+        },
+        "byBranch": [
+          0,
+          0
+        ],
+        "spent": {
+          "s": 23782,
+          "w": 7488,
+          "p": 21222,
+          "i": 6144,
+          "a": 1088,
+          "g": 3532,
+          "r": 14336,
+          "f": 1728
+        },
+        "variants": {}
+      },
+      "swept50 keep avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 48,
+        "down": 0,
+        "skips": 0,
+        "min": 34,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 464,
+        "ok": 48,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {
+          "ammo/LA/C09": 248,
+          "ammo/LB/C09": 216
+        },
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "30-3-8": 440,
+          "main": 48,
+          "30-0-8": 24
+        }
+      },
+      "swept50 keep once": {
+        "n": 512,
+        "finish": 64,
+        "quota": 8,
+        "down": 960,
+        "skips": 72,
+        "min": 46,
+        "ammo": 224,
+        "slots": 224,
+        "health": 0,
+        "short": 56,
+        "ok": 8,
+        "withDown": 512,
+        "allDown": 64,
+        "early": {},
+        "problems": {
+          "slots/J/F30": 80,
+          "ammo/LB/C09": 56,
+          "ammo/F/J31": 168,
+          "slots/J/B46": 48,
+          "slots/J/F17": 96
+        },
+        "byBranch": [
+          40,
+          24
+        ],
+        "spent": {
+          "w": 8896,
+          "g": 688,
+          "p": 744,
+          "s": 2072,
+          "r": 6496,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "swept50 keep fight": {
+        "n": 512,
+        "finish": 0,
+        "quota": 0,
+        "down": 2824,
+        "skips": 2884,
+        "min": 200,
+        "ammo": 500,
+        "slots": 12,
+        "health": 0,
+        "short": 0,
+        "ok": 0,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "ammo/F/J31": 332,
+          "ammo/CB/D08": 32,
+          "slots/J/F17": 12,
+          "ammo/LB/C09": 136
+        },
+        "byBranch": [
+          0,
+          0
+        ],
+        "spent": {
+          "g": 2412,
+          "s": 11016,
+          "p": 44784,
+          "w": 6336,
+          "i": 6000,
+          "a": 816,
+          "r": 9296,
+          "f": 1692
+        },
+        "variants": {}
+      },
+      "swept30 line avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 36,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {},
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 512
+        }
+      },
+      "swept30 line once": {
+        "n": 512,
+        "finish": 416,
+        "quota": 416,
+        "down": 1344,
+        "skips": 0,
+        "min": 42,
+        "ammo": 0,
+        "slots": 96,
+        "health": 0,
+        "short": 0,
+        "ok": 416,
+        "withDown": 512,
+        "allDown": 416,
+        "early": {},
+        "problems": {
+          "slots/J/F42": 48,
+          "slots/J/F17": 48
+        },
+        "byBranch": [
+          160,
+          256
+        ],
+        "spent": {
+          "w": 8896,
+          "g": 1056,
+          "s": 3888,
+          "r": 11648,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "swept30 line fight": {
+        "n": 512,
+        "finish": 32,
+        "quota": 32,
+        "down": 2956,
+        "skips": 1444,
+        "min": 52,
+        "ammo": 208,
+        "slots": 272,
+        "health": 0,
+        "short": 0,
+        "ok": 32,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/J/F17": 80,
+          "ammo/F/J31": 208,
+          "slots/J/F39": 192
+        },
+        "byBranch": [
+          32,
+          0
+        ],
+        "spent": {
+          "g": 3694,
+          "s": 31702,
+          "w": 9216,
+          "i": 2880,
+          "a": 1200,
+          "r": 6720,
+          "p": 22464,
+          "f": 1248
+        },
+        "variants": {}
+      },
+      "swept30 keep avoid": {
+        "n": 512,
+        "finish": 512,
+        "quota": 512,
+        "down": 0,
+        "skips": 0,
+        "min": 24,
+        "ammo": 0,
+        "slots": 0,
+        "health": 0,
+        "short": 0,
+        "ok": 512,
+        "withDown": 0,
+        "allDown": 0,
+        "early": {
+          "ammo/LA/C09": 16
+        },
+        "problems": {},
+        "byBranch": [
+          256,
+          256
+        ],
+        "spent": {},
+        "variants": {
+          "main": 496,
+          "25-3-4": 16
+        }
+      },
+      "swept30 keep once": {
+        "n": 512,
+        "finish": 296,
+        "quota": 296,
+        "down": 1224,
+        "skips": 0,
+        "min": 42,
+        "ammo": 120,
+        "slots": 96,
+        "health": 0,
+        "short": 0,
+        "ok": 296,
+        "withDown": 512,
+        "allDown": 296,
+        "early": {},
+        "problems": {
+          "ammo/LB/C09": 120,
+          "slots/J/F42": 48,
+          "slots/J/F17": 48
+        },
+        "byBranch": [
+          160,
+          136
+        ],
+        "spent": {
+          "w": 8896,
+          "g": 1056,
+          "s": 3872,
+          "r": 8288,
+          "f": 960
+        },
+        "variants": {}
+      },
+      "swept30 keep fight": {
+        "n": 512,
+        "finish": 32,
+        "quota": 32,
+        "down": 2664,
+        "skips": 1536,
+        "min": 52,
+        "ammo": 312,
+        "slots": 168,
+        "health": 0,
+        "short": 0,
+        "ok": 32,
+        "withDown": 512,
+        "allDown": 0,
+        "early": {},
+        "problems": {
+          "slots/J/F17": 32,
+          "ammo/LB/C09": 256,
+          "ammo/F/J31": 56,
+          "slots/J/F39": 136
+        },
+        "byBranch": [
+          32,
+          0
+        ],
+        "spent": {
+          "g": 3758,
+          "s": 29392,
+          "w": 9216,
+          "i": 4128,
+          "a": 1416,
+          "r": 2464,
+          "p": 14624,
+          "f": 1344
+        },
+        "variants": {}
+      }
+    }
+  },
+  "checks123": {
+    "graph": {
+      "steps": 702067,
+      "cuts": 25604,
+      "probes": 139635,
+      "checks": 17408,
+      "routes": 384387,
+      "scenes": 42496,
+      "n": 1024
+    },
+    "tot": {
+      "n": 4096,
+      "story": 4096,
+      "quota": 3628,
+      "raw": 3628,
+      "rescue": 468,
+      "saves": 111096,
+      "reloads": 111096,
+      "cuts": 98304,
+      "probes": 916736,
+      "turns": 28672,
+      "bosses": 51200,
+      "cutFail": 0,
+      "scenes": 169984
+    },
+    "series": {
+      "route50 line": {
+        "min": 52,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "team": 152,
+          "classic": 360
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13792,
+        "reloads": 13792,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "route50 keep": {
+        "min": 52,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "team": 144,
+          "classic": 368
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13840,
+        "reloads": 13840,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "route30 line": {
+        "min": 52,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "classic": 476,
+          "pump": 36
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13792,
+        "reloads": 13792,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "route30 keep": {
+        "min": 52,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "classic": 444,
+          "pump": 68
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13840,
+        "reloads": 13840,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "swept30 line": {
+        "min": 36,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "classic": 512
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13952,
+        "reloads": 13952,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "swept30 keep": {
+        "min": 36,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "classic": 512
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13952,
+        "reloads": 13952,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "swept50 line": {
+        "min": 46,
+        "rawFail": {},
+        "deficits": {},
+        "methods": {
+          "team": 96,
+          "classic": 416
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 512,
+        "raw": 512,
+        "rescue": 0,
+        "saves": 13964,
+        "reloads": 13964,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      },
+      "swept50 keep": {
+        "min": 42,
+        "rawFail": {
+          "ammo/LA/C09": 248,
+          "ammo/LB/C09": 196,
+          "quota/LB/E30": 24
+        },
+        "deficits": {
+          "LA": 248,
+          "CB": 96,
+          "LB": 220
+        },
+        "methods": {
+          "pump": 476,
+          "classic": 28,
+          "team": 8
+        },
+        "n": 512,
+        "story": 512,
+        "quota": 44,
+        "raw": 44,
+        "rescue": 468,
+        "saves": 13964,
+        "reloads": 13964,
+        "cuts": 12288,
+        "probes": 114592,
+        "turns": 3584,
+        "bosses": 6400,
+        "cutFail": 0,
+        "scenes": 21248
+      }
+    },
+    "test": {
+      "n": 21681,
+      "example": {
+        "ammo": 2,
+        "slots": 30,
+        "short": 62,
+        "pass": 5130,
+        "health": 8254
+      },
+      "pairs": {
+        "noNo": 1,
+        "yesYes": 5,
+        "yesNo": 29,
+        "noYes": 1353
+      },
+      "tally": {
+        "ammo": 13052,
+        "slots": 4106,
+        "short": 2199,
+        "pass": 2113,
+        "health": 211
+      },
+      "same": 3748
+    }
+  }
+}

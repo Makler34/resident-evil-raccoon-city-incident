@@ -1,0 +1,78 @@
+{
+  "transitions": [
+    [
+      0,
+      "load",
+      "100"
+    ],
+    [
+      15,
+      "travel-enter-200",
+      "200"
+    ],
+    [
+      17,
+      "test-open",
+      "200"
+    ],
+    [
+      19,
+      "test-select",
+      "200"
+    ],
+    [
+      21,
+      "test-add-3016001-112",
+      "200"
+    ],
+    [
+      23,
+      "test-select",
+      "200"
+    ],
+    [
+      25,
+      "test-add-2016000-113",
+      "200"
+    ],
+    [
+      27,
+      "test-select",
+      "200"
+    ],
+    [
+      35,
+      "test-select",
+      "200"
+    ],
+    [
+      37,
+      "test-remove-113",
+      "200"
+    ],
+    [
+      39,
+      "test-resume",
+      "200"
+    ],
+    [
+      53,
+      "test-restore",
+      "200"
+    ],
+    [
+      65,
+      "travel-enter-106",
+      "106"
+    ],
+    [
+      74,
+      "travel-restore",
+      "100"
+    ]
+  ],
+  "save_diff": false,
+  "restore_delta": [],
+  "reset": 74,
+  "reset_event": "travel-restore"
+}
