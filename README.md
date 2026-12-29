@@ -11,6 +11,10 @@ An independent fan project. This snapshot preserves the Windows source code, pro
 - [Среда сборки](recovery/TOOLCHAIN.md) и [зависимости](recovery/DEPENDENCIES.md) — что понадобится для запуска, разработки и исследований.
 - [Итоговая проверка](work/team/runs/cerberus/unified/RESULT.md) и [атлас города](atlas/Raccoon-City-1.25.html) — отчёт о выпуске и карта проекта. Атлас нужно открыть из локальной копии.
 
+### Данные атласа
+
+В проект входят [атлас 1.25](atlas/Raccoon-City-1.25.html), [версия 1.24](atlas/Raccoon-City.html) и [исходные данные](source/atlas-data.json). Доступны [228 локаций](source/rooms.tsv), [сопоставления с игрой](work/mapping.tsv), [267 связей](work/links.tsv) и [7 616 записей с подтверждениями](work/evidence.tsv). Для интерактивного просмотра откройте HTML из скачанного проекта в браузере.
+
 ## Восстановление на другом компьютере
 
 Для проверки документов нужны Git и Python 3.11 или новее. Используйте короткий путь, например `D:\RC`. Из этой папки в PowerShell выполните
